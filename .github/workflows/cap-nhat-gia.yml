@@ -24,12 +24,20 @@ jobs:
           node-version: '22'
       - name: Cào giá
         run: node scraper/run.mjs
-      - name: Lưu nếu giá đổi
+      - name: Lưu kết quả
         run: |
-          if git diff --quiet -- docs/data2.js; then echo "Không có gì mới"; exit 0; fi
           git config user.name "cap-nhat-gia[bot]"
           git config user.email "cap-nhat-gia@users.noreply.github.com"
-          git add docs/data2.js
-          git commit -m "Cập nhật giá $(TZ=Asia/Ho_Chi_Minh date '+%H:%M %d/%m/%Y')"
+          T=$(TZ=Asia/Ho_Chi_Minh date '+%H:%M %d/%m/%Y')
+          if ! git diff --quiet -- docs/data2.js; then
+            git add docs/data2.js scraper/last-run.txt
+            git commit -m "Cập nhật giá $T"
+          elif ! git diff --quiet -- scraper/last-run.txt; then
+            # chỉ đổi nhật ký: [skip ci] để Cloudflare Pages không build lại
+            git add scraper/last-run.txt
+            git commit -m "Nhật ký lần chạy $T [skip ci]"
+          else
+            echo "Không có gì mới"; exit 0
+          fi
           git pull --rebase origin main
           git push origin HEAD:main
