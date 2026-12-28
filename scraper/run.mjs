@@ -7,6 +7,10 @@ import vm from 'node:vm';
 import { fileURLToPath } from 'node:url';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+const LOG = [];
+const _log = console.log; console.log = (...a) => { LOG.push(a.join(' ')); _log(...a); };
+const saveLog = () => fs.writeFileSync(path.join(ROOT, 'scraper', 'last-run.txt'), LOG.join('\n') + '\n');
+process.on('exit', saveLog);
 const OUT = path.join(ROOT, 'docs', 'data2.js');
 const ST = ['cps', 'fpt', 'tgdd', 'vts', 'sd', 'mt'];
 const ORIGIN = { cps: 'https://cellphones.com.vn', fpt: 'https://fptshop.com.vn', tgdd: 'https://www.thegioididong.com', vts: 'https://viettelstore.vn', sd: 'https://shopdunk.com', mt: 'https://minhtuanmobile.com' };
@@ -72,7 +76,7 @@ for (const k of ST) {
     console.log(`${k}: ${raw[k].length} mục, ${Math.round((Date.now() - t0) / 1000)}s`);
   } catch (e) {
     raw[k] = []; ok[k] = false;
-    console.log(`${k}: LỖI ${e.message} (${Math.round((Date.now() - t0) / 1000)}s)`);
+    console.log(`${k}: LỖI ${String(e && e.message || e).slice(0, 200)} (${Math.round((Date.now() - t0) / 1000)}s)`);
   }
 }
 
@@ -93,10 +97,18 @@ ST.forEach((k, i) => {
     stat[k] = old.stat[k] || old.time;
   } else stat[k] = bad ? '' : now;
 });
+let single = b.single;
+if (ST.some(k => stat[k] !== now) && old.rows.length) {
+  console.log('Có chuỗi chưa cập nhật: giữ nguyên phần Laptop cũ.');
+  rows = rows.filter(r => r[0] !== 'Laptop').concat(old.rows.filter(r => r[0] === 'Laptop'));
+  single = old.single;
+}
 const have = new Set(rows.map(key));
 const lost = ST.map((k, i) => stat[k] !== now ? i : -1).filter(i => i >= 0);
-if (lost.length) old.rows.forEach(o => { if (!have.has(key(o)) && lost.some(i => o[4 + i] && o[4 + i] !== 'na')) { const r = o.slice(0, 4).concat(ST.map((k, i) => lost.includes(i) ? o[4 + i] : (o[4 + i] === 'na' ? 'na' : ''))); if (r.slice(4).filter(x => x && x !== 'na').length) rows.push(r); } });
+if (lost.length) old.rows.forEach(o => { if (o[0] !== 'Laptop' && !have.has(key(o)) && lost.some(i => o[4 + i] && o[4 + i] !== 'na')) { const r = o.slice(0, 4).concat(ST.map((k, i) => lost.includes(i) ? o[4 + i] : (o[4 + i] === 'na' ? 'na' : ''))); if (r.slice(4).filter(x => x && x !== 'na').length) rows.push(r); } });
 
+const CAT = ['Điện thoại', 'Máy tính bảng', 'Mac', 'Apple Watch', 'AirPods', 'Laptop'];
+rows = rows.map((r, i) => [r, i]).sort((x, y) => (CAT.indexOf(x[0][0]) - CAT.indexOf(y[0][0])) || (x[1] - y[1])).map(x => x[0]);
 if (rows.length < 300) { console.log('Quá ít dòng (' + rows.length + '), không ghi.'); process.exit(0); }
 if (old.rows.length && rows.length < old.rows.length * 0.7) { console.log(`Số dòng giảm mạnh (${rows.length} so với ${old.rows.length}), không ghi.`); process.exit(0); }
 
@@ -104,6 +116,6 @@ const txt = rows.map(r => r.join('|')).join('\n').replace(/[`\\]/g, '');
 const oldTxt = old.rows.map(r => r.join('|')).join('\n');
 if (txt === oldTxt) { console.log('Bảng giá không đổi, không ghi.'); process.exit(0); }
 Object.keys(stat).forEach(k => { if (!stat[k]) delete stat[k]; });
-const js = `window.DATA_TIME=${JSON.stringify(now)};\nwindow.DATA_STAT=${JSON.stringify(stat)};\nwindow.DATA_TXT=\`${txt}\`;\nwindow.LAPTOP_SINGLE=${JSON.stringify(b.single)};\n`;
+const js = `window.DATA_TIME=${JSON.stringify(now)};\nwindow.DATA_STAT=${JSON.stringify(stat)};\nwindow.DATA_TXT=\`${txt}\`;\nwindow.LAPTOP_SINGLE=${JSON.stringify(single)};\n`;
 fs.writeFileSync(OUT, js);
 console.log(`Đã ghi ${rows.length} dòng lúc ${now}; ` + ST.map((k, i) => `${k}:${filled(rows, i)}`).join(' '));
