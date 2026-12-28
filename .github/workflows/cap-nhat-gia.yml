@@ -1,0 +1,35 @@
+name: Cập nhật giá
+
+on:
+  schedule:
+    # Mỗi giờ từ 7:23 đến 23:23 giờ Việt Nam (0:23–16:23 UTC). GitHub có thể trễ vài phút.
+    - cron: '23 0-16 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: cap-nhat-gia
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Cào giá
+        run: node scraper/run.mjs
+      - name: Lưu nếu giá đổi
+        run: |
+          if git diff --quiet -- docs/data2.js; then echo "Không có gì mới"; exit 0; fi
+          git config user.name "cap-nhat-gia[bot]"
+          git config user.email "cap-nhat-gia@users.noreply.github.com"
+          git add docs/data2.js
+          git commit -m "Cập nhật giá $(TZ=Asia/Ho_Chi_Minh date '+%H:%M %d/%m/%Y')"
+          git pull --rebase origin main
+          git push origin HEAD:main
