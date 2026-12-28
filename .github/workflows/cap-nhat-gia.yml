@@ -2,8 +2,8 @@ name: Cập nhật giá
 
 on:
   schedule:
-    # Mỗi giờ từ 7:23 đến 23:23 giờ Việt Nam (0:23–16:23 UTC). GitHub có thể trễ vài phút.
-    - cron: '23 0-16 * * *'
+    # Mỗi giờ từ 8:23 đến 22:23 giờ Việt Nam (1:23–15:23 UTC), 15 lần/ngày để không vượt 500 lượt build/tháng của Cloudflare Pages. GitHub có thể trễ vài phút.
+    - cron: '23 1-15 * * *'
   workflow_dispatch:
 
 permissions:
