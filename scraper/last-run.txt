@@ -1,9 +1,9 @@
-cps: 1241 mục, 76s
+cps: 1242 mục, 45s
 fpt: LỖI 403 https://papi.fptshop.com.vn/gw/v1/public/fulltext-search-service/category (4s)
 tgdd: LỖI fetch failed (34s)
-vts: 1009 mục, 17s
+vts: 1009 mục, 13s
 sd: LỖI 403 https://shopdunk.com/iphone?page=1 (3s)
-mt: 647 mục, 127s
+mt: 647 mục, 139s
 fpt: giữ cột cũ (mới 0 ô, cũ 431 ô)
 tgdd: giữ cột cũ (mới 0 ô, cũ 418 ô)
 sd: giữ cột cũ (mới 0 ô, cũ 162 ô)
