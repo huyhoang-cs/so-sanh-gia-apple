@@ -1,13 +1,153 @@
-window.DATA_TIME="11:45 31/12/2026";
-window.DATA_STAT={};
-window.DATA_TXT=`Điện thoại|Apple|iPhone 18 Pro|256GB|37590/39690|36990/38990|37590/38990|37490/38990|36990/38990|36990/38990
+window.DATA_TIME="12:15 31/12/2026";
+window.DATA_STAT={"cps":"12:15 31/12/2026","fpt":"11:45 31/12/2026","tgdd":"11:45 31/12/2026","vts":"12:15 31/12/2026","sd":"11:45 31/12/2026","mt":"12:15 31/12/2026"};
+window.DATA_TXT=`Đồng hồ thông minh|Coros|Coros PACE 4||6960|||6960|na|
+Đồng hồ thông minh|Coros|Coros PACE 4 PRO||12470/13850|||13850|na|
+Đồng hồ thông minh|Garmin|Garmin Forerunner 965||11990/12990||||na|12959/16490
+Đồng hồ thông minh|Garmin|Garmin Forerunner 570|42mm|10730/14690|10730/14429|||na|10730/14690
+Đồng hồ thông minh|Garmin|Garmin Forerunner 570|47mm|10730/14690|10730/14429|10730/14420||na|10730/14690
+Đồng hồ thông minh|Garmin|Garmin Forerunner 265S||8990/9990||||na|8990/11690
+Đồng hồ thông minh|Garmin|Garmin Forerunner 165||3990/4990|3990/6569|||na|3990/6690
+Đồng hồ thông minh|Garmin|Garmin Fenix 8||23780/29990||||na|24990/29990
+Đồng hồ thông minh|Garmin|Garmin Vivoactive 6||5790/8290|5790/8139||7990/8290|na|7230/8290
+Đồng hồ thông minh|Garmin|Garmin Instinct 3||9655/12290||||na|9190/10990
+Đồng hồ thông minh|Garmin|Garmin lily 2||6840/7990||||na|6840/7990
+Đồng hồ thông minh|Huawei|Huawei Watch GT 7|41mm|5090/6490||5090/6490|5090/6490|na|
+Đồng hồ thông minh|Huawei|Huawei Watch GT 7|46mm|5090/6490||5090/6490|5090/6490|na|
+Đồng hồ thông minh|Huawei|Huawei Watch GT 7 Pro|46mm|7990/9490||7990/9490|7990/9490|na|
+Đồng hồ thông minh|Huawei|Huawei Watch 6|42mm|9490/10990|||9490/10990|na|
+Đồng hồ thông minh|Huawei|Huawei Watch 6|46mm|9490/10990|||9490/10990|na|
+Đồng hồ thông minh|Huawei|Huawei Watch 6 Pro|43mm|12490/13990|||12490/13990|na|
+Đồng hồ thông minh|Huawei|Huawei Watch 6 Pro|46mm|12490/13990|||12490/13990|na|
+Đồng hồ thông minh|Huawei|Huawei Watch 5|42mm|8490/9990|||9808|na|
+Đồng hồ thông minh|Huawei|Huawei Watch Fit 5||2890/3890|3290/3690||3290/3690|na|
+Đồng hồ thông minh|Huawei|Huawei Watch Fit 5 Pro||4990/5490|4990/5490||4990/5490|na|
+Đồng hồ thông minh|Huawei|Huawei Watch Fit 4||2540/3090|2290/3090||3034|na|
+Đồng hồ thông minh|Huawei|Huawei Watch Fit 4 Pro||3990/5990|||5881|na|
+Đồng hồ thông minh|Huawei|Huawei Watch D3||9990/10990|9990/12990||9990/10990|na|
+Đồng hồ thông minh|Huawei|Huawei Watch D2||7840/9990|||9808|na|
+Đồng hồ thông minh|Huawei|Huawei Watch GT Runner 2||5200/8990|6290/8990||6290/8990|na|
+Đồng hồ thông minh|Huawei|Huawei Watch Ultimate 2||15990/19990|||15990/19990|na|
+Đồng hồ thông minh|Huawei|Huawei Watch Kids X1||4990/5590|4990/5590||4990/5590|na|
+Đồng hồ thông minh|Masstel|Masstel Smart Hero 30||1790/2190|1890/2190||1690/2150|na|
+Đồng hồ thông minh|OPPO|OPPO Watch 5||3990/4490|3990/4490||3990/4490|na|
+Đồng hồ thông minh|OPPO|OPPO Watch X3||10490/12990|||10990/12990|na|
+Đồng hồ thông minh|OPPO|OPPO Watch S||3790/5490|||3990/5490|na|
+Đồng hồ thông minh|Samsung|Samsung Galaxy Watch Ultra 2025||9890/16990|16990|||na|
+Đồng hồ thông minh|Samsung|Samsung Galaxy Watch Ultra 2025|47mm LTE||||7990/16990|na|
+Đồng hồ thông minh|Samsung|Samsung Galaxy Watch9|40mm|8990/9990||||na|
+Đồng hồ thông minh|Samsung|Samsung Galaxy Watch9|40mm LTE|8810/11490||||na|
+Đồng hồ thông minh|Samsung|Samsung Galaxy Watch9|44mm|8720/10990||||na|
+Đồng hồ thông minh|Samsung|Samsung Galaxy Watch9|44mm LTE|9350/11990||||na|
+Đồng hồ thông minh|Samsung|Samsung Galaxy Watch8||5490/9990||||na|
+Đồng hồ thông minh|Samsung|Samsung Galaxy Watch8|44mm|5490/9990||||na|
+Đồng hồ thông minh|Samsung|Samsung Galaxy Watch8 Classic|46mm|7460/12990||||na|
+Đồng hồ thông minh|Samsung|Samsung Galaxy Watch Ultra 2||16990/18990|||17490/18990|na|
+Đồng hồ thông minh|Samsung|Samsung Galaxy Watch FE|40mm||||4990|na|
+Đồng hồ thông minh|Samsung|Samsung Galaxy Watch Ultra||10790/16990|||16990|na|
+Đồng hồ thông minh|Samsung|Samsung Galaxy Watch Ultra|47mm LTE||13990/16990|||na|16990
+Đồng hồ thông minh|Xiaomi|Xiaomi Mi Band 11||1790/2090|||1890/2090|na|
+Phụ kiện|Beats|Beats Solo 4||3590/5090||3990/4890||na|3690/4908
+Phụ kiện|JBL|JBL Live 780NC||||3490/4390|3900/4390|na|3990/4280
+Phụ kiện|JBL|JBL Live 680NC||||2690/3290|2900/3290|na|2990/3290
+Phụ kiện|JBL|JBL Tune 670NC||||2290/2440|2444|na|2690
+Phụ kiện|JBL|JBL Live Beam 3|||||3390/3917|na|3915/3990
+Phụ kiện|JBL|JBL Tour Pro 3|||5880/5990|5880|5090/5881|na|5880/5990
+Phụ kiện|JBL|JBL Tune Beam 2|||2090/2390|2090/2345|2050/2346|na|2354/2390
+Phụ kiện|Samsung|Samsung Galaxy Buds4|||||4110/4990|na|4690/4990
+Phụ kiện|Samsung|Samsung Galaxy Buds4 Pro|||||5660/6790|na|6290/6790
+Phụ kiện|Samsung|Samsung Galaxy Buds3|||||2690/3990|na|3690/3920
+Phụ kiện|Samsung|Samsung Galaxy Buds3 Pro|||||3490/5490|na|4290/5400
+Đồng hồ thông minh|Amazfit|Amazfit Bip 6|||2150/3190|||na|
+Đồng hồ thông minh|Amazfit|Amazfit Active 3 Premium|||4690/5990|||na|
+Đồng hồ thông minh|Amazfit|Amazfit Balance 3|||9690/12990|||na|
+Đồng hồ thông minh|Amazfit|Amazfit Balance 3 Titanium|||14990|||na|
+Đồng hồ thông minh|Amazfit|Amazfit T-Rex 3 Pro|44mm||9190/13990|8390/13990||na|
+Đồng hồ thông minh|Amazfit|Amazfit T-Rex 3 Pro|48mm||9490/13990|9480/13990||na|
+Đồng hồ thông minh|Amazfit|Amazfit Active 2|||2890/3490|||na|
+Đồng hồ thông minh|Amazfit|Amazfit Balance 2|||8099/8990|||na|
+Đồng hồ thông minh|Amazfit|Amazfit Cheetah 2 Pro|||11990/14990|||na|
+Đồng hồ thông minh|Amazfit|Amazfit Active Max|||4690/5190|||na|
+Đồng hồ thông minh|Amazfit|Amazfit Bip Max|||2990/3190|||na|
+Đồng hồ thông minh|Garmin|Garmin Forerunner 970|||16780/19629|||na|
+Đồng hồ thông minh|Garmin|Garmin Forerunner 265 Music|||9179/11479|||na|
+Đồng hồ thông minh|Garmin|Garmin Forerunner 170|||7429/8690|||na|
+Đồng hồ thông minh|Garmin|Garmin Forerunner 170 Music|||8799/10290|||na|
+Đồng hồ thông minh|Garmin|Garmin Approach S70|47mm||16160/17959|||na|
+Đồng hồ thông minh|Garmin|Garmin Forerunner 70|||6149/7190|||na|
+Đồng hồ thông minh|Garmin|Garmin Fenix 8 Sapphire Viền Thép|43mm|||25020/29440||na|
+Đồng hồ thông minh|Garmin|Garmin Fenix 8 Viền Thép|43mm|||22520/26500||na|
+Đồng hồ thông minh|Garmin|Garmin Fenix 8 Viền Thép|47mm|||22520/26500||na|
+Đồng hồ thông minh|Garmin|Garmin Venu 4|41mm||14240/14990|14240/14990||na|
+Đồng hồ thông minh|Garmin|Garmin Venu 4|45mm||14240/14990|||na|
+Đồng hồ thông minh|Garmin|Garmin Instinct 3|45mm||9655/12069|9660/12070||na|
+Đồng hồ thông minh|Garmin|Garmin Instinct 3|50mm||10759/13449|10760/13450||na|
+Đồng hồ thông minh|Garmin|Garmin Instinct 3 Tactical Solar|50mm||11775/14719|||na|
+Đồng hồ thông minh|Garmin|Garmin Venu 3|||9830/12770|||na|
+Đồng hồ thông minh|Garmin|Garmin Venu 3S|||9830/12770|||na|
+Đồng hồ thông minh|Garmin|Garmin Venu X1|||17990/21099|||na|
+Đồng hồ thông minh|Huawei|Huawei Watch GT 6 Pro Titanium|46mm||9490/12490|||na|
+Đồng hồ thông minh|Huawei|Huawei Watch GT 5 Pro Titanium|46mm||8990/12490|||na|
+Đồng hồ thông minh|Huawei|Huawei Watch Ultimate 2 47.8mm||||21990/23990||na|
+Đồng hồ thông minh|Samsung|Samsung Galaxy Watch Ultra2|47mm LTE|||15990/18990||na|
+Đồng hồ thông minh|Samsung|Samsung Galaxy Watch Ultra2|LTE||15490/18990|||na|
+Đồng hồ thông minh|Xiaomi|Xiaomi Mi Band 10 Pro||||1990/2190||na|
+Đồng hồ thông minh|Xiaomi|Xiaomi Smart Band 10 Pro|||1790/2190~Hồng, Đen, Bạc~Trắng Ceramic+500|||na|
+Đồng hồ thông minh|Xiaomi|Xiaomi Watch S5|41mm||6090/6890|5090/6490||na|
+Đồng hồ thông minh|Xiaomi|Xiaomi Watch S5|46mm||4690/5290~Bạc, Đen~Xanh lá+500,Xanh Dương Gốm+500|4690/5290||na|
+Đồng hồ thông minh|Xiaomi|Xiaomi Watch S4|||3490/4220|||na|
+Đồng hồ thông minh|Xiaomi|Xiaomi Watch S4|41mm|||3990/4290||na|
+Phụ kiện|Beats|Beats Solo Buds||||1590/1890||na|
+Phụ kiện|Bose|Bose QuietComfort Ultra Earbuds 2|||7190/7690|||na|
+Phụ kiện|Bose|Bose Ultra Open Earbuds 2|||7890|||na|
+Phụ kiện|Bose|Bose QuietComfort Earbuds|||3990/4690|||na|
+Phụ kiện|Bose|Bose QuietComfort Ultra Earbuds|||7390/7490|||na|
+Phụ kiện|Bose|Bose QuietComfort Ultra Headphones|||8700/10990~Trắng Xanh, Trắng~Kim cương+290,Đen+290|||na|
+Phụ kiện|Bose|Bose Sport Open Earbuds|||4990|||na|
+Phụ kiện|Bose|Bose Ultra Open Earbuds|||6490/7790|||na|
+Phụ kiện|EarFun|EarFun Air Pro 4||||1590/2590||na|
+Phụ kiện|JBL|JBL Tune 780NC||||3490||na|
+Phụ kiện|JBL|JBL Tune 680NC||||2250/2690||na|
+Phụ kiện|JBL|JBL Live 670NC||||2260/2935||na|
+Phụ kiện|JBL|JBL Quantum 650||||3590/3990||na|
+Phụ kiện|JBL|JBL Live Beam 4|||4250/4990|4250/4990||na|
+Phụ kiện|JBL|JBL LIVE BEAM 3|||3290/3990|3290/3915||na|
+Phụ kiện|JBL|JBL Tune Beam 3|||2590|2490||na|
+Phụ kiện|JBL|JBL Tune BEAM 2 Ghost|||2090/2390|||na|
+Phụ kiện|JBL|JBL Sense Lite|||2150/2790|2290/2590||na|
+Phụ kiện|Marshall|Marshall Major V||||3100/4220||na|
+Phụ kiện|Marshall|Marshall Milton A.N.C.||||3990/5990||na|
+Phụ kiện|Marshall|Marshall Minor IV|||2490/3990|2490/3390||na|
+Phụ kiện|Marshall|Marshall Monitor III A.N.C.||||6930/9810||na|
+Phụ kiện|Marshall|Marshall Motif II ANC|||4290/5490|4290/5400||na|
+Phụ kiện|OPPO|OPPO Enco Air 5s|||2090/2290|1890/2290||na|
+Phụ kiện|OPPO|OPPO Enco Clip2|||4490/4990|||na|
+Phụ kiện|Samsung|Samsung Galaxy Buds 4|||4270/4990|||na|
+Phụ kiện|Samsung|Samsung Galaxy Buds 4 Pro|||5920/6790|||na|
+Phụ kiện|Samsung|Samsung Galaxy Buds4 Pro R640N||||5660/6790||na|
+Phụ kiện|Samsung|Samsung Galaxy Buds4 R540N||||4115/4990||na|
+Phụ kiện|Samsung|Samsung Galaxy Buds3 FE R420N||||2750/2990||na|
+Phụ kiện|Samsung|Samsung Galaxy Buds3 Pro R630N||||3190/5390||na|
+Phụ kiện|Samsung|Samsung Galaxy Buds3 R530N||||2700/3915||na|
+Phụ kiện|Sennheiser|Sennheiser Accentum|||4190/5390|||na|
+Phụ kiện|Sony|Sony WF-1000XM5|||4990/5890|4990/6860||na|
+Phụ kiện|Sony|Sony WF-1000XM6|||6790/7990|6990/7990||na|
+Phụ kiện|Sony|Sony WH-1000XM6||||9700/11990||na|
+Phụ kiện|Sony|Sony WH-CH730N||||2790/2990||na|
+Phụ kiện|Sony|Sony WH-CH720N||||2190/2935||na|
+Phụ kiện|Sony|Sony WF-C710N|||1990/2190|1990/2440||na|
+Phụ kiện|Soundpeats|Soundpeats Air 5 Pro+||||1755/2590||na|
+Phụ kiện|Xiaomi|Redmi Buds 8 Pro|||1670/2490|1670/2490||na|
+Phụ kiện|Xiaomi|Redmi Buds 6 Pro|||1690/2440~Trắng~Đen+750|||na|
+Phụ kiện|Xiaomi|Xiaomi Buds 6|||2400/3690|2400/3690||na|
+Phụ kiện|Xiaomi|Xiaomi OpenWear Stereo Pro|||3990/4490|2600/4490||na|
+Điện thoại|Apple|iPhone 18 Pro|256GB|37590/39690|36990/38990|37590/38990|37490/38990|36990/38990|36990/38990
 Điện thoại|Apple|iPhone 18 Pro|512GB|43990/46290|43490/45490|43990/45490|43990/45490|43490/45490|43990/45490
 Điện thoại|Apple|iPhone 18 Pro|1TB|55290/59590~Đen~Đỏ Burgundy+200,Băng Thanh+200,Bạc+200|55490/58490|55490/58490|56990/58490|55490/58490|55490/58490
 Điện thoại|Apple|iPhone 18 Pro|2TB|74990/79390|73990/77990|74990/77990|73990/77990|73990/77990|73990/77990
 Điện thoại|Apple|iPhone 18 Pro Max|256GB|39990/42790|39990/41990|40590/41990|39990/41990|39790/41990|39990/41990
 Điện thoại|Apple|iPhone 18 Pro Max|512GB|46490/49390~Đen~Đỏ Burgundy+500,Băng Thanh+500,Bạc+500|46490/48490|46990/48490|46490/48490|46490/48490|46990/48490
 Điện thoại|Apple|iPhone 18 Pro Max|1TB|58990/62590~Đen~Băng Thanh+500,Đỏ Burgundy+1000,Bạc+1000|58490/61490|59990/61490|59490/61490|57990/61490|58490/61490
-Điện thoại|Apple|iPhone 18 Pro Max|2TB|76990/82490|76990/80990|77990/80990|76990/80990|76990/80990|76990/80990
+Điện thoại|Apple|iPhone 18 Pro Max|2TB|76990/82490~Đen~Đỏ Burgundy+1000,Băng Thanh+1000,Bạc+1000|76990/80990|77990/80990|76990/80990|76990/80990|76990/80990
 Điện thoại|Apple|iPhone 17|256GB|28290/29490|28290/28990|28990|27690/28990|27690/28490|27990/28990
 Điện thoại|Apple|iPhone 17|512GB|33690/36090|33690/35590|33990/35490|30990/34990|35090|
 Điện thoại|Apple|iPhone 17 Pro|256GB|31990/35590~Cam Vũ Trụ~Xanh Đậm+1000|31990/34990|31990/34990|31490/34990|31490/34999|31490/34990
@@ -28,7 +168,6 @@ window.DATA_TXT=`Điện thoại|Apple|iPhone 18 Pro|256GB|37590/39690|36990/389
 Điện thoại|Apple|iPhone 16e|128GB|14290|18990/20590|15990/16990|13490/16990|12990/16999|
 Điện thoại|Apple|iPhone 15|128GB|20990/23390|20990/22590|21990|19990/21990|19990/24990|21490/22990
 Điện thoại|Apple|iPhone 15|256GB|24990/26490|24890/25890|24990|24990|23790/27990|24490/25990
-Điện thoại|Apple|iPhone 15|512GB||||27990|29290/33990|
 Điện thoại|Apple|iPhone 14|128GB|15990/18290|||16990||
 Điện thoại|Apple|iPhone 13|128GB|14990/16290|||15990||
 Điện thoại|Apple|iPhone Air|256GB|23990/35590|23990/34990||23490/31990|23490/31999|23690/34990
@@ -39,37 +178,35 @@ window.DATA_TXT=`Điện thoại|Apple|iPhone 18 Pro|256GB|37590/39690|36990/389
 Điện thoại|Apple|iPhone Duo|1TB|84490/86090|84490|84490|84490|84490|84490
 Điện thoại|Apple|iPhone Duo|2TB|103990/105890|103990|103990|103990|103990|103990
 Điện thoại|HONOR|HONOR 600 5G|256GB · RAM 8GB|14990/17990|14990/17990|15250/17990|16790/17990|na|14490/17990
-Điện thoại|HONOR|HONOR 600 Lite 5G|256GB · RAM 8GB|8990/11990||8990/10990||na|
-Điện thoại|HONOR|HONOR 600s 5G|128GB · RAM 6GB|8590/10490|8590/10490|8590/10490|9290/10490|na|8790/10490
+Điện thoại|HONOR|HONOR 600S 5G|128GB · RAM 6GB|8590/10490|||9290/10490|na|8790/10490
 Điện thoại|HONOR|HONOR 400 5G|256GB · RAM 12GB|10990/13250||12350/13250||na|10990/13250
 Điện thoại|HONOR|HONOR Play 20A|64GB · RAM 4GB|4590|4590||4590|na|
 Điện thoại|HONOR|HONOR Play 20A|128GB · RAM 4GB|5190|5190||5190|na|
 Điện thoại|HONOR|HONOR Play 10|64GB · RAM 3GB|2990/3890|2990/3890|2990/3890|2990/3890|na|
 Điện thoại|HONOR|HONOR Play 10|128GB · RAM 4GB|3590/4390|3590/4390||3690/4390|na|
+Điện thoại|HONOR|HONOR X9E Pro 5G|128GB · RAM 6GB|12990/16490|||12990/16490|na|
+Điện thoại|HONOR|HONOR X9E Pro 5G|256GB · RAM 6GB|14490/17990|||14490/17990|na|
 Điện thoại|HONOR|HONOR X9d 5G|256GB · RAM 8GB|11610/12490|9490/12490||11490/12490|na|
 Điện thoại|HONOR|HONOR X9d 5G|256GB · RAM 12GB|11490/13490|12990/13490|12490/13490|12490/13490|na|9590/11990
 Điện thoại|HONOR|HONOR X9d 5G|512GB · RAM 12GB|11990/14490|||13490/14490|na|10590/12990
-Điện thoại|HONOR|HONOR X9e Pro 5G|128GB · RAM 6GB|12990/16490|12990/16490|12990/16490|12990/16490|na|
-Điện thoại|HONOR|HONOR X9e Pro 5G|256GB · RAM 6GB|14490/17990|||14490/17990|na|
 Điện thoại|HONOR|HONOR X8d|128GB · RAM 8GB|6499/8090|6490/8090|6540/8090|6640/8090|na|6790/8090
 Điện thoại|HONOR|HONOR X7d|128GB · RAM 8GB|5490/6990|5390/6990|5490/6990|5790/6990|na|5790/6990
 Điện thoại|HONOR|HONOR X7d|256GB · RAM 8GB||||6470/7190|na|5690/6690
 Điện thoại|HONOR|HONOR X7d 5G|256GB · RAM 8GB|6290/7990|6990/7990|6290/7990|7490/7990|na|
 Điện thoại|HONOR|HONOR X6E|256GB · RAM 4GB|6390/6990|5490/6990|6390/6990|6690/6990|na|
 Điện thoại|HONOR|HONOR X6c|128GB · RAM 6GB|3750/4590|||4490/4590|na|3990/4590
-Điện thoại|HONOR|HONOR X5c Plus|64GB · RAM 4GB||3490/3690|3190/3690|3690|na|3390/3690
-Điện thoại|HONOR|HONOR X5c Plus|128GB · RAM 4GB||3790/3990||3990|na|3690/3990
+Điện thoại|HONOR|HONOR X5c plus|64GB · RAM 4GB||||3690|na|3390/3690
+Điện thoại|HONOR|HONOR X5c plus|128GB · RAM 4GB||||3990|na|3690/3990
 Điện thoại|OPPO|OPPO Reno16 F 5G|256GB · RAM 8GB|15370/16290|15390/15990|15370/15990|15390/15990|na|13790/15990
 Điện thoại|OPPO|OPPO Reno15 5G|256GB · RAM 12GB|13990/17310|16490/16990||14490/16990|na|14990/16990
 Điện thoại|OPPO|OPPO Reno14 5G|256GB · RAM 12GB|10990/15990|||8990/15700|na|
 Điện thoại|OPPO|OPPO Reno12 5G|256GB · RAM 12GB|9690/12990|||12760|na|
 Điện thoại|OPPO|OPPO Find X10 5G|256GB · RAM 12GB|31290/34990|31290/34990||31290/34990|na|28990/34990
-Điện thoại|OPPO|OPPO Find X10 Pro Max 5G|512GB · RAM 16GB|45990/50920|45990/49990|45990/49990|45990/49990|na|
-Điện thoại|OPPO|OPPO Find X9 Ultra 5G|512GB · RAM 12GB|39990/50920|39990/49990|39990/49990|38990/49990|na|
-Điện thoại|OPPO|OPPO Find X9s 5G|256GB · RAM 12GB|26390/30550|26390/29990||26990/29990|na|21990/24990
+Điện thoại|OPPO|OPPO Find X10 Pro Max|512GB · RAM 16GB|45990/50920|||45990/49990|na|
+Điện thoại|OPPO|OPPO Find X9 Ultra|512GB · RAM 12GB|39990/50920|||38990/49990|na|
+Điện thoại|OPPO|OPPO Find X9s|256GB · RAM 12GB|26390/30550|||26990/29990|na|21990/24990
 Điện thoại|OPPO|OPPO A7 Pro 5G|256GB · RAM 6GB|13200/14490|13190/14490|13200/14490|13190/14490|na|11990/14490
 Điện thoại|OPPO|OPPO A6|256GB · RAM 8GB|11250/12220|11250/11990||11290/11990|na|9990/11990
-Điện thoại|OPPO|OPPO A6 Pro|128GB · RAM 8GB||8290||8290|na|
 Điện thoại|OPPO|OPPO A6 Pro|256GB · RAM 8GB|9990|9990|8800/9990|9990|na|
 Điện thoại|OPPO|OPPO A6c|64GB · RAM 4GB|4970/5690|4960/5690|4970/5690|4890/5690|na|4290/5690
 Điện thoại|OPPO|OPPO A6c|128GB · RAM 4GB|6340/7090|6330/7090||6290/7090|na|5190/7090
@@ -77,24 +214,15 @@ window.DATA_TXT=`Điện thoại|Apple|iPhone 18 Pro|256GB|37590/39690|36990/389
 Điện thoại|OPPO|OPPO A6t|128GB · RAM 4GB|7490/7990|7390/7990||7290/7990|na|5290/5490
 Điện thoại|OPPO|OPPO A6t|256GB · RAM 6GB|8790/8990|8590/8990||8490/8990|na|6590/7490
 Điện thoại|OPPO|OPPO A6t Pro|128GB · RAM 8GB|10690/10990|10440/10990|10770/10990|9390/10990|na|7990/8990
-Điện thoại|OPPO|OPPO Find N6 5G|512GB · RAM 16GB|54690/66200|54690/64990|54690/64990|53990/64990|na|
-Điện thoại|OPPO|OPPO Find N3 5G|512GB · RAM 16GB|22990/44990|22990/44180|||na|
-Điện thoại|OPPO|OPPO Find N3 Flip 5G|256GB · RAM 12GB|||13120/22580|22990|na|
+Điện thoại|OPPO|OPPO Find N6|512GB · RAM 16GB|54690/66200|||53990/64990|na|
 Điện thoại|Samsung|Galaxy A57|128GB · RAM 8GB|11490/13490|11490/13490|11510/13490|11490/13490|na|12490/13490
-Điện thoại|Samsung|Galaxy A57|256GB · RAM 8GB|||14680/15490||na|
-Điện thoại|Samsung|Galaxy A57|256GB · RAM 12GB|||14970/16490||na|
 Điện thoại|Samsung|Galaxy A56|128GB · RAM 8GB|8990/9810|||9990|na|
-Điện thoại|Samsung|Galaxy A37|128GB · RAM 6GB|||10660/11190||na|
 Điện thoại|Samsung|Galaxy A37|128GB · RAM 8GB|10010/11790|9990/11790|10010/11790|9990/11790|na|9990/11790
-Điện thoại|Samsung|Galaxy A37|256GB · RAM 8GB|||13410/13990||na|
 Điện thoại|Samsung|Galaxy A27|128GB · RAM 6GB|8400/9090|8490/9090|8400/9090|8290/9090|na|8490/9090
-Điện thoại|Samsung|Galaxy A27|128GB · RAM 8GB|||8960/10190||na|
 Điện thoại|Samsung|Galaxy A26|128GB · RAM 8GB||7100/7390||6790/7390|na|
-Điện thoại|Samsung|Galaxy A26|256GB · RAM 8GB|||7240/8390||na|
 Điện thoại|Samsung|Galaxy S26|256GB · RAM 12GB|22290/29990|22490/29990|22290/29990|21490/29990|na|
 Điện thoại|Samsung|Galaxy S26|512GB · RAM 12GB|24120/35990|23990/35990|24210/35990|26490/35990|na|25990/31990
 Điện thoại|Samsung|Galaxy S26 FE|128GB · RAM 8GB|16490/18990|15290/18990|16500/18990|16490/18990|na|16490/18990
-Điện thoại|Samsung|Galaxy S26 FE|256GB · RAM 8GB|||20350/21990||na|
 Điện thoại|Samsung|Galaxy S26 Ultra|256GB · RAM 12GB|32020/40990|32490/40990|32030/40990|31490/40990|na|31490/36990
 Điện thoại|Samsung|Galaxy S26 Ultra|512GB · RAM 12GB|36020/46990|35990/42990|36020/46990|35490/46990|na|37490/42990
 Điện thoại|Samsung|Galaxy S26 Ultra|1TB · RAM 16GB||||42990/58990|na|
@@ -104,56 +232,36 @@ window.DATA_TXT=`Điện thoại|Apple|iPhone 18 Pro|256GB|37590/39690|36990/389
 Điện thoại|Samsung|Galaxy S25|512GB · RAM 12GB||||26490|na|
 Điện thoại|Samsung|Galaxy S25 Edge|256GB · RAM 12GB|19990/29450|20450/29450||17990/29490|na|
 Điện thoại|Samsung|Galaxy S25 FE|128GB · RAM 8GB|13590/16690|12490/16690|12920/16690|16690|na|
-Điện thoại|Samsung|Galaxy S25 FE|256GB · RAM 8GB|||16310/19690||na|
 Điện thoại|Samsung|Galaxy S25 FE|512GB · RAM 8GB||||25690|na|
 Điện thoại|Samsung|Galaxy S25 Ultra|256GB · RAM 12GB|25990/33380|24990/33380|25530/33380|25990/33380|na|
 Điện thoại|Samsung|Galaxy S25 Ultra|512GB · RAM 12GB|27490/39490|27990/36810|27530/39490|39490|na|
 Điện thoại|Samsung|Galaxy S25 Ultra|1TB · RAM 12GB||||44490|na|
 Điện thoại|Samsung|Galaxy S25+|256GB · RAM 12GB|20990/26500|||26990|na|
 Điện thoại|Samsung|Galaxy S25+|512GB · RAM 12GB||||30490|na|
-Điện thoại|Samsung|Galaxy S24 FE|128GB · RAM 8GB||12490/16690||16990|na|
 Điện thoại|Samsung|Galaxy S24+|256GB · RAM 12GB|15490/18650|||26990|na|
-Điện thoại|Samsung|Galaxy A18|128GB · RAM 4GB|||6250/6590||na|
 Điện thoại|Samsung|Galaxy A18|128GB · RAM 6GB|7190|7190|7040/7190|6790/7190|na|6790/7190
-Điện thoại|Samsung|Galaxy A18|128GB · RAM 8GB|||8120/8490||na|
-Điện thoại|Samsung|Galaxy A17|128GB · RAM 4GB|||5000/5690||na|
 Điện thoại|Samsung|Galaxy A17|128GB · RAM 8GB||6990/7190|||na|5690/6190
-Điện thoại|Samsung|Galaxy A17|256GB · RAM 8GB|||6060/6890||na|
 Điện thoại|Samsung|Galaxy A17 5G|128GB · RAM 8GB|7220/8790|7300/8790|7220/8790|7190/8790|na|7990/8790
-Điện thoại|Samsung|Galaxy A17 5G|256GB · RAM 8GB|||7530/7990||na|
 Điện thoại|Samsung|Galaxy A08|64GB · RAM 4GB|4690/4790|4790|4690/4790|4590/4790|na|4590/4790
-Điện thoại|Samsung|Galaxy A08|128GB · RAM 4GB|||4910/5590||na|
 Điện thoại|Samsung|Galaxy Z Flip8|256GB · RAM 12GB|26070/31990|26490/31990|26070/31990|25990/31990|na|27990/31990
-Điện thoại|Samsung|Galaxy Z Flip8|512GB · RAM 12GB|||35230/37990||na|
 Điện thoại|Samsung|Galaxy Z Fold8|256GB · RAM 12GB|39990/46990|38990/46990|39990/46990|39990/46990|na|40990/46990
 Điện thoại|Samsung|Galaxy Z Fold8|512GB · RAM 12GB|47550/52990|45990/52990|47550/52990|46490/52990|na|47990/52990
 Điện thoại|Samsung|Galaxy Z Fold8|1TB · RAM 16GB|51990/64990|63990/64990|52140/64990|54490/64990|na|
 Điện thoại|Samsung|Galaxy Z Fold8 Ultra|256GB · RAM 12GB|47550/52990|45990/52990|47550/52990|46490/52990|na|47990/52990
 Điện thoại|Samsung|Galaxy Z Fold8 Ultra|512GB · RAM 12GB|50990/58990|50990/58990|51100/58990|51990/58990|na|53490/58990
 Điện thoại|Samsung|Galaxy Z Fold8 Ultra|1TB · RAM 16GB|56990/70990||57160/70990|59990/70990|na|
-Điện thoại|Samsung|Galaxy A07|64GB · RAM 4GB|||3310/3890||na|
 Điện thoại|Samsung|Galaxy A07|128GB · RAM 4GB|3650/4590|4190||3890/4190|na|
-Điện thoại|Samsung|Galaxy A07|128GB · RAM 6GB|||3880/4490||na|
 Điện thoại|Samsung|Galaxy A07 5G|128GB · RAM 4GB|5010/5890|5010/5890|4900/5890|5090/5890|na|4890/5090
-Điện thoại|Samsung|Galaxy A07 5G|128GB · RAM 6GB|||6150/6990||na|
-Điện thoại|Samsung|Galaxy A07s|64GB · RAM 4GB|||3680/4190||na|
 Điện thoại|Samsung|Galaxy Z Flip7|256GB · RAM 12GB||25490/28990|28990|18490/28990|na|
 Điện thoại|Samsung|Galaxy Z Flip7|512GB · RAM 12GB||29990/32990|34990|21490/34990|na|
-Điện thoại|Samsung|Galaxy Z Flip7 FE|128GB · RAM 8GB|||18250/22990||na|
-Điện thoại|Samsung|Galaxy Z Flip7 FE|256GB · RAM 8GB|||25990||na|
 Điện thoại|Samsung|Galaxy Z Fold7|256GB · RAM 12GB|34990/46990||35080/46990|33990/46990|na|
 Điện thoại|Samsung|Galaxy Z Fold7|512GB · RAM 12GB||||37990/52990|na|
-Điện thoại|Samsung|Galaxy A06 5G|128GB · RAM 4GB||3920|||na|
 Điện thoại|Samsung|Galaxy Z Fold6|256GB · RAM 12GB|23990/43990|||43990|na|
-Điện thoại|TECNO|Tecno Spark 50|128GB · RAM 4GB|3890/4990|4190/4990|4090/4990|4790/4990|na|
+Điện thoại|TECNO|TECNO Spark 50|128GB · RAM 4GB|3890/4990|||4790/4990|na|
 Điện thoại|TECNO|Tecno Camon 40|128GB · RAM 8GB|4990/5890|||3850/5890|na|
-Điện thoại|TECNO|Tecno Spark 40|256GB · RAM 8GB||3890/4190||4190|na|
-Điện thoại|TECNO|Tecno Spark Go 3|64GB · RAM 4GB|2990/3690|3090/3690|3100/3690|3490/3690|na|
+Điện thoại|TECNO|TECNO Spark Go 3|64GB · RAM 4GB|2990/3690|||3490/3690|na|
 Điện thoại|TECNO|Tecno Pova Curve 2 5G|128GB · RAM 8GB|7370/10990|7990/10990||8390/10990|na|
-Điện thoại|Xiaomi|POCO C95 Pro|128GB · RAM 6GB||5490/6490|5960/6490|6090/6490|na|
 Điện thoại|Xiaomi|Poco C71|128GB · RAM 4GB||||3990|na|2390/3190
-Điện thoại|Xiaomi|Xiaomi 18 Pro|512GB · RAM 12GB||39090/44990||40990/44990|na|
-Điện thoại|Xiaomi|Xiaomi 18 Pro Max|512GB · RAM 12GB||42030/47990||43990/47990|na|
 Điện thoại|Xiaomi|Redmi 17|256GB · RAM 6GB|7140/7490|7140/7490||5990/7490|na|
 Điện thoại|Xiaomi|Redmi 17 5G|128GB · RAM 4GB|6160/6490|6160/6490|6160/6490|5490/6490|na|5290/6490
 Điện thoại|Xiaomi|Redmi Note 17|128GB · RAM 4GB|6550/6990|6550/6990||5490/6990|na|
@@ -163,42 +271,84 @@ window.DATA_TXT=`Điện thoại|Apple|iPhone 18 Pro|256GB|37590/39690|36990/389
 Điện thoại|Xiaomi|Xiaomi 17 Ultra 5G|512GB · RAM 16GB|34990/47990|33990/47990||33490/39990|na|
 Điện thoại|Xiaomi|Xiaomi 17T 5G|512GB · RAM 12GB|15870/20990|15870/20990||15490/20990|na|
 Điện thoại|Xiaomi|Xiaomi 17T Pro 5G|512GB · RAM 12GB|21290/24990|21290/24990||20490/24990|na|
-Điện thoại|Xiaomi|Redmi 15 5G|128GB · RAM 4GB|||4570/5690||na|4490/5690
 Điện thoại|Xiaomi|Redmi 15 5G|256GB · RAM 8GB||||5990/6690|na|5490/6690
 Điện thoại|Xiaomi|Redmi 15C|128GB · RAM 4GB||4190/4690||4290/4690|na|3190/3690
 Điện thoại|Xiaomi|Redmi 15C|256GB · RAM 8GB||||5690|na|4590/5690
 Điện thoại|Xiaomi|Redmi Note 15|128GB · RAM 6GB|4990/5990|4990/5990||4490|na|4990/5990
 Điện thoại|Xiaomi|Redmi Note 15 5G|128GB · RAM 6GB|5990/7490|6790/7490||5190|na|6090/7490
-Điện thoại|Xiaomi|Redmi Note 15 Pro|256GB · RAM 8GB|||6910/8990||na|7490/8990
 Điện thoại|Xiaomi|Redmi Note 15 Pro|256GB · RAM 12GB|7499/10090|9290/10090||7490|na|7990/10090
 Điện thoại|Xiaomi|Redmi Note 15 Pro 5G|256GB · RAM 12GB|8999/11490|||8990|na|
-Điện thoại|Xiaomi|Xiaomi 15T Pro 5G|512GB · RAM 12GB||16990/19490||19490|na|
 Điện thoại|Xiaomi|Redmi Note 14|128GB · RAM 6GB||||4900|na|4190/4900
 Điện thoại|Xiaomi|Redmi Note 14 5G|256GB · RAM 8GB||||6490/7160|na|5790/7190
 Điện thoại|Xiaomi|Redmi Note 14 Pro Plus 5G|256GB · RAM 8GB|7390/10800|||7890/10800|na|
 Điện thoại|Xiaomi|Xiaomi 14T 5G|512GB · RAM 12GB|11290/13740|||13740|na|
-Điện thoại|Xiaomi|POCO F9 Ultra 5G|256GB · RAM 12GB|22990/29990||23390/29990||na|
-Điện thoại|Xiaomi|Poco F8 Pro 5G|256GB · RAM 12GB|14990/18990|15990|||na|
 Điện thoại|Xiaomi|Redmi A7|64GB · RAM 3GB|3090/4090|3090/4090|3300/4090|3790/3990|na|
-Điện thoại|Xiaomi|Redmi A7 Pro|64GB · RAM 4GB|||3650/4490||na|3490/4190
 Điện thoại|Xiaomi|Redmi A7 Pro|128GB · RAM 4GB|4140/5290|4140/5290||4290/4490|na|4290/4990
-Điện thoại|itel|Itel P55 Plus|256GB · RAM 8GB|3590/3990|3490/3990|||na|
 Điện thoại|nubia|Nubia V80 Design|128GB · RAM 4GB|3790/4990|3700/4290|3700/4290|3690|na|
-Điện thoại|nubia|Nubia V80 Design|128GB · RAM 8GB|4990/6490|4690/4990|||na|
-Điện thoại|nubia|Nubia V80 Max|128GB · RAM 4GB||3600/4190||3590|na|
 Điện thoại|nubia|Nubia V80 Max|128GB · RAM 6GB|3890/4990|3890/4590|3890/4590|3890|na|
-Điện thoại|nubia|Nubia V80 Max|256GB · RAM 8GB|5490/6490|5490|||na|
-Điện thoại|nubia|Nubia V70 Max|128GB · RAM 6GB|2590|3490/3990|||na|
-Điện thoại|nubia|Nubia A57|64GB · RAM 4GB|3590/3990|3390/3590|||na|
-Điện thoại|nubia|Nubia A57|128GB · RAM 4GB|3790/3990|3590/3790|||na|
-Điện thoại|nubia|Nubia A56|128GB · RAM 4GB|3050/3590||3320/3390||na|
-Điện thoại|nubia|Nubia A36|64GB · RAM 4GB|3190/3390||2930/2990||na|
-Điện thoại|nubia|Nubia Neo 5 5G|128GB · RAM 8GB|5990/7490|5990/7490|||na|
-Điện thoại|nubia|Nubia Neo 5 5G|256GB · RAM 8GB|6990/8490|6990/8490|||na|
-Điện thoại|nubia|Nubia Neo 5 Max 5G|256GB · RAM 8GB|8390/9290|8390/9290|||na|
-Điện thoại|nubia|Nubia Neo 5 Max 5G|512GB · RAM 8GB|9390/10290|9390/10290|||na|
-Điện thoại|realme|realme C100 4G|128GB · RAM 6GB|||7210/8790||na|5590/7690
-Điện thoại|vivo|vivo V60 Lite 5G|256GB · RAM 8GB|||9780/10490|8990/10490|na|
+Điện thoại|Apple|iPhone 15|512GB|||||29290/33990|
+Điện thoại|HONOR|HONOR 600 Lite 5G|256GB · RAM 8GB|||8990/10990||na|
+Điện thoại|HONOR|HONOR 600s 5G|128GB · RAM 6GB||8590/10490|8590/10490||na|
+Điện thoại|HONOR|HONOR X9e Pro 5G|128GB · RAM 6GB||12990/16490|12990/16490||na|
+Điện thoại|HONOR|HONOR X5c Plus|64GB · RAM 4GB||3490/3690|3190/3690||na|
+Điện thoại|HONOR|HONOR X5c Plus|128GB · RAM 4GB||3790/3990|||na|
+Điện thoại|OPPO|OPPO Find X10 Pro Max 5G|512GB · RAM 16GB||45990/49990|45990/49990||na|
+Điện thoại|OPPO|OPPO Find X9 Ultra 5G|512GB · RAM 12GB||39990/49990|39990/49990||na|
+Điện thoại|OPPO|OPPO Find X9s 5G|256GB · RAM 12GB||26390/29990|||na|
+Điện thoại|OPPO|OPPO A6 Pro|128GB · RAM 8GB||8290|||na|
+Điện thoại|OPPO|OPPO Find N6 5G|512GB · RAM 16GB||54690/64990|54690/64990||na|
+Điện thoại|OPPO|OPPO Find N3 5G|512GB · RAM 16GB||22990/44180|||na|
+Điện thoại|OPPO|OPPO Find N3 Flip 5G|256GB · RAM 12GB|||13120/22580||na|
+Điện thoại|Samsung|Galaxy A57|256GB · RAM 8GB|||14680/15490||na|
+Điện thoại|Samsung|Galaxy A57|256GB · RAM 12GB|||14970/16490||na|
+Điện thoại|Samsung|Galaxy A37|128GB · RAM 6GB|||10660/11190||na|
+Điện thoại|Samsung|Galaxy A37|256GB · RAM 8GB|||13410/13990||na|
+Điện thoại|Samsung|Galaxy A27|128GB · RAM 8GB|||8960/10190||na|
+Điện thoại|Samsung|Galaxy A26|256GB · RAM 8GB|||7240/8390||na|
+Điện thoại|Samsung|Galaxy S26 FE|256GB · RAM 8GB|||20350/21990||na|
+Điện thoại|Samsung|Galaxy S25 FE|256GB · RAM 8GB|||16310/19690||na|
+Điện thoại|Samsung|Galaxy S24 FE|128GB · RAM 8GB||12490/16690|||na|
+Điện thoại|Samsung|Galaxy A18|128GB · RAM 4GB|||6250/6590||na|
+Điện thoại|Samsung|Galaxy A18|128GB · RAM 8GB|||8120/8490||na|
+Điện thoại|Samsung|Galaxy A17|128GB · RAM 4GB|||5000/5690||na|
+Điện thoại|Samsung|Galaxy A17|256GB · RAM 8GB|||6060/6890||na|
+Điện thoại|Samsung|Galaxy A17 5G|256GB · RAM 8GB|||7530/7990||na|
+Điện thoại|Samsung|Galaxy A08|128GB · RAM 4GB|||4910/5590||na|
+Điện thoại|Samsung|Galaxy Z Flip8|512GB · RAM 12GB|||35230/37990||na|
+Điện thoại|Samsung|Galaxy A07|64GB · RAM 4GB|||3310/3890||na|
+Điện thoại|Samsung|Galaxy A07|128GB · RAM 6GB|||3880/4490||na|
+Điện thoại|Samsung|Galaxy A07 5G|128GB · RAM 6GB|||6150/6990||na|
+Điện thoại|Samsung|Galaxy A07s|64GB · RAM 4GB|||3680/4190||na|
+Điện thoại|Samsung|Galaxy Z Flip7 FE|128GB · RAM 8GB|||18250/22990||na|
+Điện thoại|Samsung|Galaxy Z Flip7 FE|256GB · RAM 8GB|||25990||na|
+Điện thoại|Samsung|Galaxy A06 5G|128GB · RAM 4GB||3920|||na|
+Điện thoại|TECNO|Tecno Spark 50|128GB · RAM 4GB||4190/4990|4090/4990||na|
+Điện thoại|TECNO|Tecno Spark 40|256GB · RAM 8GB||3890/4190|||na|
+Điện thoại|TECNO|Tecno Spark Go 3|64GB · RAM 4GB||3090/3690|3100/3690||na|
+Điện thoại|Xiaomi|POCO C95 Pro|128GB · RAM 6GB||5490/6490|5960/6490||na|
+Điện thoại|Xiaomi|Xiaomi 18 Pro|512GB · RAM 12GB||39090/44990|||na|
+Điện thoại|Xiaomi|Xiaomi 18 Pro Max|512GB · RAM 12GB||42030/47990|||na|
+Điện thoại|Xiaomi|Redmi 15 5G|128GB · RAM 4GB|||4570/5690||na|
+Điện thoại|Xiaomi|Redmi Note 15 Pro|256GB · RAM 8GB|||6910/8990||na|
+Điện thoại|Xiaomi|Xiaomi 15T Pro 5G|512GB · RAM 12GB||16990/19490|||na|
+Điện thoại|Xiaomi|POCO F9 Ultra 5G|256GB · RAM 12GB|||23390/29990||na|
+Điện thoại|Xiaomi|Poco F8 Pro 5G|256GB · RAM 12GB||15990|||na|
+Điện thoại|Xiaomi|Redmi A7 Pro|64GB · RAM 4GB|||3650/4490||na|
+Điện thoại|itel|Itel P55 Plus|256GB · RAM 8GB||3490/3990|||na|
+Điện thoại|nubia|Nubia V80 Design|128GB · RAM 8GB||4690/4990|||na|
+Điện thoại|nubia|Nubia V80 Max|128GB · RAM 4GB||3600/4190|||na|
+Điện thoại|nubia|Nubia V80 Max|256GB · RAM 8GB||5490|||na|
+Điện thoại|nubia|Nubia V70 Max|128GB · RAM 6GB||3490/3990|||na|
+Điện thoại|nubia|Nubia A57|64GB · RAM 4GB||3390/3590|||na|
+Điện thoại|nubia|Nubia A57|128GB · RAM 4GB||3590/3790|||na|
+Điện thoại|nubia|Nubia A56|128GB · RAM 4GB|||3320/3390||na|
+Điện thoại|nubia|Nubia A36|64GB · RAM 4GB|||2930/2990||na|
+Điện thoại|nubia|Nubia Neo 5 5G|128GB · RAM 8GB||5990/7490|||na|
+Điện thoại|nubia|Nubia Neo 5 5G|256GB · RAM 8GB||6990/8490|||na|
+Điện thoại|nubia|Nubia Neo 5 Max 5G|256GB · RAM 8GB||8390/9290|||na|
+Điện thoại|nubia|Nubia Neo 5 Max 5G|512GB · RAM 8GB||9390/10290|||na|
+Điện thoại|realme|realme C100 4G|128GB · RAM 6GB|||7210/8790||na|
+Điện thoại|vivo|vivo V60 Lite 5G|256GB · RAM 8GB|||9780/10490||na|
 Máy tính bảng|Apple|iPad mini (A20 Pro, 2026)|5G 128GB|23690/24090|23490/23690|23690|22990/23690|23690/23699|23690
 Máy tính bảng|Apple|iPad mini (A20 Pro, 2026)|5G 256GB|26490/26990|26290/26490|26490|25990/26490|26490/26499|26490
 Máy tính bảng|Apple|iPad mini (A20 Pro, 2026)|5G Nano 256GB|29290/29790|29090/29290|29290|28690/29290|29290/29299|29290
@@ -241,7 +391,6 @@ Máy tính bảng|Apple|iPad Pro M5 13 inch|Wi-Fi 512GB|49590/52090|49590/51190|
 Máy tính bảng|Apple|iPad Pro M5 13 inch|Wi-Fi 1TB||||57990/61490|61990|61490/62390
 Máy tính bảng|Apple|iPad Pro M5 13 inch|Wi-Fi 2TB|||||75990|75490/76390
 Máy tính bảng|Apple|iPad Pro M5 13 inch|Wi-Fi Nano 1TB||||59990/64490||
-Máy tính bảng|Apple|iPad Pro M5 13 inch|Wi-Fi Nano 2TB||77190/79190||||
 Máy tính bảng|Apple|iPad Air M4 11 inch|5G 128GB|24690/25690|24690/25190|24890/25190|23990/25190|23490/24190|22190/25190
 Máy tính bảng|Apple|iPad Air M4 11 inch|5G 256GB||27490/27990||25890/27990||25790/27990
 Máy tính bảng|Apple|iPad Air M4 11 inch|5G 512GB||||33590||32290/33590
@@ -261,51 +410,52 @@ Máy tính bảng|Apple|iPad Air M4 13 inch|Wi-Fi 1TB|42390/44090|||39990/43290|
 Máy tính bảng|HONOR|HONOR Pad X9B Max|Wi-Fi 128GB|12600/12990|12990|12100/12990|12590/12990|na|11490/12990
 Máy tính bảng|HONOR|HONOR Pad X8b|Wi-Fi 128GB|6499/7490|5990/6990|6590/7490|6590/7490|na|6490/7490
 Máy tính bảng|HONOR|HONOR Pad X7B|Wi-Fi 128GB|5290/6490|5990/6490|5290/6490|5490/6490|na|5490/6490
-Máy tính bảng|Huawei|Huawei MatePad 11.5 2026|Wi-Fi 128GB||10490/11490||10490/11490|na|
-Máy tính bảng|Huawei|Huawei MatePad SE 11|Wi-Fi 128GB||4290/6390||4290/6390|na|
-Máy tính bảng|Lenovo|Lenovo Legion Tab Gen 5|Wi-Fi 256GB|19600/23990|19590/23990|20910/23990||na|
-Máy tính bảng|Lenovo|Lenovo Legion Tab Gen 3|Wi-Fi 256GB|10470/15990|11270/15990|10470/15990||na|
 Máy tính bảng|OPPO|OPPO Pad 5|Wi-Fi 256GB|13710/14250|13710/13990|13490/13990|13990|na|
 Máy tính bảng|Samsung|Galaxy Tab S12 Ultra|5G 256GB|40990/44990|40990/44990|40150/44990|40990/44990|na|
 Máy tính bảng|Samsung|Galaxy Tab S12 Ultra|Wi-Fi 256GB|35990/39990|35990/39990|36030/39990||na|
 Máy tính bảng|Samsung|Galaxy Tab S12+|5G 256GB|33990/37990|33990/37990|34030/37990|33990/37990|na|
 Máy tính bảng|Samsung|Galaxy Tab S12+|Wi-Fi 256GB|30990/34990|30990/34990|31030/34990|30990/34990|na|
 Máy tính bảng|Samsung|Galaxy Tab A11|5G 64GB|3790/4390|3690/4390|3690/4390|3690/4390|na|4190/4390
-Máy tính bảng|Samsung|Galaxy Tab A11|5G 128GB|||6640/7290||na|
-Máy tính bảng|Samsung|Galaxy Tab A11|Wi-Fi 128GB|||5560/6190||na|
 Máy tính bảng|Samsung|Galaxy Tab A11+|5G 128GB|8290/8890|8590/8890|8290/8890|7990/8890|na|8190/8890
-Máy tính bảng|Samsung|Galaxy Tab A11+|5G 256GB||10390/10690|10170/10690||na|
-Máy tính bảng|Samsung|Galaxy Tab A11+|Wi-Fi 128GB||7290/7590|6830/7590||na|
 Máy tính bảng|Samsung|Galaxy Tab A11+|Wi-Fi 256GB|8690/9390|9090/9390|8600/9390|8490/9390|na|8790/9390
 Máy tính bảng|Samsung|Galaxy Tab S11|5G 128GB|24990/28490|24490/26190|24720/28490|23990/26190|na|
 Máy tính bảng|Samsung|Galaxy Tab S11|5G 256GB|27690/31990|27490/28690|27050/31990||na|
 Máy tính bảng|Samsung|Galaxy Tab S11|Wi-Fi 128GB|20990/22490|20490/22490|21010/24990|17990/22490|na|
 Máy tính bảng|Samsung|Galaxy Tab S11|Wi-Fi 256GB|23990/28490|23490/24990|24010/28490||na|
 Máy tính bảng|Samsung|Galaxy Tab S11 Ultra|5G 256GB||34490/36490||36490|na|
-Máy tính bảng|Samsung|Galaxy Tab S11 Ultra|5G 1TB||51990/53990|44610/53990||na|
 Máy tính bảng|Samsung|Galaxy Tab S10 FE|5G 128GB|14590/16190|13790/16190|13560/16190|13690/16190|na|
 Máy tính bảng|Samsung|Galaxy Tab S10 FE|5G 256GB|17190/19190|16990/19190|16800/19190||na|
 Máy tính bảng|Samsung|Galaxy Tab S10 FE|Wi-Fi 128GB|11110/13690|10990/13690|11110/13690|13690|na|12490/13690
 Máy tính bảng|Samsung|Galaxy Tab S10 FE|Wi-Fi 256GB|13990/16690|15690/16690|14000/16690||na|
-Máy tính bảng|Samsung|Galaxy Tab S10 FE+|5G 128GB||17650/18650|||na|
 Máy tính bảng|Samsung|Galaxy Tab S10 FE+|Wi-Fi 128GB|||14940/17490|17490|na|
 Máy tính bảng|Samsung|Galaxy Tab S10 FE+|Wi-Fi 256GB|15690/20490|16990/20490|15730/20490||na|
-Máy tính bảng|Samsung|Galaxy Tab S10 Lite|5G 128GB|||10060/11490||na|
 Máy tính bảng|Samsung|Galaxy Tab S10 Lite|Wi-Fi 128GB|8990/9990|8790/9990|8990/9990||na|8990/9990
-Máy tính bảng|Samsung|Galaxy Tab S10 Lite|Wi-Fi 256GB|||10440/12190||na|
 Máy tính bảng|Samsung|Galaxy Tab S10 Ultra|5G 256GB||||33990|na|
 Máy tính bảng|Samsung|Galaxy Tab S10 Ultra|5G 1TB||37720/39720||39990|na|39990
 Máy tính bảng|Samsung|Galaxy Tab S10 Ultra|Wi-Fi 256GB||||29990|na|
 Máy tính bảng|Samsung|Galaxy Tab S10+|5G 256GB|22590/28470|28990/30990||18490/30990|na|
 Máy tính bảng|Samsung|Galaxy Tab S10+|Wi-Fi 256GB|19690/25520|25390/27390||18990/27390|na|
-Máy tính bảng|Xiaomi|Redmi Pad SE 8.7|Wi-Fi 128GB||3990/4690||2690/3920|na|
 Máy tính bảng|Xiaomi|Xiaomi Pad 8|Wi-Fi 128GB|11990/12990|||10490/12990|na|
 Máy tính bảng|Xiaomi|Xiaomi Pad 8 Pro|Wi-Fi 128GB|13370/16990|||14990/16990|na|
 Máy tính bảng|Xiaomi|Redmi Pad 2|Wi-Fi 128GB|6490/6690|||6690|na|
 Máy tính bảng|Xiaomi|Redmi Pad 2|Wi-Fi 256GB|5380/6690|5290/6690|7130/7690|5690/6690|na|
-Máy tính bảng|Xiaomi|Redmi Pad 2 9.7|Wi-Fi 64GB||4790/4990||4390/4990|na|
-Máy tính bảng|Xiaomi|Redmi Pad 2 9.7 4G|5G 64GB||5690/5990||4890/5990|na|
 Máy tính bảng|Xiaomi|Redmi Pad 2 Pro 5G|5G 128GB|9270/10990|9190/10990|9270/10990|8190/10990|na|
+Máy tính bảng|Apple|iPad Pro M5 13 inch|Wi-Fi Nano 2TB||77190/79190||||
+Máy tính bảng|Huawei|Huawei MatePad 11.5 2026|Wi-Fi 128GB||10490/11490|||na|
+Máy tính bảng|Huawei|Huawei MatePad SE 11|Wi-Fi 128GB||4290/6390|||na|
+Máy tính bảng|Lenovo|Lenovo Legion Tab Gen 5|Wi-Fi 256GB||19590/23990|20910/23990||na|
+Máy tính bảng|Lenovo|Lenovo Legion Tab Gen 3|Wi-Fi 256GB||11270/15990|10470/15990||na|
+Máy tính bảng|Samsung|Galaxy Tab A11|5G 128GB|||6640/7290||na|
+Máy tính bảng|Samsung|Galaxy Tab A11|Wi-Fi 128GB|||5560/6190||na|
+Máy tính bảng|Samsung|Galaxy Tab A11+|5G 256GB||10390/10690|10170/10690||na|
+Máy tính bảng|Samsung|Galaxy Tab A11+|Wi-Fi 128GB||7290/7590|6830/7590||na|
+Máy tính bảng|Samsung|Galaxy Tab S11 Ultra|5G 1TB||51990/53990|44610/53990||na|
+Máy tính bảng|Samsung|Galaxy Tab S10 FE+|5G 128GB||17650/18650|||na|
+Máy tính bảng|Samsung|Galaxy Tab S10 Lite|5G 128GB|||10060/11490||na|
+Máy tính bảng|Samsung|Galaxy Tab S10 Lite|Wi-Fi 256GB|||10440/12190||na|
+Máy tính bảng|Xiaomi|Redmi Pad SE 8.7|Wi-Fi 128GB||3990/4690|||na|
+Máy tính bảng|Xiaomi|Redmi Pad 2 9.7|Wi-Fi 64GB||4790/4990|||na|
+Máy tính bảng|Xiaomi|Redmi Pad 2 9.7 4G|5G 64GB||5690/5990|||na|
 Mac|Apple|MacBook Air 13" M5|10CPU/10GPU · 16GB/512GB · Sạc 30W|37790/39490|||||
 Mac|Apple|MacBook Air 13" M5|10CPU/10GPU · 16GB/512GB · Sạc 35W|||||36990/37990|37290/38740
 Mac|Apple|MacBook Air 13" M5|10CPU/8GPU · 16GB/512GB · Sạc 30W|34890/36690|34490/35990|34890/35990||33490/35190|33790/35990
@@ -314,15 +464,10 @@ Mac|Apple|MacBook Air 13" M5|10CPU/10GPU · 16GB/1TB · Sạc 35W|39890/45090|42
 Mac|Apple|MacBook Air 13" M5|10CPU/10GPU · 16GB/1TB · Sạc 70W|39890/45090|||||
 Mac|Apple|MacBook Air 13" M5|10CPU/10GPU · 24GB/512GB · Sạc 35W|||39990/41490||39590/40990|39090/41490
 Mac|Apple|MacBook Air 13" M5|10CPU/10GPU · 24GB/512GB · Sạc 70W|39990/42290|39990/41490|39990/41490|||
-Mac|Apple|MacBook Air 13" M5|10CPU/8GPU · 24GB/512GB · Sạc 70W|||||35990/43590|
 Mac|Apple|MacBook Air 13" M5|10CPU/10GPU · 24GB/1TB · Sạc 35W|46590/50690|46990/49790|46890/49690||45790/48590|46090/49740
 Mac|Apple|MacBook Air 13" M5|10CPU/10GPU · 24GB/1TB · Sạc 70W|46990/50690|||||
-Mac|Apple|MacBook Air 13" M5|10CPU/10GPU · 32GB/512GB · Sạc 35W|||45190/46990|||
 Mac|Apple|MacBook Air 13" M5|10CPU/10GPU · 32GB/512GB · Sạc 70W|43990/47890|||||
-Mac|Apple|MacBook Air 13" M5|10CPU/10GPU · 32GB/1TB · Sạc 35W|||53690/55190|||
 Mac|Apple|MacBook Air 13" M5|10CPU/10GPU · 32GB/1TB · Sạc 70W|53690/56290|51990/55290||||
-Mac|Apple|MacBook Air 13" M5|10CPU/10GPU · 32GB/2TB · Sạc 70W||59990/68990||||
-Mac|Apple|MacBook Air 13" M5|10CPU/10GPU · 32GB/4TB · Sạc 70W||74990/96490||||
 Mac|Apple|MacBook Air 15" M5|10CPU/10GPU · 16GB/512GB · Sạc 35W|40390/42790|40390/41990|40390/41990||40390/41190|39790/41990
 Mac|Apple|MacBook Air 15" M5|10CPU/10GPU · 16GB/512GB · Sạc 70W|40390/42790||40690/41990|||
 Mac|Apple|MacBook Air 15" M5|10CPU/10GPU · 16GB/1TB · Sạc 35W|47190/51190|47190/50290|47190/50190||49090/49990|46690/50240
@@ -330,104 +475,42 @@ Mac|Apple|MacBook Air 15" M5|10CPU/10GPU · 24GB/512GB · Sạc 35W|||45490/4749
 Mac|Apple|MacBook Air 15" M5|10CPU/10GPU · 24GB/512GB · Sạc 70W|46190/49890|44990/47490|44990/47490|||
 Mac|Apple|MacBook Air 15" M5|10CPU/10GPU · 24GB/1TB · Sạc 35W|51990/56790|52990/55790|52690/55690||54590|52790/55740
 Mac|Apple|MacBook Air 15" M5|10CPU/10GPU · 24GB/1TB · Sạc 70W|52990/56790|||||
-Mac|Apple|MacBook Air 15" M5|10CPU/10GPU · 32GB/512GB · Sạc 35W|||51990/52990|||
-Mac|Apple|MacBook Air 15" M5|10CPU/10GPU · 32GB/1TB · Sạc 35W|||58590/61190|||
 Mac|Apple|MacBook Air 15" M5|10CPU/10GPU · 32GB/1TB · Sạc 70W|58990/62390|55990/61290||||
-Mac|Apple|MacBook Air 15" M5|10CPU/10GPU · 32GB/2TB · Sạc 70W||62990/74990||||
-Mac|Apple|MacBook Air 15" M5|10CPU/10GPU · 32GB/4TB · Sạc 70W||78990/102490||||
-Mac|Apple|MacBook Air 13" M4|10CPU/8GPU · 16GB/256GB · Sạc 30W|||26490|||
-Mac|Apple|MacBook Air 13" M4|10CPU/8GPU · 16GB/256GB · Sạc 70W|||27090|||
 Mac|Apple|MacBook Air 13" M4|10CPU/10GPU · 16GB/512GB · Sạc 35W|||31690|||29790/31990
-Mac|Apple|MacBook Air 13" M4|10CPU/10GPU · 16GB/1TB · Sạc 35W|||92690/92990|||
-Mac|Apple|MacBook Air 13" M4|10CPU/10GPU · 24GB/512GB · Sạc 35W|||92690/92990|||
 Mac|Apple|MacBook Air 13" M4|10CPU/10GPU · 24GB/512GB · Sạc 70W|31680/40690|||||
-Mac|Apple|MacBook Air 13" M4|10CPU/10GPU · 24GB/1TB · Sạc 35W|||92690/92990|||
-Mac|Apple|MacBook Air 15" M4|10CPU/10GPU · 16GB/256GB · Sạc 35W|||31390|||
 Mac|Apple|MacBook Pro 14" M6|12CPU/12GPU · 16GB/1TB · Sạc 70W|54690/55990|54490/54990|54690/54990||54490/54999|54190/54990
-Mac|Apple|MacBook Pro 14" M6|12CPU/12GPU · 16GB/1TB · Sạc 96W||54990/55490||||
 Mac|Apple|MacBook Pro 14" M6|12CPU/12GPU · 24GB/1TB · Sạc 70W|60190/61590|59990/60490|60190/60490||59990/60499|59790/60490
-Mac|Apple|MacBook Pro 14" M6|12CPU/12GPU · 24GB/1TB · Sạc 96W||60490/60990||||
-Mac|Apple|MacBook Pro 14" M6|12CPU/12GPU · 24GB/1TB · màn Nano · Sạc 96W||64590/65090||||
 Mac|Apple|MacBook Pro 14" M6|12CPU/12GPU · 32GB/1TB · Sạc 70W|65690/67190|65490/65990|65690/65990||65490/65999|65190/65990
-Mac|Apple|MacBook Pro 14" M6|12CPU/12GPU · 32GB/2TB · Sạc 96W||79690/80190||||
-Mac|Apple|MacBook Pro 14" M5|10CPU/10GPU · 16GB/512GB · Sạc 70W|||51990||49990|
 Mac|Apple|MacBook Pro 14" M5|10CPU/10GPU · 16GB/1TB · Sạc 70W||51990/54990|52190/54990||52990/54590|51390/54990
 Mac|Apple|MacBook Pro 14" M5|10CPU/10GPU · 16GB/1TB · Sạc 96W|52990/56490|52990/55490||||
-Mac|Apple|MacBook Pro 14" M5|10CPU/10GPU · 24GB/512GB · Sạc 70W|||57490||57990|
 Mac|Apple|MacBook Pro 14" M5|10CPU/10GPU · 24GB/1TB · Sạc 70W|57990/61590||58490/60490||60490|56990/60490
-Mac|Apple|MacBook Pro 14" M5|10CPU/10GPU · 24GB/1TB · màn Nano · Sạc 70W||63990/65190||||
-Mac|Apple|MacBook Pro 14" M5|10CPU/10GPU · 24GB/1TB · màn Nano · Sạc 96W||59990/65190||||
-Mac|Apple|MacBook Pro 14" M5|10CPU/10GPU · 16GB/2TB · Sạc 70W|||||56699|
-Mac|Apple|MacBook Pro 14" M5|10CPU/10GPU · 32GB/512GB · Sạc 70W|||62990||51799|
 Mac|Apple|MacBook Pro 14" M5|10CPU/10GPU · 32GB/1TB · Sạc 70W|||62990/65990||64990/65990|63990/65990
 Mac|Apple|MacBook Pro 14" M5|10CPU/10GPU · 32GB/1TB · màn Nano · Sạc 70W|65990/71490|||||
-Mac|Apple|MacBook Pro 14" M5|10CPU/10GPU · 24GB/2TB · Sạc 70W|||||73990|
-Mac|Apple|MacBook Pro 14" M5|10CPU/10GPU · 32GB/2TB · Sạc 70W|||||66499|
-Mac|Apple|MacBook Pro 14" M5|10CPU/10GPU · 32GB/2TB · Sạc 96W||73990/80290||||
-Mac|Apple|MacBook Pro 14" M5|10CPU/10GPU · 32GB/2TB · màn Nano · Sạc 96W||75990/84390||||
-Mac|Apple|MacBook Pro 14" M5|10CPU/10GPU · 16GB/4TB · Sạc 70W|||||71399|
-Mac|Apple|MacBook Pro 14" M5|10CPU/10GPU · 24GB/4TB · Sạc 70W|||||76299|
-Mac|Apple|MacBook Pro 14" M5|10CPU/10GPU · 32GB/4TB · Sạc 70W|||||81199|
-Mac|Apple|MacBook Pro 14" M5|10CPU/10GPU · 32GB/4TB · Sạc 96W||89990/107790||||
 Mac|Apple|MacBook Pro 14" M5 Max|18CPU/32GPU · 36GB/2TB · Sạc 96W||110990/112990|111190/112990||112999|111990/112990
-Mac|Apple|MacBook Pro 14" M5 Max|18CPU/40GPU · 48GB/2TB · Sạc 96W||126990/129490||||
-Mac|Apple|MacBook Pro 14" M5 Max|18CPU/40GPU · 64GB/4TB · Sạc 96W||163990/167990||||
 Mac|Apple|MacBook Pro 14" M5 Max PROLED XDR|18CPU/32GPU · 36GB/2TB · Sạc 96W|123690/126290|122990/123990|123690/123990||123990/123999|123990
-Mac|Apple|MacBook Pro 14" M5 Max PROLED XDR|18CPU/40GPU · 48GB/2TB · Sạc 96W||139490/140490||||
-Mac|Apple|MacBook Pro 14" M5 Max PROLED XDR|18CPU/40GPU · 64GB/4TB · Sạc 96W||177990/178990||||
-Mac|Apple|MacBook Pro 14" M5 Max PROLED XDR|18CPU/40GPU · 128GB/8TB · màn Nano · Sạc 96W||279990/281990||||
 Mac|Apple|MacBook Pro 14" M5 Pro|15CPU/16GPU · 24GB/1TB · Sạc 70W|67190/70290|67990/68990|67190/68990||64990/67990|65990/68990
-Mac|Apple|MacBook Pro 14" M5 Pro|18CPU/20GPU · 24GB/1TB · Sạc 96W||73790/75290||||
 Mac|Apple|MacBook Pro 14" M5 Pro|15CPU/16GPU · 24GB/2TB · Sạc 70W|78990/84290|80790/82790|78990/82690|||79990/82740
 Mac|Apple|MacBook Pro 14" M5 Pro|18CPU/20GPU · 24GB/2TB · Sạc 96W|86590/90590|86990/88990|||84990/87990|82790/88990
 Mac|Apple|MacBook Pro 14" M5 Pro PROLED XDR|15CPU/16GPU · 24GB/1TB · Sạc 70W|79690/81490|79490/79990|79690/79990||79490/79999|79250/79990
-Mac|Apple|MacBook Pro 14" M5 Pro PROLED XDR|18CPU/20GPU · 24GB/1TB · Sạc 96W||85790/86290||||
-Mac|Apple|MacBook Pro 14" M5 Pro PROLED XDR|15CPU/16GPU · 24GB/2TB · Sạc 70W|||93390/93690|||
-Mac|Apple|MacBook Pro 14" M5 Pro PROLED XDR|15CPU/16GPU · 24GB/2TB · Sạc 96W||93790/94290||||
-Mac|Apple|MacBook Pro 14" M5 Pro PROLED XDR|15CPU/16GPU · 48GB/1TB · Sạc 70W|||96190/96490|||
 Mac|Apple|MacBook Pro 14" M5 Pro PROLED XDR|18CPU/20GPU · 48GB/1TB · Sạc 96W|104690||||102740/102749|102740
-Mac|Apple|MacBook Pro 14" M5 Pro PROLED XDR|15CPU/16GPU · 48GB/2TB · Sạc 70W|||109890/110190|||
-Mac|Apple|MacBook Pro 14" M5 Pro PROLED XDR|15CPU/16GPU · 48GB/2TB · Sạc 96W||109790/110790||||
 Mac|Apple|MacBook Pro 16" M5 Max|18CPU/32GPU · 36GB/2TB · Sạc 140W|117490/122190|117990/119990|114690/119990||119999|117490/119990
 Mac|Apple|MacBook Pro 16" M5 Max|18CPU/40GPU · 48GB/2TB · Sạc 140W|131990/137490|131990/134990|||134999|129790/134990
-Mac|Apple|MacBook Pro 16" M5 Max|18CPU/40GPU · 48GB/2TB · màn Nano · Sạc 140W||135990/139190||||
-Mac|Apple|MacBook Pro 16" M5 Max|18CPU/40GPU · 64GB/4TB · màn Nano · Sạc 140W||173990/177690||||
-Mac|Apple|MacBook Pro 16" M5 Max|18CPU/40GPU · 128GB/8TB · màn Nano · Sạc 140W||269990/276690||||
 Mac|Apple|MacBook Pro 16" M5 Max PROLED XDR|18CPU/32GPU · 36GB/2TB · Sạc 140W|133390|129990/130990|129990/130990||130990/130999|130990
 Mac|Apple|MacBook Pro 16" M5 Max PROLED XDR|18CPU/40GPU · 48GB/2TB · Sạc 140W||144990/145990|||145990/145999|145990
-Mac|Apple|MacBook Pro 16" M5 Max PROLED XDR|18CPU/40GPU · 48GB/2TB · màn Nano · Sạc 140W||148990/149990||||
-Mac|Apple|MacBook Pro 16" M5 Max PROLED XDR|18CPU/40GPU · 64GB/4TB · Sạc 140W||183490/184490||||
-Mac|Apple|MacBook Pro 16" M5 Max PROLED XDR|18CPU/40GPU · 128GB/16TB · màn Nano · Sạc 140W||394990/396990||||
 Mac|Apple|MacBook Pro 16" M5 Pro|18CPU/20GPU · 24GB/1TB · Sạc 140W|71540/83490|78690/81990|78690/81990||81990|77990/81990
-Mac|Apple|MacBook Pro 16" M5 Pro|18CPU/20GPU · 24GB/1TB · màn Nano · Sạc 140W||82990/86190||||
-Mac|Apple|MacBook Pro 16" M5 Pro|18CPU/20GPU · 24GB/2TB · Sạc 140W||92990/95790||||
 Mac|Apple|MacBook Pro 16" M5 Pro|18CPU/20GPU · 48GB/1TB · Sạc 140W|98490/100290|94990/98490|92690/92990||98499|94990/98490
-Mac|Apple|MacBook Pro 16" M5 Pro|18CPU/20GPU · 48GB/2TB · Sạc 140W||109990/112290||||
 Mac|Apple|MacBook Pro 16" M5 Pro PROLED XDR|18CPU/20GPU · 24GB/1TB · Sạc 140W|94690|92490/92990|92690/92990||92490/92999|92990
 Mac|Apple|MacBook Pro 16" M5 Pro PROLED XDR|18CPU/20GPU · 48GB/1TB · Sạc 140W|111490|108490/109490|108490/109490||109490/109499|109490
-Mac|Apple|MacBook Pro 16" M5 Pro PROLED XDR|18CPU/20GPU · 48GB/2TB · Sạc 140W||122290/123290||||
-Mac|Apple|MacBook Pro 14" M4|24GB/1TB · Sạc 70W|||40290/44990|||
-Mac|Apple|MacBook Pro 14" M4 Max|14CPU/32GPU · 36GB/1TB · Sạc 96W|||92690/92990|||
-Mac|Apple|MacBook Pro 14" M4 Pro|12CPU/16GPU · 24GB/512GB · Sạc 70W|||92690/92990|||
 Mac|Apple|MacBook Pro 14" M4 Pro|14CPU/20GPU · 24GB/512GB · màn Nano · Sạc 96W|62990/72290|||||
-Mac|Apple|MacBook Pro 14" M4 Pro|12CPU/16GPU · 24GB/1TB · Sạc 70W|||92690/92990|||
-Mac|Apple|MacBook Pro 14" M4 Pro|12CPU/16GPU · 48GB/1TB · Sạc 70W|||92690/92990|||
-Mac|Apple|MacBook Pro 16" M4 Max|14CPU/32GPU · 36GB/1TB · Sạc 140W|||92690/92990|||
 Mac|Apple|MacBook Pro 16" M4 Max|16CPU/40GPU · 48GB/1TB · Sạc 140W|95990/105690|||||
-Mac|Apple|MacBook Pro 16" M4 Pro|14CPU/20GPU · 24GB/512GB · Sạc 140W|||66990|||
 Mac|Apple|MacBook Pro 16" M4 Pro|14CPU/20GPU · 24GB/1TB · Sạc 140W|69990/79390||92690/92990|||
 Mac|Apple|MacBook Neo 13" A18 Pro|8GB/256GB|18790/19890~Vàng Citrus, Xanh Indigo~Bạc+100,Hồng Phớt+100|18790/19490~Vàng Citrus, Xanh Indigo~Hồng Phớt+200,Bạc+200|18890/19490||18490/19290|18390/19490
 Mac|Apple|MacBook Neo 13" A18 Pro|8GB/512GB|21390/22390~Vàng Citrus, Xanh Indigo~Bạc+100,Hồng Phớt+100|21290/21990~Xanh Indigo, Vàng Citrus~Hồng Phớt+200,Bạc+200|21490/21990||21090/21990|20390/21990
 Mac|Apple|iMac 24" M6|10CPU/10GPU · 16GB/256GB|41190/42290|40990/41490|41190/41490||40990/41499|40190/41490
 Mac|Apple|iMac 24" M6|12CPU/12GPU · 16GB/256GB|46690/47890|46490/46990|||46490/46999|46990
-Mac|Apple|iMac 24" M6|12CPU/12GPU · 16GB/256GB · màn Nano||51990/52490|||51990/52499|
-Mac|Apple|iMac 24" M6|10CPU/10GPU · 16GB/512GB|||46690/46990|||
 Mac|Apple|iMac 24" M6|12CPU/12GPU · 16GB/512GB||51990/52490|||51990/52499|51390/52490
-Mac|Apple|iMac 24" M6|10CPU/10GPU · 24GB/256GB|||46690/46990|||
-Mac|Apple|iMac 24" M6|10CPU/10GPU · 24GB/512GB|||52190/52490|||
 Mac|Apple|iMac 24" M6|12CPU/12GPU · 24GB/512GB|57790/59090|57490/57990|||57490/57999|57990
 Mac|Apple|iMac 24" M4|10CPU/10GPU · 16GB/256GB|39990/47890|39990/46990|||46990|46990
-Mac|Apple|iMac 24" M4|10CPU/10GPU · 16GB/256GB · màn Nano|||||42590/44990|
 Mac|Apple|iMac 24" M4|8CPU/8GPU · 16GB/256GB|37990/42290|37990/41490~Xanh dương~Bạc+1000|37190/41490||40990|40990
 Mac|Apple|iMac 24" M4|10CPU/10GPU · 16GB/512GB|||||52490|52990
 Mac|Apple|iMac 24" M4|8CPU/8GPU · 16GB/512GB|43590/47890|||||
@@ -448,6 +531,73 @@ Mac|Apple|Mac mini M4|10CPU/10GPU · 16GB/1TB|33990/36490||35690|||
 Mac|Apple|Mac mini M4|10CPU/10GPU · 24GB/256GB|27990/28990||27490|||
 Mac|Apple|Mac mini M4|10CPU/10GPU · 24GB/512GB|32590/34590||46690/46990|||
 Mac|Apple|Mac mini M4|10CPU/10GPU · 24GB/1TB|38990/43790||41190|||
+Mac|Apple|MacBook Air 13" M5|10CPU/8GPU · 24GB/512GB · Sạc 70W|||||35990/43590|
+Mac|Apple|MacBook Air 13" M5|10CPU/10GPU · 32GB/512GB · Sạc 35W|||45190/46990|||
+Mac|Apple|MacBook Air 13" M5|10CPU/10GPU · 32GB/1TB · Sạc 35W|||53690/55190|||
+Mac|Apple|MacBook Air 13" M5|10CPU/10GPU · 32GB/2TB · Sạc 70W||59990/68990||||
+Mac|Apple|MacBook Air 13" M5|10CPU/10GPU · 32GB/4TB · Sạc 70W||74990/96490||||
+Mac|Apple|MacBook Air 15" M5|10CPU/10GPU · 32GB/512GB · Sạc 35W|||51990/52990|||
+Mac|Apple|MacBook Air 15" M5|10CPU/10GPU · 32GB/1TB · Sạc 35W|||58590/61190|||
+Mac|Apple|MacBook Air 15" M5|10CPU/10GPU · 32GB/2TB · Sạc 70W||62990/74990||||
+Mac|Apple|MacBook Air 15" M5|10CPU/10GPU · 32GB/4TB · Sạc 70W||78990/102490||||
+Mac|Apple|MacBook Air 13" M4|10CPU/8GPU · 16GB/256GB · Sạc 30W|||26490|||
+Mac|Apple|MacBook Air 13" M4|10CPU/8GPU · 16GB/256GB · Sạc 70W|||27090|||
+Mac|Apple|MacBook Air 13" M4|10CPU/10GPU · 16GB/1TB · Sạc 35W|||92690/92990|||
+Mac|Apple|MacBook Air 13" M4|10CPU/10GPU · 24GB/512GB · Sạc 35W|||92690/92990|||
+Mac|Apple|MacBook Air 13" M4|10CPU/10GPU · 24GB/1TB · Sạc 35W|||92690/92990|||
+Mac|Apple|MacBook Air 15" M4|10CPU/10GPU · 16GB/256GB · Sạc 35W|||31390|||
+Mac|Apple|MacBook Pro 14" M6|12CPU/12GPU · 16GB/1TB · Sạc 96W||54990/55490||||
+Mac|Apple|MacBook Pro 14" M6|12CPU/12GPU · 24GB/1TB · Sạc 96W||60490/60990||||
+Mac|Apple|MacBook Pro 14" M6|12CPU/12GPU · 24GB/1TB · màn Nano · Sạc 96W||64590/65090||||
+Mac|Apple|MacBook Pro 14" M6|12CPU/12GPU · 32GB/2TB · Sạc 96W||79690/80190||||
+Mac|Apple|MacBook Pro 14" M5|10CPU/10GPU · 16GB/512GB · Sạc 70W|||51990||49990|
+Mac|Apple|MacBook Pro 14" M5|10CPU/10GPU · 24GB/512GB · Sạc 70W|||57490||57990|
+Mac|Apple|MacBook Pro 14" M5|10CPU/10GPU · 24GB/1TB · màn Nano · Sạc 70W||63990/65190||||
+Mac|Apple|MacBook Pro 14" M5|10CPU/10GPU · 24GB/1TB · màn Nano · Sạc 96W||59990/65190||||
+Mac|Apple|MacBook Pro 14" M5|10CPU/10GPU · 16GB/2TB · Sạc 70W|||||56699|
+Mac|Apple|MacBook Pro 14" M5|10CPU/10GPU · 32GB/512GB · Sạc 70W|||62990||51799|
+Mac|Apple|MacBook Pro 14" M5|10CPU/10GPU · 24GB/2TB · Sạc 70W|||||73990|
+Mac|Apple|MacBook Pro 14" M5|10CPU/10GPU · 32GB/2TB · Sạc 70W|||||66499|
+Mac|Apple|MacBook Pro 14" M5|10CPU/10GPU · 32GB/2TB · Sạc 96W||73990/80290||||
+Mac|Apple|MacBook Pro 14" M5|10CPU/10GPU · 32GB/2TB · màn Nano · Sạc 96W||75990/84390||||
+Mac|Apple|MacBook Pro 14" M5|10CPU/10GPU · 16GB/4TB · Sạc 70W|||||71399|
+Mac|Apple|MacBook Pro 14" M5|10CPU/10GPU · 24GB/4TB · Sạc 70W|||||76299|
+Mac|Apple|MacBook Pro 14" M5|10CPU/10GPU · 32GB/4TB · Sạc 70W|||||81199|
+Mac|Apple|MacBook Pro 14" M5|10CPU/10GPU · 32GB/4TB · Sạc 96W||89990/107790||||
+Mac|Apple|MacBook Pro 14" M5 Max|18CPU/40GPU · 48GB/2TB · Sạc 96W||126990/129490||||
+Mac|Apple|MacBook Pro 14" M5 Max|18CPU/40GPU · 64GB/4TB · Sạc 96W||163990/167990||||
+Mac|Apple|MacBook Pro 14" M5 Max PROLED XDR|18CPU/40GPU · 48GB/2TB · Sạc 96W||139490/140490||||
+Mac|Apple|MacBook Pro 14" M5 Max PROLED XDR|18CPU/40GPU · 64GB/4TB · Sạc 96W||177990/178990||||
+Mac|Apple|MacBook Pro 14" M5 Max PROLED XDR|18CPU/40GPU · 128GB/8TB · màn Nano · Sạc 96W||279990/281990||||
+Mac|Apple|MacBook Pro 14" M5 Pro|18CPU/20GPU · 24GB/1TB · Sạc 96W||73790/75290||||
+Mac|Apple|MacBook Pro 14" M5 Pro PROLED XDR|18CPU/20GPU · 24GB/1TB · Sạc 96W||85790/86290||||
+Mac|Apple|MacBook Pro 14" M5 Pro PROLED XDR|15CPU/16GPU · 24GB/2TB · Sạc 70W|||93390/93690|||
+Mac|Apple|MacBook Pro 14" M5 Pro PROLED XDR|15CPU/16GPU · 24GB/2TB · Sạc 96W||93790/94290||||
+Mac|Apple|MacBook Pro 14" M5 Pro PROLED XDR|15CPU/16GPU · 48GB/1TB · Sạc 70W|||96190/96490|||
+Mac|Apple|MacBook Pro 14" M5 Pro PROLED XDR|15CPU/16GPU · 48GB/2TB · Sạc 70W|||109890/110190|||
+Mac|Apple|MacBook Pro 14" M5 Pro PROLED XDR|15CPU/16GPU · 48GB/2TB · Sạc 96W||109790/110790||||
+Mac|Apple|MacBook Pro 16" M5 Max|18CPU/40GPU · 48GB/2TB · màn Nano · Sạc 140W||135990/139190||||
+Mac|Apple|MacBook Pro 16" M5 Max|18CPU/40GPU · 64GB/4TB · màn Nano · Sạc 140W||173990/177690||||
+Mac|Apple|MacBook Pro 16" M5 Max|18CPU/40GPU · 128GB/8TB · màn Nano · Sạc 140W||269990/276690||||
+Mac|Apple|MacBook Pro 16" M5 Max PROLED XDR|18CPU/40GPU · 48GB/2TB · màn Nano · Sạc 140W||148990/149990||||
+Mac|Apple|MacBook Pro 16" M5 Max PROLED XDR|18CPU/40GPU · 64GB/4TB · Sạc 140W||183490/184490||||
+Mac|Apple|MacBook Pro 16" M5 Max PROLED XDR|18CPU/40GPU · 128GB/16TB · màn Nano · Sạc 140W||394990/396990||||
+Mac|Apple|MacBook Pro 16" M5 Pro|18CPU/20GPU · 24GB/1TB · màn Nano · Sạc 140W||82990/86190||||
+Mac|Apple|MacBook Pro 16" M5 Pro|18CPU/20GPU · 24GB/2TB · Sạc 140W||92990/95790||||
+Mac|Apple|MacBook Pro 16" M5 Pro|18CPU/20GPU · 48GB/2TB · Sạc 140W||109990/112290||||
+Mac|Apple|MacBook Pro 16" M5 Pro PROLED XDR|18CPU/20GPU · 48GB/2TB · Sạc 140W||122290/123290||||
+Mac|Apple|MacBook Pro 14" M4|24GB/1TB · Sạc 70W|||40290/44990|||
+Mac|Apple|MacBook Pro 14" M4 Max|14CPU/32GPU · 36GB/1TB · Sạc 96W|||92690/92990|||
+Mac|Apple|MacBook Pro 14" M4 Pro|12CPU/16GPU · 24GB/512GB · Sạc 70W|||92690/92990|||
+Mac|Apple|MacBook Pro 14" M4 Pro|12CPU/16GPU · 24GB/1TB · Sạc 70W|||92690/92990|||
+Mac|Apple|MacBook Pro 14" M4 Pro|12CPU/16GPU · 48GB/1TB · Sạc 70W|||92690/92990|||
+Mac|Apple|MacBook Pro 16" M4 Max|14CPU/32GPU · 36GB/1TB · Sạc 140W|||92690/92990|||
+Mac|Apple|MacBook Pro 16" M4 Pro|14CPU/20GPU · 24GB/512GB · Sạc 140W|||66990|||
+Mac|Apple|iMac 24" M6|12CPU/12GPU · 16GB/256GB · màn Nano||51990/52490|||51990/52499|
+Mac|Apple|iMac 24" M6|10CPU/10GPU · 16GB/512GB|||46690/46990|||
+Mac|Apple|iMac 24" M6|10CPU/10GPU · 24GB/256GB|||46690/46990|||
+Mac|Apple|iMac 24" M6|10CPU/10GPU · 24GB/512GB|||52190/52490|||
+Mac|Apple|iMac 24" M4|10CPU/10GPU · 16GB/256GB · màn Nano|||||42590/44990|
 Mac|Apple|Mac mini M4|10CPU/10GPU · 32GB/256GB|||25990|||
 Mac|Apple|Mac mini M4|10CPU/10GPU · 32GB/512GB|||46690/46990|||
 Mac|Apple|Mac mini M4|10CPU/10GPU · 32GB/1TB|||36990|||
@@ -455,6 +605,50 @@ Mac|Apple|Mac mini M4 Pro|24GB/512GB|||43690/44990|||
 Mac|Apple|Mac mini M4 Pro|24GB/1TB|||46690/46990|||
 Mac|Apple|Mac mini M4 Pro|48GB/512GB|||46690/46990|||
 Mac|Apple|Mac mini M4 Pro|48GB/1TB|||46690/46990|||
+Apple Watch|Apple|Apple Watch Series 12|42mm GPS Nhôm|11290/11690|11290/11490|11290/11490|9990/11490|9990/11490|10590/11490
+Apple Watch|Apple|Apple Watch Series 12|42mm GPS Nhôm · dây kim loại|12490/13190|||11490/12990|12990|
+Apple Watch|Apple|Apple Watch Series 12|42mm GPS+Cellular Gốm||26290/26790||25490/26790||
+Apple Watch|Apple|Apple Watch Series 12|42mm GPS+Cellular Nhôm|13890/14790|14290/14490|13890/14490|12990/14490|13990/14490|12390/14490
+Apple Watch|Apple|Apple Watch Series 12|42mm GPS+Cellular Nhôm · dây kim loại|15490/16290|||13990/15990||
+Apple Watch|Apple|Apple Watch Series 12|42mm GPS+Cellular Titan|20190/21390|||17990/20990||19390/20990
+Apple Watch|Apple|Apple Watch Series 12|42mm GPS+Cellular Titan · dây kim loại|21690/22890|21990/22490|21890/22490|20990/22490|22490|20890/22490
+Apple Watch|Apple|Apple Watch Series 12|46mm GPS Nhôm|11990/13190|12790/12990|12590/12990|11490/12990|11490/12990|12590/12990
+Apple Watch|Apple|Apple Watch Series 12|46mm GPS Nhôm · dây kim loại|13990/14790|||12990/14490|14490|
+Apple Watch|Apple|Apple Watch Series 12|46mm GPS+Cellular Gốm|27290/28790|27790/28290||25990/28290||
+Apple Watch|Apple|Apple Watch Series 12|46mm GPS+Cellular Nhôm|15390/16290|15790/15990|15390/15990|13990/15990|15490/15990|15790/15990
+Apple Watch|Apple|Apple Watch Series 12|46mm GPS+Cellular Nhôm · dây kim loại|16990/17790|||15490/17490||
+Apple Watch|Apple|Apple Watch Series 12|46mm GPS+Cellular Titan||||19990/22490||20890/22490
+Apple Watch|Apple|Apple Watch Series 12|46mm GPS+Cellular Titan · dây kim loại|21990/24390|23490/23990||21990/23990|23990|22390/23990
+Apple Watch|Apple|Apple Watch Series 11|42mm GPS Nhôm|8990/11690|9990/11490|7290/11490|7990/11490|10690/11499|9990/11490
+Apple Watch|Apple|Apple Watch Series 11|42mm GPS+Cellular Nhôm||12990/14490||8990/14490|13990/14499|12990/14490
+Apple Watch|Apple|Apple Watch Series 11|42mm GPS+Cellular Titan|15990/21390||13990/20990||19990/20999|
+Apple Watch|Apple|Apple Watch Series 11|42mm GPS+Cellular Titan · dây kim loại||20490/22490||13490/22490|21490/22499|22490
+Apple Watch|Apple|Apple Watch Series 11|46mm GPS Nhôm|9790/12590|10850/12350|7990/12350|7990/12390|11490/12349|10990/12340
+Apple Watch|Apple|Apple Watch Series 11|46mm GPS+Cellular Nhôm||13850/15350|10750/15350|9990/15390|14890/15490|13990/15340
+Apple Watch|Apple|Apple Watch Series 11|46mm GPS+Cellular Titan|16990/22890||14990/22490|13490/22490|21090/22499|22490
+Apple Watch|Apple|Apple Watch Series 11|46mm GPS+Cellular Titan · dây kim loại|16990/24390|21990/23990|15990/23990|14990/23990|22590/23990|
+Apple Watch|Apple|Apple Watch Series 10|46mm GPS Nhôm|12590/14690|||6990/10690||
+Apple Watch|Apple|Apple Watch Ultra 4|49mm GPS+Cellular Titan|23290/24390|23490/23990|23390/23990|22990/23990|22990/23990|23990
+Apple Watch|Apple|Apple Watch Ultra 4|49mm GPS+Cellular Titan · dây kim loại|26390/27490|26490/26990|26390/26990|25990/26990|25990/26990|26990
+Apple Watch|Apple|Apple Watch SE 3|40mm GPS Nhôm|6590/7190|6790/6990|6590/6990|5990/6990|5690/6999|6490/6990
+Apple Watch|Apple|Apple Watch SE 3|40mm GPS+Cellular Nhôm|8190/8690|8290/8490|8290/8490|7490/8990|7690/8490|7990/8490
+Apple Watch|Apple|Apple Watch SE 3|44mm GPS Nhôm|7390/7990|7690/7850|7390|6990/7990|6590/7849|7390/7840
+Apple Watch|Apple|Apple Watch SE 3|44mm GPS+Cellular Nhôm|8790/9590|9190/9350|8790/9350|8490/9490|8490/9349|8790/9340
+Apple Watch|Apple|Apple Watch Ultra 3|49mm GPS+Cellular Titan|19290/24390|20490/23990|18990/23990|14990/23990|20490/23999|18990/23990
+Apple Watch|Apple|Apple Watch Ultra 3|49mm GPS+Cellular Titan · dây kim loại|20990/27490|23490/26990|20590/26990|16990/26990|25590/26999|25590/26990
+Apple Watch|Apple|Apple Watch Ultra 2|49mm GPS+Cellular Titan|15990/23390|||22990||
+Apple Watch|Apple|Apple Watch Ultra 2|49mm GPS+Cellular Titan · dây kim loại|16490/26490|||25990||
+AirPods|Apple|AirPods 5||3590/3890|3690/3799|3790|3490/3790|3490/3790|3590/3790
+AirPods|Apple|AirPods 5 sạc không dây||3990/4390|3990/4299|4290|3990/4290||4150/4290
+AirPods|Apple|AirPods 4||2990/3890|2770/3790|3290/3790|2990/3790|2690/4990|3090/3490
+AirPods|Apple|AirPods 4 khử ồn||3790/5090|3770/4990|4290/4990|2990/4790|3490/4990|3390/4790
+AirPods|Apple|AirPods Pro 3||6490/6990|6490/6790|6490/6790|5890/6790|5490/7090|5990/6790
+AirPods|Apple|AirPods Max 2||14490/15290|14490/14990~Ánh Sao, Đêm Xanh Thẳm, Xanh dương, Cam, Tím~Bạc+500|14490/14990|13990/14990|13990/14890|13650/14990
+AirPods|Apple|AirPods Pro 2 (USB-C)|||6075||6490||
+AirPods|Apple|AirPods Max (USB-C)||10990/15290|10900/14990|11990/14990|7990/14990||
+AirPods|Apple|EarPods Lightning||520/790|538||499/690|490/790|490/790
+AirPods|Apple|EarPods USB-C||520/540|538|540|499/690|550|500/550
+AirPods|Apple|AirPods 3|||4694||||
 Laptop|Acer|Acer Aspire Go 14 AI AG14-I71M-977M Ultra 9 185H (NX.W26SV.001)||24890/34990||27190/34990||na|
 Laptop|Acer|Acer Aspire Go 15 AG15-52P-52WT Ultra 5 115U (NX.JWKSV.001)|||21190/24990|21190/31990||na|
 Laptop|Acer|Acer Aspire Lite 14 AL14-44P-R0SP R7 7730U (NX.DMCSV.003)|||19590/21990|19590/22990||na|
@@ -709,187 +903,6 @@ Laptop|Lenovo|Lenovo Yoga Slim 7 OLED 14ILL11 Ultra 5 226V (83R0003BVN)|||30090/
 Laptop|Lenovo|Lenovo Yoga Slim 7 OLED 14IPH11 Ultra 7 355 - 83QM002FVN||50440/55990|49990/55990|50340/64990||na|
 Laptop|Lenovo|Lenovo Yoga Slim 7 Ultra 14IPH11 Ultra 7 355 (83QK0015VN)||61990/64990||60690/72990||na|63290/72990
 Laptop|Lenovo|Lenovo Yoga Slim 7 Ultra 14IPH11 Ultra 7 355 (83QK006GVN)||63190/66990||63190/66990||na|64590/66990
-Laptop|Lenovo|Lenovo Yoga Slim 7 Ultra 14IPH11 Ultra X9 378H (83QK009PVN)||76490/79990||76490/85990||na|
-Apple Watch|Apple|Apple Watch Series 12|42mm GPS Nhôm|11290/11690|11290/11490|11290/11490|9990/11490|9990/11490|10590/11490
-Apple Watch|Apple|Apple Watch Series 12|42mm GPS Nhôm · dây kim loại|12490/13190|||11490/12990|12990|
-Apple Watch|Apple|Apple Watch Series 12|42mm GPS+Cellular Gốm||26290/26790||25490/26790||
-Apple Watch|Apple|Apple Watch Series 12|42mm GPS+Cellular Nhôm|13890/14790|14290/14490|13890/14490|12990/14490|13990/14490|12390/14490
-Apple Watch|Apple|Apple Watch Series 12|42mm GPS+Cellular Nhôm · dây kim loại|15490/16290|||13990/15990||
-Apple Watch|Apple|Apple Watch Series 12|42mm GPS+Cellular Titan|20190/21390|||17990/20990||19390/20990
-Apple Watch|Apple|Apple Watch Series 12|42mm GPS+Cellular Titan · dây kim loại|21690/22890|21990/22490|21890/22490|20990/22490|22490|20890/22490
-Apple Watch|Apple|Apple Watch Series 12|46mm GPS Nhôm|11990/13190|12790/12990|12590/12990|11490/12990|11490/12990|12590/12990
-Apple Watch|Apple|Apple Watch Series 12|46mm GPS Nhôm · dây kim loại|13990/14790|||12990/14490|14490|
-Apple Watch|Apple|Apple Watch Series 12|46mm GPS+Cellular Gốm|27290/28790|27790/28290||25990/28290||
-Apple Watch|Apple|Apple Watch Series 12|46mm GPS+Cellular Nhôm|15390/16290|15790/15990|15390/15990|13990/15990|15490/15990|15790/15990
-Apple Watch|Apple|Apple Watch Series 12|46mm GPS+Cellular Nhôm · dây kim loại|16990/17790|||15490/17490||
-Apple Watch|Apple|Apple Watch Series 12|46mm GPS+Cellular Titan||||19990/22490||20890/22490
-Apple Watch|Apple|Apple Watch Series 12|46mm GPS+Cellular Titan · dây kim loại|21990/24390|23490/23990||21990/23990|23990|22390/23990
-Apple Watch|Apple|Apple Watch Series 11|42mm GPS Nhôm|8990/11690|9990/11490|7290/11490|7990/11490|10690/11499|9990/11490
-Apple Watch|Apple|Apple Watch Series 11|42mm GPS+Cellular Nhôm||12990/14490||8990/14490|13990/14499|12990/14490
-Apple Watch|Apple|Apple Watch Series 11|42mm GPS+Cellular Titan|15990/21390||13990/20990||19990/20999|20990
-Apple Watch|Apple|Apple Watch Series 11|42mm GPS+Cellular Titan · dây kim loại||20490/22490|||21490/22499|22490
-Apple Watch|Apple|Apple Watch Series 11|46mm GPS Nhôm|9790/12590|10850/12350|7990/12350|7990/12390|11490/12349|10990/12340
-Apple Watch|Apple|Apple Watch Series 11|46mm GPS+Cellular Nhôm||13850/15350|10750/15350|9990/15390|14890/15490|13990/15340
-Apple Watch|Apple|Apple Watch Series 11|46mm GPS+Cellular Titan|16990/22890||14990/22490|13490/22490|21090/22499|22490
-Apple Watch|Apple|Apple Watch Series 11|46mm GPS+Cellular Titan · dây kim loại|16990/24390|21990/23990|15990/23990|14990/23990|22590/23990|23990
-Apple Watch|Apple|Apple Watch Series 10|46mm GPS Nhôm|12590/14690|||6990/10690||
-Apple Watch|Apple|Apple Watch Ultra 4|49mm GPS+Cellular Titan|23290/24390|23490/23990|23390/23990|22990/23990|22990/23990|23990
-Apple Watch|Apple|Apple Watch Ultra 4|49mm GPS+Cellular Titan · dây kim loại|26390/27490|26490/26990|26390/26990|25990/26990|25990/26990|26990
-Apple Watch|Apple|Apple Watch SE 3|40mm GPS Nhôm|6590/7190|6790/6990|6590/6990|5990/6990|5690/6999|6490/6990
-Apple Watch|Apple|Apple Watch SE 3|40mm GPS+Cellular Nhôm|8190/8690|8290/8490|8290/8490|7490/8990|7690/8490|7990/8490
-Apple Watch|Apple|Apple Watch SE 3|44mm GPS Nhôm|7390/7990|7690/7850|7390|6990/7990|6590/7849|7390/7840
-Apple Watch|Apple|Apple Watch SE 3|44mm GPS+Cellular Nhôm|8790/9590|9190/9350|8790/9350|8490/9490|8490/9349|8790/9340
-Apple Watch|Apple|Apple Watch Ultra 3|49mm GPS+Cellular Titan|19290/24390|20490/23990|18990/23990|14990/23990|20490/23999|18990/23990
-Apple Watch|Apple|Apple Watch Ultra 3|49mm GPS+Cellular Titan · dây kim loại|20990/27490|23490/26990|20590/26990|16990/26990|25590/26999|25590/26990
-Apple Watch|Apple|Apple Watch Ultra 2|49mm GPS+Cellular Titan|15990/23390|||22990||
-Apple Watch|Apple|Apple Watch Ultra 2|49mm GPS+Cellular Titan · dây kim loại|16490/26490|||25990||
-Đồng hồ thông minh|Amazfit|Amazfit Bip 6||2090/2490|2150/3190|||na|
-Đồng hồ thông minh|Amazfit|Amazfit Active 3 Premium||4090/5990|4690/5990|||na|
-Đồng hồ thông minh|Amazfit|Amazfit Balance 3||8450/12990|9690/12990|||na|
-Đồng hồ thông minh|Amazfit|Amazfit Balance 3 Titanium||12490/14990|14990|||na|
-Đồng hồ thông minh|Amazfit|Amazfit T-Rex 3 Pro|44mm|8390/13990|9190/13990|8390/13990||na|
-Đồng hồ thông minh|Amazfit|Amazfit T-Rex 3 Pro|48mm||9490/13990|9480/13990||na|
-Đồng hồ thông minh|Amazfit|Amazfit Active 2||2490/2790|2890/3490|||na|
-Đồng hồ thông minh|Amazfit|Amazfit Balance 2||6690/8090|8099/8990|||na|
-Đồng hồ thông minh|Amazfit|Amazfit Cheetah 2 Pro||10490/14990|11990/14990|||na|
-Đồng hồ thông minh|Amazfit|Amazfit Active Max||4290/5190|4690/5190|||na|
-Đồng hồ thông minh|Amazfit|Amazfit Bip Max||2690/3190|2990/3190|||na|
-Đồng hồ thông minh|Coros|Coros PACE 4||6960|||6960|na|
-Đồng hồ thông minh|Coros|Coros PACE 4 PRO||12470/13850|||13850|na|
-Đồng hồ thông minh|Garmin|Garmin Forerunner 970||16780/19990|16780/19629|||na|
-Đồng hồ thông minh|Garmin|Garmin Forerunner 965||11990/12990||||na|12959/16490
-Đồng hồ thông minh|Garmin|Garmin Forerunner 570|42mm|10730/14690|10730/14429|||na|10730/14690
-Đồng hồ thông minh|Garmin|Garmin Forerunner 570|47mm|10730/14690|10730/14429|10730/14420||na|10730/14690
-Đồng hồ thông minh|Garmin|Garmin Forerunner 265 Music|||9179/11479|||na|8990/11690
-Đồng hồ thông minh|Garmin|Garmin Forerunner 265S||8990/9990||||na|8990/11690
-Đồng hồ thông minh|Garmin|Garmin Forerunner 170||7440/8690|7429/8690|||na|
-Đồng hồ thông minh|Garmin|Garmin Forerunner 170 Music||8810/10290|8799/10290|||na|
-Đồng hồ thông minh|Garmin|Garmin Forerunner 165||3990/4990|3990/6569|||na|3990/6690
-Đồng hồ thông minh|Garmin|Garmin Approach S70|47mm|14370/18290|16160/17959|||na|
-Đồng hồ thông minh|Garmin|Garmin Forerunner 70||6150/7190|6149/7190|||na|
-Đồng hồ thông minh|Garmin|Garmin Fenix 8||23780/29990||||na|24990/29990
-Đồng hồ thông minh|Garmin|Garmin Fenix 8 Sapphire Viền Thép|43mm|23550/29990||25020/29440||na|
-Đồng hồ thông minh|Garmin|Garmin Fenix 8 Viền Thép|43mm|21200/26990||22520/26500||na|
-Đồng hồ thông minh|Garmin|Garmin Fenix 8 Viền Thép|47mm|21200/26990||22520/26500||na|
-Đồng hồ thông minh|Garmin|Garmin Vivoactive 6||5790/8290|5790/8139||7990/8290|na|7230/8290
-Đồng hồ thông minh|Garmin|Garmin Venu 4|41mm|14240/14990|14240/14990|14240/14990||na|
-Đồng hồ thông minh|Garmin|Garmin Venu 4|45mm|14240/14990|14240/14990|||na|
-Đồng hồ thông minh|Garmin|Garmin Instinct 3||9655/12290||||na|9190/10990
-Đồng hồ thông minh|Garmin|Garmin Instinct 3|45mm||9655/12069|9660/12070||na|
-Đồng hồ thông minh|Garmin|Garmin Instinct 3|50mm||10759/13449|10760/13450||na|
-Đồng hồ thông minh|Garmin|Garmin Instinct 3 Tactical Solar|50mm|11775/14990|11775/14719|||na|
-Đồng hồ thông minh|Garmin|Garmin Venu 3||9830/12290|9830/12770|||na|
-Đồng hồ thông minh|Garmin|Garmin Venu 3S||9830/12290|9830/12770|||na|
-Đồng hồ thông minh|Garmin|Garmin lily 2||6840/7990||||na|6840/7990
-Đồng hồ thông minh|Garmin|Garmin Venu X1||17990/21490|17990/21099|||na|
-Đồng hồ thông minh|Huawei|Huawei Watch GT 7|41mm|5090/6490||5090/6490|5090/6490|na|
-Đồng hồ thông minh|Huawei|Huawei Watch GT 7|46mm|5090/6490||5090/6490|5090/6490|na|
-Đồng hồ thông minh|Huawei|Huawei Watch GT 7 Pro|46mm|7990/9490||7990/9490|7990/9490|na|
-Đồng hồ thông minh|Huawei|Huawei Watch 6|42mm|9490/10990|||9490/10990|na|
-Đồng hồ thông minh|Huawei|Huawei Watch 6|46mm|9490/10990|||9490/10990|na|
-Đồng hồ thông minh|Huawei|Huawei Watch 6 Pro|43mm|12490/13990|||12490/13990|na|
-Đồng hồ thông minh|Huawei|Huawei Watch 6 Pro|46mm|12490/13990|||12490/13990|na|
-Đồng hồ thông minh|Huawei|Huawei Watch GT 6 Pro Titanium|46mm||9490/12490||9490/12490|na|
-Đồng hồ thông minh|Huawei|Huawei Watch 5|42mm|8490/9990|||9808|na|
-Đồng hồ thông minh|Huawei|Huawei Watch Fit 5||2890/3890|3290/3690||3290/3690|na|
-Đồng hồ thông minh|Huawei|Huawei Watch Fit 5 Pro||4990/5490|4990/5490||4990/5490|na|
-Đồng hồ thông minh|Huawei|Huawei Watch GT 5 Pro Titanium|46mm||8990/12490||12263|na|
-Đồng hồ thông minh|Huawei|Huawei Watch Fit 4||2540/3090|2290/3090||3034|na|
-Đồng hồ thông minh|Huawei|Huawei Watch Fit 4 Pro||3990/5990|||5881|na|
-Đồng hồ thông minh|Huawei|Huawei Watch D3||9990/10990|9990/12990||9990/10990|na|
-Đồng hồ thông minh|Huawei|Huawei Watch D2||7840/9990|||9808|na|
-Đồng hồ thông minh|Huawei|Huawei Watch GT Runner 2||5200/8990|6290/8990||6290/8990|na|
-Đồng hồ thông minh|Huawei|Huawei Watch Ultimate 2||15990/19990|||15990/19990|na|
-Đồng hồ thông minh|Huawei|Huawei Watch Ultimate 2 47.8mm||21490/23990||21990/23990||na|
-Đồng hồ thông minh|Huawei|Huawei Watch Kids X1||4990/5590|4990/5590||4990/5590|na|
-Đồng hồ thông minh|Masstel|Masstel Smart Hero 30||1790/2190|1890/2190||1690/2150|na|
-Đồng hồ thông minh|OPPO|OPPO Watch 5||3990/4490|3990/4490||3990/4490|na|
-Đồng hồ thông minh|OPPO|OPPO Watch X3||10490/12990|||10990/12990|na|
-Đồng hồ thông minh|OPPO|OPPO Watch S||3790/5490|||3990/5490|na|
-Đồng hồ thông minh|Samsung|Samsung Galaxy Watch Ultra 2025||9890/16990|16990|||na|
-Đồng hồ thông minh|Samsung|Samsung Galaxy Watch Ultra 2025|47mm LTE||||7990/16990|na|
-Đồng hồ thông minh|Samsung|Samsung Galaxy Watch9|40mm|8990/9990||||na|
-Đồng hồ thông minh|Samsung|Samsung Galaxy Watch9|40mm LTE|8810/11490||||na|
-Đồng hồ thông minh|Samsung|Samsung Galaxy Watch9|44mm|8720/10990||||na|
-Đồng hồ thông minh|Samsung|Samsung Galaxy Watch9|44mm LTE|9350/11990||||na|
-Đồng hồ thông minh|Samsung|Samsung Galaxy Watch8||5490/9990||||na|
-Đồng hồ thông minh|Samsung|Samsung Galaxy Watch8|44mm|5490/9990||||na|
-Đồng hồ thông minh|Samsung|Samsung Galaxy Watch8 Classic|46mm|7460/12990||||na|
-Đồng hồ thông minh|Samsung|Samsung Galaxy Watch Ultra2||16990/18990|||17490/18990|na|
-Đồng hồ thông minh|Samsung|Samsung Galaxy Watch Ultra2|47mm LTE|||15990/18990||na|
-Đồng hồ thông minh|Samsung|Samsung Galaxy Watch Ultra2|LTE||15490/18990|||na|
-Đồng hồ thông minh|Samsung|Samsung Galaxy Watch FE|40mm||||4990|na|
-Đồng hồ thông minh|Samsung|Samsung Galaxy Watch Ultra||10790/16990|||16990|na|
-Đồng hồ thông minh|Samsung|Samsung Galaxy Watch Ultra|47mm LTE||13990/16990|||na|
-Đồng hồ thông minh|Xiaomi|Xiaomi Mi Band 11||1790/2090|||1890/2090|na|
-Đồng hồ thông minh|Xiaomi|Xiaomi Mi Band 10 Pro||1790/2190||1990/2190||na|
-Đồng hồ thông minh|Xiaomi|Xiaomi Smart Band 10 Pro|||1790/2190~Hồng, Đen, Bạc~Trắng Ceramic+500||2090/2190|na|
-Đồng hồ thông minh|Xiaomi|Xiaomi Watch S5|41mm|5090/6490|6090/6890|5090/6490||na|
-Đồng hồ thông minh|Xiaomi|Xiaomi Watch S5|46mm||4690/5290~Bạc, Đen~Xanh lá+500,Xanh Dương Gốm+500|4690/5290||na|
-Đồng hồ thông minh|Xiaomi|Xiaomi Watch S4||2790/4290|3490/4220|||na|
-Đồng hồ thông minh|Xiaomi|Xiaomi Watch S4|41mm|3490/4290||3990/4290||na|
-AirPods|Apple|AirPods 5||3590/3890|3690/3799|3790|3490/3790|3490/3790|3590/3790
-AirPods|Apple|AirPods 5 sạc không dây||3990/4390|3990/4299|4290|3990/4290||4150/4290
-AirPods|Apple|AirPods 4||2990/3890|2770/3790|3290/3790|2990/3790|2690/4990|3090/3490
-AirPods|Apple|AirPods 4 khử ồn||3790/5090|3770/4990|4290/4990|2990/4790|3490/4990|3390/4790
-AirPods|Apple|AirPods 3|||4694||4490||
-AirPods|Apple|AirPods Pro 3||6490/6990|6490/6790|6490/6790|5890/6790|5490/7090|5990/6790
-AirPods|Apple|AirPods Max 2||14490/15290|14490/14990~Ánh Sao, Đêm Xanh Thẳm, Xanh dương, Cam, Tím~Bạc+500|14490/14990|13990/14990|13990/14890|13650/14990
-AirPods|Apple|AirPods Pro 2 (USB-C)|||6075||6490||
-AirPods|Apple|AirPods Max (USB-C)||10990/15290|10900/14990|11990/14990|7990/14990||
-AirPods|Apple|EarPods Lightning||520/790|538||499/690|490/790|490/790
-AirPods|Apple|EarPods USB-C||520/540|538|540|499/690|550|500/550
-Phụ kiện|Beats|Beats Solo 4||3590/5090||3990/4890||na|3690/4908
-Phụ kiện|Beats|Beats Solo Buds||1590/2090||1590/1890||na|
-Phụ kiện|Bose|Bose QuietComfort Ultra Earbuds 2|||7190/7690||6990/7490|na|
-Phụ kiện|Bose|Bose Ultra Open Earbuds 2|||7890||6990/7890|na|
-Phụ kiện|Bose|Bose QuietComfort Earbuds|||3990/4690||3990/4400|na|
-Phụ kiện|Bose|Bose QuietComfort Ultra Earbuds|||7390/7490|||na|7490
-Phụ kiện|Bose|Bose QuietComfort Ultra Headphones|||8700/10990~Trắng Xanh, Trắng~Kim cương+290,Đen+290|||na|10990
-Phụ kiện|Bose|Bose Sport Open Earbuds|||4990||4490/4990|na|
-Phụ kiện|Bose|Bose Ultra Open Earbuds|||6490/7790|||na|7750/7890
-Phụ kiện|EarFun|EarFun Air Pro 4||||1590/2590||na|1890/2590
-Phụ kiện|JBL|JBL Live 780NC||||3490/4390|3900/4390|na|3990/4280
-Phụ kiện|JBL|JBL Tune 780NC||||3490|3100/3490|na|
-Phụ kiện|JBL|JBL Live 680NC||||2690/3290|2900/3290|na|2990/3290
-Phụ kiện|JBL|JBL Tune 680NC||||2250/2690|2390/2690|na|
-Phụ kiện|JBL|JBL Live 670NC||||2260/2935||na|1890/2990
-Phụ kiện|JBL|JBL Tune 670NC||||2290/2440|2444|na|2690
-Phụ kiện|JBL|JBL Quantum 650||||3590/3990|3550/3990|na|
-Phụ kiện|JBL|JBL Live Beam 4|||4250/4990|4250/4990||na|4690/4990
-Phụ kiện|JBL|JBL LIVE BEAM 3|||3290/3990|3290/3915|3390/3917|na|3915/3990
-Phụ kiện|JBL|JBL Tour Pro 3|||5880/5990|5880|5090/5881|na|5880/5990
-Phụ kiện|JBL|JBL Tune Beam 3|||2590|2490||na|
-Phụ kiện|JBL|JBL Tune BEAM 2 Ghost|||2090/2390|||na|2345/2490
-Phụ kiện|JBL|JBL Tune Beam 2|||2090/2390|2090/2345|2050/2346|na|2354/2390
-Phụ kiện|JBL|JBL Sense Lite|||2150/2790|2290/2590||na|2590
-Phụ kiện|Marshall|Marshall Major V||||3100/4220||na|3760/4290
-Phụ kiện|Marshall|Marshall Milton A.N.C.||||3990/5990||na|5990
-Phụ kiện|Marshall|Marshall Minor IV|||2490/3990|2490/3390||na|2950/3690
-Phụ kiện|Marshall|Marshall Monitor III A.N.C.||||6930/9810||na|8520/9990
-Phụ kiện|Marshall|Marshall Motif II ANC|||4290/5490|4290/5400||na|4560/5490
-Phụ kiện|OPPO|OPPO Enco Air 5s|||2090/2290|1890/2290|2090/2290|na|
-Phụ kiện|OPPO|OPPO Enco Clip2|||4490/4990||4490/4990|na|
-Phụ kiện|Samsung|Samsung Galaxy Buds 4|||4270/4990||4110/4990|na|4690/4990
-Phụ kiện|Samsung|Samsung Galaxy Buds 4 Pro|||5920/6790||5660/6790|na|6290/6790
-Phụ kiện|Samsung|Samsung Galaxy Buds4 Pro R640N||||5660/6790||na|
-Phụ kiện|Samsung|Samsung Galaxy Buds4 R540N||||4115/4990||na|
-Phụ kiện|Samsung|Samsung Galaxy Buds3|||||2690/3990|na|3690/3920
-Phụ kiện|Samsung|Samsung Galaxy Buds3 FE R420N||||2750/2990||na|
-Phụ kiện|Samsung|Samsung Galaxy Buds3 Pro|||||3490/5490|na|4290/5400
-Phụ kiện|Samsung|Samsung Galaxy Buds3 Pro R630N||||3190/5390||na|
-Phụ kiện|Samsung|Samsung Galaxy Buds3 R530N||||2700/3915||na|
-Phụ kiện|Sennheiser|Sennheiser Accentum|||4190/5390|||na|4900
-Phụ kiện|Sony|Sony WF-1000XM5|||4990/5890|4990/6860||na|5300/6990
-Phụ kiện|Sony|Sony WF-1000XM6|||6790/7990|6990/7990||na|7390/7990
-Phụ kiện|Sony|Sony WH-1000XM6||||9700/11990||na|9990/11990
-Phụ kiện|Sony|Sony WH-CH730N||||2790/2990||na|2790/2990
-Phụ kiện|Sony|Sony WH-CH720N||||2190/2935||na|2070/2990
-Phụ kiện|Sony|Sony WF-C710N|||1990/2190|1990/2440||na|1890/2490
-Phụ kiện|Soundpeats|Soundpeats Air 5 Pro+||||1755/2590||na|2090/2590
-Phụ kiện|Xiaomi|Redmi Buds 8 Pro|||1670/2490|1670/2490|2190/2490|na|
-Phụ kiện|Xiaomi|Redmi Buds 6 Pro|||1690/2440~Trắng~Đen+750||2450|na|
-Phụ kiện|Xiaomi|Xiaomi Buds 6|||2400/3690|2400/3690||na|
-Phụ kiện|Xiaomi|Xiaomi OpenWear Stereo Pro|||3990/4490|2600/4490||na|`;
+Laptop|Lenovo|Lenovo Yoga Slim 7 Ultra 14IPH11 Ultra X9 378H (83QK009PVN)||76490/79990||76490/85990||na|`;
 window.LAPTOP_SINGLE={"cps":105,"fpt":165,"tgdd":257,"vts":135,"mt":33};
-window.PROMO={"t":"11:45 31/12/2026","s":{"cps":{"c":{"Điện thoại":{"l":["Nhận Voucher 500K - mua ngay Robot hút bụi lau nhà, Tivi, Tủ lạnh, Máy giặt (Voucher phát ngay về tin nhắn sau khi mua điện thoại, laptop)","Ưu đãi thanh toán giảm đến 2 triệu","Trả góp 0% lãi suất, tối đa 9 tháng, trả trước từ 10% qua CTTC hoặc 0đ qua thẻ tín dụng","Chi thêm 30K - nhận Sim/Esim 5G VNSKY, có ngay 3GB data/ngày+500 phút gọi Mobifone & VNSKY, miễn phí 30 ngày đầu - chỉ áp dụng tại cửa hàng","Thu cũ đổi mới trợ giá đến 2.000.000đ","Smember giảm thêm đến 413.000đ"],"pay":2000,"trade":2000},"Máy tính bảng":{"l":["Ưu đãi mua kèm BÀN PHÍM (KEYBOARD) LOGITECH FOLIO giá chỉ 2TR1 (giá gốc 4TR4)","Giảm thêm đến 5 triệu đồng cho Tivi/Màn hình Samsung khi mua iPad/Tablet Samsung","Nhận Voucher 500K - mua ngay Robot hút bụi lau nhà, Tivi, Tủ lạnh, Máy giặt (Voucher phát ngay về tin nhắn sau khi mua điện thoại, laptop)","Đặc quyền trợ giá lên đến 2 triệu khi thu cũ lên đời iPad","Trả góp 0% lãi suất, tối đa 9 tháng, trả trước từ 10% qua CTTC hoặc 0đ qua thẻ tín dụng"],"pay":0,"trade":2000},"Mac":{"l":["Trả góp 0% lãi suất, tối đa 9 tháng, trả trước từ 10% qua CTTC hoặc 0đ qua thẻ tín dụng"],"pay":0,"trade":0}},"f":[],"t":"11:45 31/12/2026"},"fpt":{"c":{"Điện thoại":{"l":["Giảm ngay 2,000,000đ áp dụng đến 31/12","Tặng phiếu mua hàng 1,000,000đ mua Apple Watch","Tặng phiếu mua hàng 500,000đ mua Tai nghe AirPods 5/AirPods Pro3","Chủ thẻ Shinhan Finance Mastercard: Giảm ngay 2,000,000đ (đến 31/12)","Chủ thẻ UOB: Giảm ngay 1,000,000đ (đến 31/12)","Chủ thẻ ACB: Giảm ngay 1,000,000đ (đến 31/12)","Zalopay: Giảm 500,000đ (đến 31/12)","Thẻ VCB Visa: Giảm ngay 500,000đ (đến 31/12)","Giảm ngay 10% tối đa 2,000,000đ cho iPhone 18 khi thanh toán trả góp qua Kredivo (đến 31/12)","Giảm ngay 5% tối đa 100,000đ (đến 31/12)"],"pay":2000,"trade":0},"Máy tính bảng":{"l":["Giảm ngay 800,000đ áp dụng đến 31/12","Tặng phiếu mua hàng giảm đến 1,000,000đ mua bao da/bàn phím/Bút cảm ứng","Chủ thẻ NCB: Giảm ngay 1,000,000đ cho đơn từ 10 triệu (đến 31/12)","Thẻ VCB Visa: Giảm ngay 500,000đ (đến 31/12)","Giảm ngay 300,000đ cho đơn hàng từ 10 đến 15 triệu khi thanh toán bằng thẻ ACB Visa (đến 31/12)","Giảm ngay 700,000đ cho đơn hàng từ 15 triệu khi thanh toán bằng thẻ ACB Visa (đến 31/12)","Giảm ngay 300,000đ cho đơn hàng từ 3,000,000đ khi thanh toán qua POS PAYOO bằng Thẻ Mastercard Vikki (đến 31/12)","Giảm 5% tối đa 50,000đ cho Khách hàng thân thiết (đến 31/12)","Giảm 20% tối đa 50.000đ Hoặc Giảm 5% tối đa 200.000đ qua HomePayLater. (đến 31/12)","Giảm ngay 5% tối đa 100,000đ (đến 31/12)"],"pay":1000,"trade":0},"Mac":{"l":["Giảm ngay 1,500,000đ áp dụng đến 31/12","Tặng phiếu mua hàng 500,000đ mua Apple Magic Mouse/Bàn phím","Tặng thêm 1 năm bảo hành của FPTShop","Chủ thẻ NCB: Giảm ngay 1,000,000đ cho đơn từ 10 triệu (đến 31/12)","Thẻ VCB Visa: Giảm ngay 500,000đ (đến 31/12)","Giảm ngay 300,000đ cho đơn hàng từ 10 đến 15 triệu khi thanh toán bằng thẻ ACB Visa (đến 31/12)","Giảm ngay 700,000đ cho đơn hàng từ 15 triệu khi thanh toán bằng thẻ ACB Visa (đến 31/12)","Giảm ngay 300,000đ cho đơn hàng từ 3,000,000đ khi thanh toán qua POS PAYOO bằng Thẻ Mastercard Vikki (đến 31/12)","Giảm 5% tối đa 50,000đ cho Khách hàng thân thiết (đến 31/12)","Giảm 20% tối đa 50.000đ Hoặc Giảm 5% tối đa 200.000đ qua HomePayLater. (đến 31/12)","Giảm ngay 5% tối đa 100,000đ (đến 31/12)"],"pay":1000,"trade":0},"Apple Watch":{"l":["Giảm ngay 200,000đ áp dụng đến 31/12","Tặng phiếu mua hàng 200,000đ mua dây đeo Apple Watch","Chủ thẻ NCB: Giảm ngay 1,000,000đ cho đơn từ 10 triệu (đến 31/12)","Thẻ VCB Visa: Giảm ngay 500,000đ (đến 31/12)","Giảm ngay 300,000đ cho đơn hàng từ 10 đến 15 triệu khi thanh toán bằng thẻ ACB Visa (đến 31/12)","Giảm ngay 700,000đ cho đơn hàng từ 15 triệu khi thanh toán bằng thẻ ACB Visa (đến 31/12)","Giảm ngay 300,000đ cho đơn hàng từ 3,000,000đ khi thanh toán qua POS PAYOO bằng Thẻ Mastercard Vikki (đến 31/12)","Giảm 5% tối đa 50,000đ cho Khách hàng thân thiết (đến 31/12)","Giảm 20% tối đa 50.000đ Hoặc Giảm 5% tối đa 200.000đ qua HomePayLater. (đến 31/12)","Giảm ngay 5% tối đa 100,000đ (đến 31/12)"],"pay":1000,"trade":0},"AirPods":{"l":["Giảm ngay 200,000đ","Thẻ VCB Visa: Giảm ngay 500,000đ (đến 31/12)","Giảm ngay 300,000đ cho đơn hàng từ 3,000,000đ khi thanh toán qua POS PAYOO bằng Thẻ Mastercard Vikki (đến 31/12)","Giảm 5% tối đa 50,000đ cho Khách hàng thân thiết (đến 31/12)","Giảm 20% tối đa 50.000đ Hoặc Giảm 5% tối đa 200.000đ qua HomePayLater. (đến 31/12)","Giảm ngay 5% tối đa 100,000đ (đến 31/12)"],"pay":500,"trade":0}},"f":[],"t":"11:45 31/12/2026"},"tgdd":{"c":{"Điện thoại":{"l":["Tặng Phiếu mua hàng iPad trị giá 1,500,000đ","Tặng Phiếu mua hàng Apple Watch (S11, S10, Ultra 3) trị giá 1,500,000đ","Tặng Phiếu mua hàng Macbook Air, Macbook Pro, iMac trị giá 1,500,000đ","Tặng Phiếu mua hàng Apple Watch SE trị giá 800,000đ","Tặng Phiếu mua hàng Macbook Neo trị giá 1,000,000đ","Tặng Phiếu mua hàng sim data trị giá 500,000đ","Tặng Phiếu mua hàng AirPods trị giá 500,000đ","Tặng Phiếu mua hàng 150,000đ mua ốp lưng, miếng dán từ 500,000đ","Tặng Phiếu mua hàng mua Bảo vệ màn hình, Bảo hành nâng cao NCC PVI trị giá 100,000đ","Thu cũ đổi mới: Giảm đến 2,000,000đ (Không kèm ưu đãi thanh toán qua cổng, mua kèm)","Nhập mã VNPAY50 giảm tối đa 50,000đ (áp dụng tùy ngân hàng/giá trị đơn hàng) khi thanh toán bằng thẻ tín dụng qua VNPAY-QR","NHẬN NGAY ƯU ĐÃI 1,3 TRIỆU khi mở thẻ tín dụng VPBANK MWG"],"pay":1300,"trade":2000},"Máy tính bảng":{"l":["Tặng Giảm giá 300.000₫","Tặng Phiếu mua hàng Phụ kiện, Đồng hồ trị giá 350,000đ","Tặng Phiếu mua hàng bàn phím iPad trị giá 500,000đ","Tặng Phiếu mua hàng Apple Pencil trị giá 300,000đ","Tặng Phiếu mua hàng mua Bảo vệ màn hình, Bảo hành nâng cao NCC PVI trị giá 100,000đ","Thu cũ đổi mới: Giảm đến 2,000,000đ (Không kèm ưu đãi thanh toán qua cổng, mua kèm)","Nhập mã VNPAY50 giảm tối đa 50,000đ (áp dụng tùy ngân hàng/giá trị đơn hàng) khi thanh toán bằng thẻ tín dụng qua VNPAY-QR","NHẬN NGAY ƯU ĐÃI 1,3 TRIỆU khi mở thẻ tín dụng VPBANK MWG"],"pay":1300,"trade":2000},"Mac":{"l":["Tặng Giảm giá 300.000₫","Tặng Tặng Microsoft 365 Personal","Tặng Phiếu mua hàng Balo, Túi chống sốc (giá trị trên 1,000,000đ) trị giá 300,000đ","Tặng Phiếu mua hàng chuột, bàn phím Apple trị giá 500,000đ","Tặng Phiếu mua hàng mua Bảo vệ màn hình, Bảo hành nâng cao NCC PVI trị giá 100,000đ","Nhập mã VNPAY50 giảm tối đa 50,000đ (áp dụng tùy ngân hàng/giá trị đơn hàng) khi thanh toán bằng thẻ tín dụng qua VNPAY-QR","NHẬN NGAY ƯU ĐÃI 1,3 TRIỆU khi mở thẻ tín dụng VPBANK MWG"],"pay":1300,"trade":0},"Apple Watch":{"l":["Tặng Phiếu mua hàng mua Bảo hành nâng cao NCC PVI trị giá 100,000đ","Nhập mã VNPAY50 giảm tối đa 50,000đ (áp dụng tùy ngân hàng/giá trị đơn hàng) khi thanh toán bằng thẻ tín dụng qua VNPAY-QR","NHẬN NGAY ƯU ĐÃI 1,3 TRIỆU khi mở thẻ tín dụng VPBANK MWG"],"pay":1300,"trade":0},"AirPods":{"l":["Nhập mã VNPAY50 giảm tối đa 50,000đ (áp dụng tùy ngân hàng/giá trị đơn hàng) khi thanh toán bằng thẻ tín dụng qua VNPAY-QR","NHẬN NGAY ƯU ĐÃI 1,3 TRIỆU khi mở thẻ tín dụng VPBANK MWG"],"pay":1300,"trade":0}},"f":[],"t":"11:45 31/12/2026"},"vts":{"c":{"Máy tính bảng":{"l":["Ưu đãi chỉ còn 249.000đ khi mua kèm iPad"],"pay":0,"trade":0},"Apple Watch":{"l":["Giảm thêm 500.000đ khi mua kèm iPhone 17 Pro Series hoặc 800.000đ khi mua kèm iPhone 18 Pro Series","Phiếu giảm giá Củ sạc chính hãng Apple 20W/40W/EarPods/Cable trị giá 50.000đ","Trả góp 0% trên giá 9.990.000đ","Giảm 50% tối đa 250.000đ cho lần đầu thanh toán qua Kredivo (đơn từ 0đ)"],"pay":250,"trade":0},"AirPods":{"l":["Giảm thêm 500.000đ cho AirPods khi mua kèm iPhone 17 Series","Trả góp 0% trên giá 6.390.000đ","Phiếu giảm giá Củ sạc chính hãng Apple 20W/40W/EarPods/Cable trị giá 50.000đ"],"pay":0,"trade":0}},"f":[],"t":"11:45 31/12/2026"},"sd":{"c":{"Điện thoại":{"l":["Combo phụ kiện iPhone mua 3 tặng 1","Giảm đến 300.000₫ khi mua kèm AirPods","Giảm đến 40% khi mua gói bảo hành kèm máy","Giảm đến 15% (tối đa 1.000.000₫) khi mua kèm tai nghe Sony","Giảm đến 10% (tối đa 1.000.000₫) khi mua kèm camera Kodak","Giảm đến 10% (tối đa 1.000.000₫) khi mua kèm gia dụng Laifen","[Giảm tới 5.000.000₫] Ưu đãi thanh toán thẻ tín dụng MB Bank","Thu cũ đổi mới trợ giá lên đến 6,8 triệu"],"pay":5000,"trade":6800},"Máy tính bảng":{"l":["Giảm thêm 1.000.000₫ khi mua kèm bàn phím iPad","Combo phụ kiện iPad mua 2 tặng 1","Giảm đến 300.000₫ khi mua kèm AirPods","Giảm đến 40% khi mua gói bảo hành kèm máy","Giảm đến 15% (tối đa 1.000.000₫) khi mua kèm tai nghe Sony","Giảm đến 10% (tối đa 1.000.000₫) khi mua kèm camera Kodak","Giảm đến 10% (tối đa 1.000.000₫) khi mua kèm gia dụng Laifen","[Giảm 500K] Ưu đãi tới 500.000₫ khi mua sắm bằng thẻ tín dụng VP Bank","Thu cũ đổi mới trợ giá lên đến 6,8 triệu"],"pay":500,"trade":6800},"Mac":{"l":["Bàn phím Macbook mua kèm máy giảm tới 500.000₫","Combo phụ kiện Macbook mua 2 tặng 1","Giảm đến 300.000₫ khi mua kèm AirPods","Giảm đến 40% khi mua gói bảo hành kèm máy","Giảm đến 10% (tối đa 1.000.000₫) khi mua kèm camera Kodak","Giảm đến 15% (tối đa 1.000.000₫) khi mua kèm tai nghe Sony","Giảm đến 10% (tối đa 1.000.000₫) khi mua kèm gia dụng Laifen","[Giảm 500K] Ưu đãi tới 500.000₫ khi mua sắm bằng thẻ tín dụng VP Bank","Thu cũ đổi mới trợ giá lên đến 6,8 triệu"],"pay":500,"trade":6800},"Apple Watch":{"l":["Ưu đãi thanh toán lên tới 500.000₫","Giảm đến 2.000.000₫ khi Thu cũ đổi mới","Trả góp 0%, 0 phí, 0 bảo hiểm lên tới 18 tháng","Giảm đến 40% khi mua gói bảo hành kèm máy","Giảm thêm 500.000₫ khi mua kèm iPhone/ iPad/ Mac","[Giảm tới 500K] Giảm 3% tối đa 500K khi thanh toán qua SHOPEEPAY hoặc SPAYLATER","Thu cũ đổi mới trợ giá lên đến 6,8 triệu"],"pay":500,"trade":6800},"AirPods":{"l":["Ưu đãi thanh toán giảm đến 300.000₫","Giảm đến 40% khi mua gói bảo hành kèm máy","Trả góp 0%, 0 phí, 0 bảo hiểm lên tới 18 tháng","Giảm thêm 100.000₫ khi mua kèm iPhone/ iPad/ Mac","[Giảm tới 500K] Giảm 3% tối đa 500K khi thanh toán qua SHOPEEPAY hoặc SPAYLATER","Thu cũ đổi mới trợ giá lên đến 6,8 triệu"],"pay":500,"trade":6800}},"f":[{"n":"iPhone 17 Pro Max 256GB","p":33490,"o":37999,"x":"Flash Sale","e":1798822740000},{"n":"iPhone 17e 512 GB","p":23990,"o":26990,"x":"Flash Sale","e":1798822740000},{"n":"iPad Air (M4) 11-inch Wi-Fi","p":18890,"o":20490,"x":"Flash Sale","e":1798822740000},{"n":"AirPods Max 2","p":13990,"o":14890,"x":"Flash Sale","e":1798822740000},{"n":"iPhone 18 Pro Max 256GB","p":39790,"o":41990,"x":"Flash Sale","e":1798822740000},{"n":"Macbook Neo 13-inch Chip A18 Pro with 6‑core CPU and 5‑core GPU 8GB RAM 256GB SSD","p":18490,"o":19290,"x":"Flash Sale","e":1798822740000},{"n":"iPad (A16) 11 inch Wi-Fi","p":11890,"o":12390,"x":"Flash Sale","e":1798822740000},{"n":"iPad Pro M5 11 inch Wi-Fi 256GB","p":33490,"o":34190,"x":"Flash Sale","e":1798822740000},{"n":"MacBook Pro 14-inch M6 12CPU 12GPU 16GB 1TB","p":54490,"o":54999,"x":"Flash Sale","e":1798822740000}],"t":"11:45 31/12/2026"},"mt":{"c":{"Điện thoại":{"l":["Tặng: 1 quà lưu niệm Minh Tuấn Mobile","Thu cũ lên đời - Trợ giá lên đến 88%","Trả trước 0đ - Phí 0đ - Góp 0%","Ưu đãi thanh toán lên đến 1 Triệu","Tặng miễn phí 6 tháng gói FPT Play","Giảm 200.000đ khi mua AirPods","Giảm 200.000đ khi mua hệ sinh thái Apple","Giảm 300.000đ khi mua Gói bảo hành VIP 12 tháng","Giảm 3% tối đa 500.000đ khi mua Loa - Tai nghe","Giảm 3% tối đa 500.000đ khi mua Camera Action DJI và Insta360","Giảm 10% tối đa 250.000đ khi mua Ổ cứng di động Sandisk"],"pay":1000,"trade":0},"AirPods":{"l":["Giảm 200K khi mua thêm sản phẩm trong hệ sinh thái Apple","Giảm 50K khi mua Ổ cứng/USB/Thẻ nhớ","Giảm 100K cho khách hàng đang làm việc tại khu công nghiệp","MTMember giảm đến 50,000đ"],"pay":50,"trade":0}},"f":[{"n":"Tai nghe Apple AirPods 4 (Chủ Động Khử Tiếng Ồn)","p":3390,"o":4790,"x":"Sale Giờ Vàng","e":1798736546125},{"n":"Laptop Lenovo V14 G5 IRL 83HD0039VA (Core 5-210H| 16GB| 512GB| OB| 14\"FHD| Dos)","p":21590,"o":28990,"x":"Sale Giờ Vàng"},{"n":"Laptop Dell 15 DC15250 DC5I7748W1 (i7-1355U|16GB|512GB|OB|15.6 inch FHD|Win11+Office)","p":22990,"o":29990,"x":"Sale Giờ Vàng"},{"n":"Laptop ASUS Vivobook S16 S5608QA-MB354W (Snapdragon X X1-26-101 | 16GB LPDDR5X | 512GB | Qualcomm Adreno | 16 inch WUXGA | Windows 11 | Xám)","p":22990,"o":29990,"x":"Sale Giờ Vàng"},{"n":"Laptop ASUS ExpertBook B3 B3405CCA-LY0080W (Intel Core Ultra 7 255H | Intel Graphics | 14 inch WUXGA | 16GB | 512GB | Win 11 | Xám)","p":27490,"o":34490,"x":"Sale Giờ Vàng"},{"n":"Laptop Dell 15 DC15250 CPH995 (Intel Core i5-1334U | 16GB DDR5 | 512GB | Intel Graphics | 15.6 inch FHD 120Hz | Windows 11 | Office | Bạc)","p":24990,"o":30090,"x":"Sale Giờ Vàng","e":1798736545125},{"n":"Laptop Dell 15 DC15250 71100514 (Intel Core i5-1334U | 16GB DDR5 | 512GB | Intel Graphics | 15.6 inch FHD 120Hz | Windows 11 | Office+M365B | Bạc)","p":25990,"o":30590,"x":"Sale Giờ Vàng","e":1798736545125},{"n":"Samsung Galaxy S26 Ultra 12GB 256GB","p":31490,"o":36990,"x":"Sale Giờ Vàng"},{"n":"Laptop HP OmniBook 7 14-FR0027TU C1MN1PA (Intel Core Ultra 7 255U | Intel Graphics | 14 inch 2K IPS | 16GB | 512GB | Win 11 | Office)","p":28990,"o":33990,"x":"Sale Giờ Vàng"},{"n":"Laptop HP 15-FD1289TU C2CV8PA (Ultra 7-155H | 16GB | 512GB | Intel Graphics | 15.6 inch FHD | Win 11 | Bạc)","p":25990,"o":29990,"x":"Sale Giờ Vàng"},{"n":"Laptop ASUS ExpertBook P1403CVA-C5H16-50W (Core 5 Processor 210H| 16GB| 512GB| OB| 14\"FHD| Win11)","p":23190,"o":26590,"x":"Sale Giờ Vàng","e":1798736545125},{"n":"Laptop Lenovo ThinkPad T14 Gen 6 21QG004HVA (Ultra 5-228V/ Ram 32GB/ SSD 512GB/ 3Y/ Đen)","p":40990,"o":46990,"x":"Sale Giờ Vàng"},{"n":"Samsung Galaxy Z Fold8 12GB 256GB","p":40990,"o":46990,"x":"Sale Giờ Vàng"},{"n":"Laptop ASUS ExpertBook B3405CCA-LY0077W (Ultra 5-225H/ Intel Graphics 16GB/ 512GB/ Windows 11)","p":25790,"o":29490,"x":"Sale Giờ Vàng"},{"n":"Samsung Galaxy Z Flip8 12GB 256GB","p":27990,"o":31990,"x":"Sale Giờ Vàng"},{"n":"Tai nghe chụp tai Marshall Major V","p":3760,"o":4290,"x":"Sale Giờ Vàng"},{"n":"MacBook Air M5 2026 13 inch 10CPU 10GPU 16GB 1TB","p":38790,"o":44240,"x":"Sale Giờ Vàng (04.12 - 31.12)","e":1798736546125},{"n":"iPad Air 11 inch (M4) 2026 Wi-Fi 128GB","p":18490,"o":20990,"x":"Sale Giờ Vàng (04.12 - 31.12)","e":1798736546125},{"n":"iPad Air 11 inch (M4) 2026 5G 128GB","p":22190,"o":25190,"x":"Sale Giờ Vàng (04.12 - 31.12)","e":1798736546125},{"n":"iPhone 17 Pro Max 256GB - Chính hãng VN","p":33490,"o":37990,"x":"Sale Giờ Vàng"},{"n":"Tai nghe Apple AirPods Pro 3","p":5990,"o":6790,"x":"Sale Giờ Vàng","e":1798736578125},{"n":"Laptop HP ProBook 4 G1I BQ5H9PT (Intel Core Ultra 7 255H | 16GB DDR5 | 512GB | Intel Graphics | 14 inch WUXGA | Touch | Windows 11 | Bạc)","p":34490,"o":38990,"x":"Sale Giờ Vàng"},{"n":"Laptop Dell Inspiron 5441 N4O10441W1 (Snapdragon X X1 26 100/ 16GB/ 1TB SSD/ 14 inch FHD+/ Win 11/ Office/ Grey/ Vỏ nhôm/ 1Y)","p":26990,"o":30390,"x":"Sale Giờ Vàng"},{"n":"Apple Watch Series 11 46mm GPS Viền Nhôm Dây Cao Su","p":10990,"o":12340,"x":"Sale Giờ Vàng"},{"n":"iPhone 17 Pro 1TB - Chính hãng VN","p":42890,"o":47990,"x":"Sale Giờ Vàng"},{"n":"iPhone 17 Pro 256GB - Chính hãng VN","p":31490,"o":34990,"x":"Sale Giờ Vàng"},{"n":"Tai nghe chụp tai Sennheiser Accentum","p":2990,"o":3290,"x":"Sale Giờ Vàng"}],"t":"11:45 31/12/2026"}}};
+window.PROMO={"t":"12:15 31/12/2026","s":{"cps":{"c":{"Điện thoại":{"l":["Nhận Voucher 500K - mua ngay Robot hút bụi lau nhà, Tivi, Tủ lạnh, Máy giặt (Voucher phát ngay về tin nhắn sau khi mua điện thoại, laptop)","Ưu đãi thanh toán giảm đến 2 triệu","Trả góp 0% lãi suất, tối đa 9 tháng, trả trước từ 10% qua CTTC hoặc 0đ qua thẻ tín dụng","Chi thêm 30K - nhận Sim/Esim 5G VNSKY, có ngay 3GB data/ngày+500 phút gọi Mobifone & VNSKY, miễn phí 30 ngày đầu - chỉ áp dụng tại cửa hàng","Thu cũ đổi mới trợ giá đến 2.000.000đ","Smember giảm thêm đến 413.000đ"],"pay":2000,"trade":2000},"Máy tính bảng":{"l":["Ưu đãi mua kèm BÀN PHÍM (KEYBOARD) LOGITECH FOLIO giá chỉ 2TR1 (giá gốc 4TR4)","Giảm thêm đến 5 triệu đồng cho Tivi/Màn hình Samsung khi mua iPad/Tablet Samsung","Nhận Voucher 500K - mua ngay Robot hút bụi lau nhà, Tivi, Tủ lạnh, Máy giặt (Voucher phát ngay về tin nhắn sau khi mua điện thoại, laptop)","Đặc quyền trợ giá lên đến 2 triệu khi thu cũ lên đời iPad","Trả góp 0% lãi suất, tối đa 9 tháng, trả trước từ 10% qua CTTC hoặc 0đ qua thẻ tín dụng"],"pay":0,"trade":2000},"Mac":{"l":["Trả góp 0% lãi suất, tối đa 9 tháng, trả trước từ 10% qua CTTC hoặc 0đ qua thẻ tín dụng"],"pay":0,"trade":0}},"f":[],"t":"11:45 31/12/2026"},"fpt":{"c":{"Điện thoại":{"l":["Giảm ngay 2,000,000đ áp dụng đến 31/12","Tặng phiếu mua hàng 1,000,000đ mua Apple Watch","Tặng phiếu mua hàng 500,000đ mua Tai nghe AirPods 5/AirPods Pro3","Chủ thẻ Shinhan Finance Mastercard: Giảm ngay 2,000,000đ (đến 31/12)","Chủ thẻ UOB: Giảm ngay 1,000,000đ (đến 31/12)","Chủ thẻ ACB: Giảm ngay 1,000,000đ (đến 31/12)","Zalopay: Giảm 500,000đ (đến 31/12)","Thẻ VCB Visa: Giảm ngay 500,000đ (đến 31/12)","Giảm ngay 10% tối đa 2,000,000đ cho iPhone 18 khi thanh toán trả góp qua Kredivo (đến 31/12)","Giảm ngay 5% tối đa 100,000đ (đến 31/12)"],"pay":2000,"trade":0},"Máy tính bảng":{"l":["Giảm ngay 800,000đ áp dụng đến 31/12","Tặng phiếu mua hàng giảm đến 1,000,000đ mua bao da/bàn phím/Bút cảm ứng","Chủ thẻ NCB: Giảm ngay 1,000,000đ cho đơn từ 10 triệu (đến 31/12)","Thẻ VCB Visa: Giảm ngay 500,000đ (đến 31/12)","Giảm ngay 300,000đ cho đơn hàng từ 10 đến 15 triệu khi thanh toán bằng thẻ ACB Visa (đến 31/12)","Giảm ngay 700,000đ cho đơn hàng từ 15 triệu khi thanh toán bằng thẻ ACB Visa (đến 31/12)","Giảm ngay 300,000đ cho đơn hàng từ 3,000,000đ khi thanh toán qua POS PAYOO bằng Thẻ Mastercard Vikki (đến 31/12)","Giảm 5% tối đa 50,000đ cho Khách hàng thân thiết (đến 31/12)","Giảm 20% tối đa 50.000đ Hoặc Giảm 5% tối đa 200.000đ qua HomePayLater. (đến 31/12)","Giảm ngay 5% tối đa 100,000đ (đến 31/12)"],"pay":1000,"trade":0},"Mac":{"l":["Giảm ngay 1,500,000đ áp dụng đến 31/12","Tặng phiếu mua hàng 500,000đ mua Apple Magic Mouse/Bàn phím","Tặng thêm 1 năm bảo hành của FPTShop","Chủ thẻ NCB: Giảm ngay 1,000,000đ cho đơn từ 10 triệu (đến 31/12)","Thẻ VCB Visa: Giảm ngay 500,000đ (đến 31/12)","Giảm ngay 300,000đ cho đơn hàng từ 10 đến 15 triệu khi thanh toán bằng thẻ ACB Visa (đến 31/12)","Giảm ngay 700,000đ cho đơn hàng từ 15 triệu khi thanh toán bằng thẻ ACB Visa (đến 31/12)","Giảm ngay 300,000đ cho đơn hàng từ 3,000,000đ khi thanh toán qua POS PAYOO bằng Thẻ Mastercard Vikki (đến 31/12)","Giảm 5% tối đa 50,000đ cho Khách hàng thân thiết (đến 31/12)","Giảm 20% tối đa 50.000đ Hoặc Giảm 5% tối đa 200.000đ qua HomePayLater. (đến 31/12)","Giảm ngay 5% tối đa 100,000đ (đến 31/12)"],"pay":1000,"trade":0},"Apple Watch":{"l":["Giảm ngay 200,000đ áp dụng đến 31/12","Tặng phiếu mua hàng 200,000đ mua dây đeo Apple Watch","Chủ thẻ NCB: Giảm ngay 1,000,000đ cho đơn từ 10 triệu (đến 31/12)","Thẻ VCB Visa: Giảm ngay 500,000đ (đến 31/12)","Giảm ngay 300,000đ cho đơn hàng từ 10 đến 15 triệu khi thanh toán bằng thẻ ACB Visa (đến 31/12)","Giảm ngay 700,000đ cho đơn hàng từ 15 triệu khi thanh toán bằng thẻ ACB Visa (đến 31/12)","Giảm ngay 300,000đ cho đơn hàng từ 3,000,000đ khi thanh toán qua POS PAYOO bằng Thẻ Mastercard Vikki (đến 31/12)","Giảm 5% tối đa 50,000đ cho Khách hàng thân thiết (đến 31/12)","Giảm 20% tối đa 50.000đ Hoặc Giảm 5% tối đa 200.000đ qua HomePayLater. (đến 31/12)","Giảm ngay 5% tối đa 100,000đ (đến 31/12)"],"pay":1000,"trade":0},"AirPods":{"l":["Giảm ngay 200,000đ","Thẻ VCB Visa: Giảm ngay 500,000đ (đến 31/12)","Giảm ngay 300,000đ cho đơn hàng từ 3,000,000đ khi thanh toán qua POS PAYOO bằng Thẻ Mastercard Vikki (đến 31/12)","Giảm 5% tối đa 50,000đ cho Khách hàng thân thiết (đến 31/12)","Giảm 20% tối đa 50.000đ Hoặc Giảm 5% tối đa 200.000đ qua HomePayLater. (đến 31/12)","Giảm ngay 5% tối đa 100,000đ (đến 31/12)"],"pay":500,"trade":0}},"f":[],"t":"11:45 31/12/2026"},"tgdd":{"c":{"Điện thoại":{"l":["Tặng Phiếu mua hàng iPad trị giá 1,500,000đ","Tặng Phiếu mua hàng Apple Watch (S11, S10, Ultra 3) trị giá 1,500,000đ","Tặng Phiếu mua hàng Macbook Air, Macbook Pro, iMac trị giá 1,500,000đ","Tặng Phiếu mua hàng Apple Watch SE trị giá 800,000đ","Tặng Phiếu mua hàng Macbook Neo trị giá 1,000,000đ","Tặng Phiếu mua hàng sim data trị giá 500,000đ","Tặng Phiếu mua hàng AirPods trị giá 500,000đ","Tặng Phiếu mua hàng 150,000đ mua ốp lưng, miếng dán từ 500,000đ","Tặng Phiếu mua hàng mua Bảo vệ màn hình, Bảo hành nâng cao NCC PVI trị giá 100,000đ","Thu cũ đổi mới: Giảm đến 2,000,000đ (Không kèm ưu đãi thanh toán qua cổng, mua kèm)","Nhập mã VNPAY50 giảm tối đa 50,000đ (áp dụng tùy ngân hàng/giá trị đơn hàng) khi thanh toán bằng thẻ tín dụng qua VNPAY-QR","NHẬN NGAY ƯU ĐÃI 1,3 TRIỆU khi mở thẻ tín dụng VPBANK MWG"],"pay":1300,"trade":2000},"Máy tính bảng":{"l":["Tặng Giảm giá 300.000₫","Tặng Phiếu mua hàng Phụ kiện, Đồng hồ trị giá 350,000đ","Tặng Phiếu mua hàng bàn phím iPad trị giá 500,000đ","Tặng Phiếu mua hàng Apple Pencil trị giá 300,000đ","Tặng Phiếu mua hàng mua Bảo vệ màn hình, Bảo hành nâng cao NCC PVI trị giá 100,000đ","Thu cũ đổi mới: Giảm đến 2,000,000đ (Không kèm ưu đãi thanh toán qua cổng, mua kèm)","Nhập mã VNPAY50 giảm tối đa 50,000đ (áp dụng tùy ngân hàng/giá trị đơn hàng) khi thanh toán bằng thẻ tín dụng qua VNPAY-QR","NHẬN NGAY ƯU ĐÃI 1,3 TRIỆU khi mở thẻ tín dụng VPBANK MWG"],"pay":1300,"trade":2000},"Mac":{"l":["Tặng Giảm giá 300.000₫","Tặng Tặng Microsoft 365 Personal","Tặng Phiếu mua hàng Balo, Túi chống sốc (giá trị trên 1,000,000đ) trị giá 300,000đ","Tặng Phiếu mua hàng chuột, bàn phím Apple trị giá 500,000đ","Tặng Phiếu mua hàng mua Bảo vệ màn hình, Bảo hành nâng cao NCC PVI trị giá 100,000đ","Nhập mã VNPAY50 giảm tối đa 50,000đ (áp dụng tùy ngân hàng/giá trị đơn hàng) khi thanh toán bằng thẻ tín dụng qua VNPAY-QR","NHẬN NGAY ƯU ĐÃI 1,3 TRIỆU khi mở thẻ tín dụng VPBANK MWG"],"pay":1300,"trade":0},"Apple Watch":{"l":["Tặng Phiếu mua hàng mua Bảo hành nâng cao NCC PVI trị giá 100,000đ","Nhập mã VNPAY50 giảm tối đa 50,000đ (áp dụng tùy ngân hàng/giá trị đơn hàng) khi thanh toán bằng thẻ tín dụng qua VNPAY-QR","NHẬN NGAY ƯU ĐÃI 1,3 TRIỆU khi mở thẻ tín dụng VPBANK MWG"],"pay":1300,"trade":0},"AirPods":{"l":["Nhập mã VNPAY50 giảm tối đa 50,000đ (áp dụng tùy ngân hàng/giá trị đơn hàng) khi thanh toán bằng thẻ tín dụng qua VNPAY-QR","NHẬN NGAY ƯU ĐÃI 1,3 TRIỆU khi mở thẻ tín dụng VPBANK MWG"],"pay":1300,"trade":0}},"f":[],"t":"11:45 31/12/2026"},"vts":{"c":{"Điện thoại":{"l":["Chương trình áp dụng tới 31/12"],"pay":0,"trade":0},"Máy tính bảng":{"l":["Giảm thêm 200.000đ cho học sinh, sinh viên, giáo viên","Giảm thêm 1.000.000đ khi mua kèm iPhone 18 Pro","Trả góp 0% trên giá 19.890.000đ","Phiếu giảm giá Củ sạc chính hãng Apple 20W/40W/EarPods/Cable trị giá 50.000đ","Phiếu giảm giá Keyboard/Pencil trị giá 500.000đ"],"pay":0,"trade":0},"Apple Watch":{"l":["Giảm thêm 500.000đ khi mua kèm iPhone 17 Pro Series hoặc 800.000đ khi mua kèm iPhone 18 Pro Series","Phiếu giảm giá Củ sạc chính hãng Apple 20W/40W/EarPods/Cable trị giá 50.000đ","Trả góp 0% trên giá 9.990.000đ","Giảm 50% tối đa 250.000đ cho lần đầu thanh toán qua Kredivo (đơn từ 0đ)"],"pay":250,"trade":0},"AirPods":{"l":["Giảm thêm 500.000đ cho AirPods khi mua kèm iPhone 17 Series","Trả góp 0% trên giá 6.390.000đ","Phiếu giảm giá Củ sạc chính hãng Apple 20W/40W/EarPods/Cable trị giá 50.000đ"],"pay":0,"trade":0}},"f":[],"t":"12:15 31/12/2026"},"sd":{"c":{"Điện thoại":{"l":["Combo phụ kiện iPhone mua 3 tặng 1","Giảm đến 300.000₫ khi mua kèm AirPods","Giảm đến 40% khi mua gói bảo hành kèm máy","Giảm đến 15% (tối đa 1.000.000₫) khi mua kèm tai nghe Sony","Giảm đến 10% (tối đa 1.000.000₫) khi mua kèm camera Kodak","Giảm đến 10% (tối đa 1.000.000₫) khi mua kèm gia dụng Laifen","[Giảm tới 5.000.000₫] Ưu đãi thanh toán thẻ tín dụng MB Bank","Thu cũ đổi mới trợ giá lên đến 6,8 triệu"],"pay":5000,"trade":6800},"Máy tính bảng":{"l":["Giảm thêm 1.000.000₫ khi mua kèm bàn phím iPad","Combo phụ kiện iPad mua 2 tặng 1","Giảm đến 300.000₫ khi mua kèm AirPods","Giảm đến 40% khi mua gói bảo hành kèm máy","Giảm đến 15% (tối đa 1.000.000₫) khi mua kèm tai nghe Sony","Giảm đến 10% (tối đa 1.000.000₫) khi mua kèm camera Kodak","Giảm đến 10% (tối đa 1.000.000₫) khi mua kèm gia dụng Laifen","[Giảm 500K] Ưu đãi tới 500.000₫ khi mua sắm bằng thẻ tín dụng VP Bank","Thu cũ đổi mới trợ giá lên đến 6,8 triệu"],"pay":500,"trade":6800},"Mac":{"l":["Bàn phím Macbook mua kèm máy giảm tới 500.000₫","Combo phụ kiện Macbook mua 2 tặng 1","Giảm đến 300.000₫ khi mua kèm AirPods","Giảm đến 40% khi mua gói bảo hành kèm máy","Giảm đến 10% (tối đa 1.000.000₫) khi mua kèm camera Kodak","Giảm đến 15% (tối đa 1.000.000₫) khi mua kèm tai nghe Sony","Giảm đến 10% (tối đa 1.000.000₫) khi mua kèm gia dụng Laifen","[Giảm 500K] Ưu đãi tới 500.000₫ khi mua sắm bằng thẻ tín dụng VP Bank","Thu cũ đổi mới trợ giá lên đến 6,8 triệu"],"pay":500,"trade":6800},"Apple Watch":{"l":["Ưu đãi thanh toán lên tới 500.000₫","Giảm đến 2.000.000₫ khi Thu cũ đổi mới","Trả góp 0%, 0 phí, 0 bảo hiểm lên tới 18 tháng","Giảm đến 40% khi mua gói bảo hành kèm máy","Giảm thêm 500.000₫ khi mua kèm iPhone/ iPad/ Mac","[Giảm tới 500K] Giảm 3% tối đa 500K khi thanh toán qua SHOPEEPAY hoặc SPAYLATER","Thu cũ đổi mới trợ giá lên đến 6,8 triệu"],"pay":500,"trade":6800},"AirPods":{"l":["Ưu đãi thanh toán giảm đến 300.000₫","Giảm đến 40% khi mua gói bảo hành kèm máy","Trả góp 0%, 0 phí, 0 bảo hiểm lên tới 18 tháng","Giảm thêm 100.000₫ khi mua kèm iPhone/ iPad/ Mac","[Giảm tới 500K] Giảm 3% tối đa 500K khi thanh toán qua SHOPEEPAY hoặc SPAYLATER","Thu cũ đổi mới trợ giá lên đến 6,8 triệu"],"pay":500,"trade":6800}},"f":[{"n":"iPhone 17 Pro Max 256GB","p":33490,"o":37999,"x":"Flash Sale","e":1798822740000},{"n":"iPhone 17e 512 GB","p":23990,"o":26990,"x":"Flash Sale","e":1798822740000},{"n":"iPad Air (M4) 11-inch Wi-Fi","p":18890,"o":20490,"x":"Flash Sale","e":1798822740000},{"n":"AirPods Max 2","p":13990,"o":14890,"x":"Flash Sale","e":1798822740000},{"n":"iPhone 18 Pro Max 256GB","p":39790,"o":41990,"x":"Flash Sale","e":1798822740000},{"n":"Macbook Neo 13-inch Chip A18 Pro with 6‑core CPU and 5‑core GPU 8GB RAM 256GB SSD","p":18490,"o":19290,"x":"Flash Sale","e":1798822740000},{"n":"iPad (A16) 11 inch Wi-Fi","p":11890,"o":12390,"x":"Flash Sale","e":1798822740000},{"n":"iPad Pro M5 11 inch Wi-Fi 256GB","p":33490,"o":34190,"x":"Flash Sale","e":1798822740000},{"n":"MacBook Pro 14-inch M6 12CPU 12GPU 16GB 1TB","p":54490,"o":54999,"x":"Flash Sale","e":1798822740000}],"t":"11:45 31/12/2026"},"mt":{"c":{"Điện thoại":{"l":["Tặng: 1 quà lưu niệm Minh Tuấn Mobile","Thu cũ lên đời - Trợ giá lên đến 88%","Trả trước 0đ - Phí 0đ - Góp 0%","Ưu đãi thanh toán lên đến 1 Triệu","Tặng miễn phí 6 tháng gói FPT Play","Giảm 200.000đ khi mua AirPods","Giảm 200.000đ khi mua hệ sinh thái Apple","Giảm 300.000đ khi mua Gói bảo hành VIP 12 tháng","Giảm 3% tối đa 500.000đ khi mua Loa - Tai nghe","Giảm 3% tối đa 500.000đ khi mua Camera Action DJI và Insta360","Giảm 10% tối đa 250.000đ khi mua Ổ cứng di động Sandisk"],"pay":1000,"trade":0},"AirPods":{"l":["Giảm 200K khi mua thêm sản phẩm trong hệ sinh thái Apple","Giảm 50K khi mua Ổ cứng/USB/Thẻ nhớ","Giảm 100K cho khách hàng đang làm việc tại khu công nghiệp","MTMember giảm đến 50,000đ"],"pay":50,"trade":0}},"f":[{"n":"Hub chuyển đổi Type-C Mazer 5 in 1 Ai InfiniteHub Ultra","p":1000,"o":2450,"x":"Sale Giờ Vàng","e":1798736555429},{"n":"Hub chuyển đổi Type-C Mazer 7 in 1 Ai InfiniteHub Ultra","p":1200,"o":2850,"x":"Sale Giờ Vàng","e":1798736555429},{"n":"Camera IP ngoài trời 360 độ 3MP EZVIZ H8C Pro","p":700,"o":1600,"x":"Sale Giờ Vàng","e":1798736555429},{"n":"Hub chuyển đổi Type-C Mazer 6 in 1 Ai InfiniteHub Ultra","p":1100,"o":2450,"x":"Sale Giờ Vàng","e":1798736555429},{"n":"Camera IP 360 độ 8MP EZVIZ C6N G1","p":600,"o":1295,"x":"Sale Giờ Vàng","e":1798736555429},{"n":"Camera IP ngoài trời 360 độ 5MP EZVIZ H8C Pro Full Color","p":800,"o":1690,"x":"Sale Giờ Vàng","e":1798736555429},{"n":"Camera IP 360 độ 8MP EZVIZ H6C G1","p":600,"o":1190,"x":"Sale Giờ Vàng","e":1798736555429},{"n":"Vòng giữ điện thoại ZAGG Snap 360","p":275,"o":500,"x":"Sale Giờ Vàng","e":1798736555429},{"n":"Camera Wifi ngoài trời 360 độ 3MP IMOU Cruiser IPC-K7FP-3H0WE","p":800,"o":1290,"x":"Sale Giờ Vàng","e":1798736555429},{"n":"Camera IP 360 độ 5MP IMOU IPC-A52P","p":500,"o":790,"x":"Sale Giờ Vàng","e":1798736555429},{"n":"Switch Tenda 8-Port S108","p":150,"o":235,"x":"Sale Giờ Vàng","e":1798736555429},{"n":"Màn hình di động VSP VP1560FS1 15.6 inch","p":1590,"o":2490,"x":"Sale Giờ Vàng","e":1798736555429},{"n":"Camera IP Wifi IMOU Ranger Mini IPC-K2MP-5H1WE","p":600,"o":900,"x":"Sale Giờ Vàng","e":1798736555429},{"n":"Thiết bị theo dõi định vị ZAGG ZFind Tag","p":300,"o":450,"x":"Sale Giờ Vàng","e":1798736555429},{"n":"Tai nghe Apple AirPods 4 (Chủ Động Khử Tiếng Ồn)","p":3390,"o":4790,"x":"Sale Giờ Vàng","e":1798736555429},{"n":"Micro không dây Boya kết nối qua cổng  Lightning (Single)","p":850,"o":1190,"x":"Sale Giờ Vàng","e":1798736555429},{"n":"Camera IP 360 độ 3MP IMOU IPC-A32EP-L","p":500,"o":690,"x":"Sale Giờ Vàng","e":1798736555429},{"n":"Màn hình Xiaomi Monitor A24i 2026 24 inch (FHD/IPS/144Hz/1ms)","p":1950,"o":2690,"x":"Sale Giờ Vàng","e":1798736555429},{"n":"Micro không dây Boya kết nối qua cổng Lightning","p":1240,"o":1690,"x":"Sale Giờ Vàng","e":1798736555429},{"n":"Laptop Lenovo V14 G5 IRL 83HD0039VA (Core 5-210H| 16GB| 512GB| OB| 14\"FHD| Dos)","p":21590,"o":28990,"x":"Sale Giờ Vàng"},{"n":"Đầu chuyển đổi USB Wifi 6 AX300 Tenda U2 V5","p":150,"o":200,"x":"Sale Giờ Vàng","e":1798736555429},{"n":"Nhẫn thông minh 9Fit Smart Ring","p":1450,"o":1900,"x":"Sale Giờ Vàng","e":1798736555429},{"n":"Điện thoại Xiaomi Redmi Note 17 Pro 5G 6GB 256GB","p":8790,"o":11490,"x":"Sale Giờ Vàng","e":1798736555429},{"n":"Laptop Dell 15 DC15250 DC5I7748W1 (i7-1355U|16GB|512GB|OB|15.6 inch FHD|Win11+Office)","p":22990,"o":29990,"x":"Sale Giờ Vàng"},{"n":"Laptop ASUS Vivobook S16 S5608QA-MB354W (Snapdragon X X1-26-101 | 16GB LPDDR5X | 512GB | Qualcomm Adreno | 16 inch WUXGA | Windows 11 | Xám)","p":22990,"o":29990,"x":"Sale Giờ Vàng"},{"n":"Bộ Router Wifi 6 băng tần kép AX1500 Tenda TX2L Pro","p":770,"o":990,"x":"Sale Giờ Vàng","e":1798736555429},{"n":"Laptop ASUS ExpertBook B3 B3405CCA-LY0080W (Intel Core Ultra 7 255H | Intel Graphics | 14 inch WUXGA | 16GB | 512GB | Win 11 | Xám)","p":27490,"o":34490,"x":"Sale Giờ Vàng"},{"n":"Điện thoại Xiaomi Redmi 17 5G 4GB 128GB","p":5290,"o":6490,"x":"Sale Giờ Vàng","e":1798736555429},{"n":"OPPO A7 Pro 6GB 256GB","p":11990,"o":14490,"x":"Sale Giờ Vàng","e":1798736555429},{"n":"Điện thoại HONOR X7d 8GB 128GB","p":5790,"o":6990,"x":"Sale Giờ Vàng","e":1798736555429},{"n":"Laptop Dell 15 DC15250 CPH995 (Intel Core i5-1334U | 16GB DDR5 | 512GB | Intel Graphics | 15.6 inch FHD 120Hz | Windows 11 | Office | Bạc)","p":24990,"o":30090,"x":"Sale Giờ Vàng","e":1798736555429},{"n":"Điện thoại Xiaomi Redmi A7 Pro 4GB 64GB NFC","p":3490,"o":4190,"x":"Sale Giờ Vàng","e":1798736555429},{"n":"OPPO A6 8GB 256GB","p":9990,"o":11990,"x":"Sale Giờ Vàng","e":1798736555429},{"n":"Điện thoại HONOR 600S 5G 6GB 128GB","p":8790,"o":10490,"x":"Sale Giờ Vàng","e":1798736555429},{"n":"Laptop Dell 15 DC15250 71100514 (Intel Core i5-1334U | 16GB DDR5 | 512GB | Intel Graphics | 15.6 inch FHD 120Hz | Windows 11 | Office+M365B | Bạc)","p":25990,"o":30590,"x":"Sale Giờ Vàng","e":1798736555429},{"n":"Samsung Galaxy S26 Ultra 12GB 256GB","p":31490,"o":36990,"x":"Sale Giờ Vàng"},{"n":"Laptop HP OmniBook 7 14-FR0027TU C1MN1PA (Intel Core Ultra 7 255U | Intel Graphics | 14 inch 2K IPS | 16GB | 512GB | Win 11 | Office)","p":28990,"o":33990,"x":"Sale Giờ Vàng"},{"n":"Điện thoại Xiaomi Redmi A7 Pro 4GB 128GB NFC","p":4290,"o":4990,"x":"Sale Giờ Vàng","e":1798736555429},{"n":"OPPO Reno16 F 5G 8GB 256GB","p":13790,"o":15990,"x":"Sale Giờ Vàng","e":1798736555429},{"n":"Laptop HP 15-FD1289TU C2CV8PA (Ultra 7-155H | 16GB | 512GB | Intel Graphics | 15.6 inch FHD | Win 11 | Bạc)","p":25990,"o":29990,"x":"Sale Giờ Vàng"}],"t":"12:15 31/12/2026"}}};
