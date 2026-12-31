@@ -62,6 +62,7 @@ header p{margin:0;max-width:72ch;font-size:15px}
   <p>Điện thoại, máy tính bảng, laptop mọi hãng, Mac, Apple Watch và AirPods tại CellphoneS, FPT Shop, TGDĐ / TopZone, Viettel Store, ShopDunk và Minh Tuấn Mobile (ShopDunk chỉ bán Apple). Ô màu cam là nơi rẻ nhất.</p>
   <div class="kpis" id="kpis"></div>
   <span class="note" id="upd">Giá lấy từ trang danh mục của 6 website, chưa tính ưu đãi thanh toán</span>
+  <div id="flash" class="flash" hidden></div>
 </div></header>
 
 <style>
@@ -160,6 +161,14 @@ tr.g1 td{border-top:2px solid var(--line)}
 </main>
 
 <style>
+.flash{margin-top:14px;background:var(--bg);border-radius:14px;padding:12px 14px;color:var(--ink);max-width:100%}
+.flash .fh{display:flex;gap:10px;align-items:baseline;flex-wrap:wrap;margin-bottom:8px}.flash .fh b{font-size:15px}.flash .fh span{font-size:12px;color:var(--mut)}
+.flash .fl{display:flex;gap:10px;overflow-x:auto;padding-bottom:6px;scroll-snap-type:x proximity}
+.flash .fi{flex:0 0 200px;scroll-snap-align:start;border:1px solid var(--line);border-radius:12px;padding:9px 10px;text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:2px;background:var(--card)}
+.flash .fi:hover{border-color:var(--org)}
+.fi .fs{font-size:11px;color:var(--mut);display:flex;align-items:center;gap:4px}.fi .fn{font-size:13px;line-height:1.3;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:34px}
+.fi b{color:var(--orgt);font-size:15px}.fi s{font-size:12px;color:var(--mut)}.fi s i{font-style:normal;color:var(--org);margin-left:3px}.fi small{font-size:11px;color:var(--mut);line-height:1.35}
+#pt th small{display:block;font-weight:400;font-size:11px;color:var(--mut)}#pt th a.psrc{text-decoration:none;color:var(--mut);margin-left:3px}
 #khuyen-mai{background:var(--card);padding:36px 0 48px}
 #khuyen-mai>.wrap>p{color:var(--mut);margin:0 0 20px;max-width:75ch;font-size:15px}
 .big{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:20px;margin-bottom:28px}
@@ -434,13 +443,38 @@ function table(){
 }
 // ---- bảng CTKM đồng bộ theo nhóm đang chọn
 function bars(id,a){const mx=Math.max(1,...a.map(x=>x[1]));$(id).innerHTML=a.filter(x=>st.on.has(S.find(s=>s.n===x[0]).k)).map(x=>`<div class="rrow"><span>${x[0]}</span><div class="track"><div class="fill${x[1]===mx&&x[1]>0?' top':''}" style="width:${x[1]/mx*100}%"></div></div><b>${x[2]}</b></div>`).join('')}
+const KG=['Giảm giá trực tiếp','Ưu đãi thanh toán','Trả góp','Thu cũ đổi mới','Thành viên & tích điểm','Quà & mua kèm','SIM & gói cước'];
+const REPN={'Điện thoại':'iPhone 18 Pro Max','Máy tính bảng':'iPad Air M4','Mac':'MacBook Air M5','Apple Watch':'Apple Watch Series 12','AirPods':'AirPods Pro 3'};
+const PAYR=/thanh toán|thẻ|ngân hàng|bank|vnpay|momo|kredivo|spaylater|zalopay|visa|master|jcb|ví điện tử|qr|payoo|homepaylater|shopeepay/i;
+const kcls=x=>/trả góp|góp 0|trả chậm|trả trước|kỳ hạn/i.test(x)?2:/thu cũ|lên đời|trợ giá/i.test(x)?3:PAYR.test(x)?1:/smember|member|thành viên|tích điểm|đổi điểm|học sinh|sinh viên|hssv|giáo viên|thân thiết|khu công nghiệp|đồng đội|s-student/i.test(x)?4:/(^|\s)sim|esim|gói cước|hòa mạng|hoà mạng|data|số đẹp/i.test(x)?6:/tặng|mua kèm|phiếu|voucher|quà|combo|bảo hành|bảo vệ|khi mua|microsoft|củ sạc|phụ kiện/i.test(x)?5:0;
+const klbl=v=>v>=1000?(v/1000).toLocaleString('vi-VN')+' triệu':v>0?v+'K':'chưa thấy';
+function promoData(c){const D=window.PROMO;if(!D||!D.s||!REPN[c])return null;const P0=PRC[c];
+  const live=S.map(s=>{const L=((D.s[s.k]||{}).c||{})[c];return L&&L.l&&L.l.length?L:null});if(!live.some(Boolean))return null;
+  const rows=KG.map((g,gi)=>{const s0=P0.rows.find(r=>r[0]===g)||[g,...S.map(()=>NB),-1];const cells=S.map((s,i)=>{const L=live[i];if(L){const a=L.l.filter(x=>kcls(x)===gi);return a.length?a:NB}return s0[i+1]||NB});
+    let top=-1;const k=gi===1?'pay':gi===3?'trade':'';if(k){const v=live.map(L=>L?L[k]||0:0),m=Math.max(...v);if(m>0)top=v.indexOf(m)}return [g,...cells,top]}).filter(r=>r.slice(1,7).some(x=>x!==NB));
+  const bar=(k,j)=>S.map((s,i)=>{const L=live[i];if(L)return [s.n,L[k]||0,klbl(L[k]||0)];return P0.b[j][2].find(x=>x[0]===s.n)||[s.n,0,'—']});
+  const best=k=>{const v=live.map(L=>L?L[k]||0:0),m=Math.max(...v);return m>0?[S[v.indexOf(m)].n,klbl(m)]:null},bp=best('pay'),bt=best('trade');
+  const miss=S.filter((s,i)=>!live[i]&&P0.rows.some(r=>r[i+1]&&r[i+1]!==NB&&r[i+1]!==NO)).map(s=>s.n);
+  const times=[...new Set(S.map((s,i)=>live[i]&&(D.s[s.k]||{}).t).filter(Boolean))];
+  return {auto:true,live,b:[[P0.b[0][0],P0.b[0][1],bar('pay',0)],[P0.b[1][0],P0.b[1][1],bar('trade',1)]],rows,
+    h:[bp&&`${bp[0]} giảm khi thanh toán nhiều nhất (đến ${bp[1]})`,bt&&`${bt[0]} trợ giá thu cũ cao nhất (đến ${bt[1]})`].filter(Boolean).join('; ')||P0.h,
+    p:`Lấy tự động từ trang ${REPN[c]} của từng chuỗi, cập nhật ${times.join(', ')||D.t}.`+(miss.length?` ${miss.join(', ')}: chưa lấy tự động được, đang hiện nội dung ghi nhận 14–16/12.`:'')}}
+function flash(){const D=window.PROMO,el=$('flash');if(!D||!D.s){el.hidden=true;return}const now=Date.now();
+  const FK={'Điện thoại':/iphone|galaxy(?! tab| watch| buds)|điện thoại|oppo|xiaomi|redmi|honor|\bvivo\b|realme|poco/i,'Máy tính bảng':/ipad|galaxy tab|máy tính bảng|pad\b/i,'Mac':/macbook|imac|mac mini|mac studio/i,'Apple Watch':/watch/i,'AirPods':/airpods|earpods/i,'Laptop':/laptop|vivobook|zenbook|ideapad|thinkpad|thinkbook|omnibook|aspire|nitro|swift|inspiron|xps|legion|loq|victus|yoga/i};
+  let A=[];S.forEach((s,i)=>((D.s[s.k]||{}).f||[]).forEach(f=>{if(!(f.e&&f.e<now)&&st.on.has(s.k))A.push({...f,i})}));
+  const re=st.cat!=='all'&&FK[st.cat],A2=re?A.filter(f=>re.test(f.n)):A;if(A2.length)A=A2;
+  A.sort((a,b)=>(b.o>b.p?1-b.p/b.o:0)-(a.o>a.p?1-a.p/a.o:0));if(!A.length){el.hidden=true;return}el.hidden=false;
+  const left=e=>{const m=Math.round((e-now)/6e4);return m<60?`còn ${m} phút`:m<1440?`còn ${Math.round(m/60)} giờ`:`đến ${new Date(e).toLocaleDateString('vi-VN',{day:'2-digit',month:'2-digit'})}`};
+  const ts=[...new Set(S.map(s=>(D.s[s.k]||{}).f&&(D.s[s.k]||{}).f.length?(D.s[s.k]||{}).t:'').filter(Boolean))].join(', ');
+  el.innerHTML=`<div class="fh"><b>⚡ Flash sale đang diễn ra</b><span>${A.length} sản phẩm${re&&A2.length?' · '+esc(st.cat):''} · ShopDunk, Minh Tuấn Mobile · cập nhật ${esc(ts||D.t||'')}</span></div><div class="fl">`+
+   A.slice(0,30).map(f=>`<a class="fi" href="${S[f.i].u(encodeURIComponent(f.n.replace(/\s*\(.*?\)|\s*\|.*$/g,'')))}" target="_blank" rel="noopener"><span class="fs"><span class="dot" style="background:${S[f.i].c}"></span>${S[f.i].n}</span><span class="fn">${esc(f.n.replace(/\s*\|.*$/,''))}</span><b>${fm(f.p)}</b>${f.o>f.p?`<s>${fm(f.o)}<i>−${Math.round((1-f.p/f.o)*100)}%</i></s>`:''}<small>${esc([f.x,f.e?left(f.e):''].filter(Boolean).join(' · '))}</small></a>`).join('')+'</div>'}
 function promo(){
-  const c=st.cat==='all'?'Điện thoại':st.cat;const P=PRC[c];
+  const c=st.cat==='all'?'Điện thoại':st.cat;const P=promoData(c)||PRC[c];flash();
   $('pk').textContent='Khuyến mãi · '+c+(st.brand!=='all'?' · '+st.brand:'')+(st.cat==='all'?' (chọn một nhóm để xem đúng chương trình)':'');
-  $('ph').textContent=P.h;$('pp').textContent=P.p+' Mức "đến" là mức tối đa, thường kèm điều kiện giá trị đơn hoặc loại thẻ. Phần khuyến mãi ghi nhận ngày 14–16/12/2026, không tự cập nhật theo giá.';
+  $('ph').textContent=P.h;$('pp').textContent=P.p+' Mức "đến" là mức tối đa, thường kèm điều kiện giá trị đơn hoặc loại thẻ. '+(P.auto?'':' Phần khuyến mãi ghi nhận ngày 14–16/12/2026, không tự cập nhật theo giá.');
   [1,2].forEach(i=>{const b=P.b[i-1];$('b'+i+'t').textContent=b[0];$('b'+i+'s').textContent=b[1];bars('b'+i,b[2])});
   const idx=S.map((s,i)=>i).filter(i=>st.on.has(S[i].k));
-  $('pt').innerHTML=`<thead><tr><th>Nhóm ưu đãi</th>${idx.map(i=>`<th style="text-align:left"><span class="dot" style="background:${S[i].c}"></span> ${S[i].n}</th>`).join('')}</tr></thead><tbody>`+P.rows.map(r=>`<tr><td>${esc(r[0])}</td>`+idx.map(i=>{const cell=r[i+1];const top=r[7]===i;return `<td class="${top?'top':''}">${top?'<span class="tag">Nổi bật</span>':''}<ul>${cell.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></td>`}).join('')+'</tr>').join('')+'</tbody>';
+  $('pt').innerHTML=`<thead><tr><th>Nhóm ưu đãi</th>${idx.map(i=>`<th style="text-align:left"><span class="dot" style="background:${S[i].c}"></span> ${S[i].n}${P.live&&P.live[i]?`<a class="psrc" href="${esc(P.live[i].u)}" target="_blank" rel="noopener" title="Mở trang sản phẩm">↗</a>${P.live[i].d?`<small>Áp dụng ${esc(P.live[i].d)}</small>`:''}`:''}</th>`).join('')}</tr></thead><tbody>`+P.rows.map(r=>`<tr><td>${esc(r[0])}</td>`+idx.map(i=>{const cell=r[i+1];const top=r[7]===i;return `<td class="${top?'top':''}">${top?'<span class="tag">Nổi bật</span>':''}<ul>${cell.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></td>`}).join('')+'</tr>').join('')+'</tbody>';
   $('pcards').innerHTML=P.rows.map(r=>`<div class="pcard"><h4>${esc(r[0])}</h4>`+idx.map(i=>{const cell=r[i+1];if(cell===NB||cell===NO)return '';return `<div class="ps${r[7]===i?' top':''}"><b><span class="dot" style="background:${S[i].c}"></span>${S[i].n}${r[7]===i?' · nổi bật':''}</b><ul>${cell.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>`}).join('')+'</div>').join('');
 }
 
