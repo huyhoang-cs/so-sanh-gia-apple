@@ -59,7 +59,7 @@ header p{margin:0;max-width:72ch;font-size:15px}
 </div></div>
 <header><div class="wrap">
   <h1>SO SÁNH GIÁ</h1>
-  <p>Điện thoại, máy tính bảng, laptop mọi hãng, Mac, Apple Watch và AirPods tại CellphoneS, FPT Shop, TGDĐ / TopZone, Viettel Store, ShopDunk và Minh Tuấn Mobile (ShopDunk chỉ bán Apple). Ô màu cam là nơi rẻ nhất.</p>
+  <p>Điện thoại, máy tính bảng, máy tính xách tay, đồng hồ thông minh và tai nghe của Apple, Samsung, OPPO, Xiaomi, HONOR, Huawei và nhiều hãng khác tại CellphoneS, FPT Shop, TGDĐ / TopZone, Viettel Store, ShopDunk và Minh Tuấn Mobile (ShopDunk chỉ bán Apple). Ô màu cam là nơi rẻ nhất.</p>
   <div class="kpis" id="kpis"></div>
   <span class="note" id="upd">Giá lấy từ trang danh mục của 6 website, chưa tính ưu đãi thanh toán</span>
   <div id="flash" class="flash" hidden></div>
@@ -312,8 +312,14 @@ const mk=(x,ss,sep)=>x.c.map((c,j)=>c&&c!=='na'&&c.x&&c.x.length?`<span class="m
 const R=[];
 (window.DATA_TXT||'').split('\n').forEach(l=>{if(!l.trim())return;const a=l.split('|');R.push({cat:a[0],br:a[1],m:a[2],v:a[3],p:a.slice(4,10).map(x=>x==='na'?'na':pv(x))})});
 R.forEach(r=>r.p=r.p.map(x=>x==='na'?'na':x&&x.p>0?x:null));
-const CATS=['Điện thoại','Máy tính bảng','Laptop','Mac','Apple Watch','AirPods'];
-const RANGES={'Điện thoại':[[0,2],[2,4],[4,7],[7,13],[13,20],[20,999]],'Máy tính bảng':[[0,10],[10,15],[15,20],[20,30],[30,999]],'Laptop':[[0,15],[15,20],[20,25],[25,30],[30,40],[40,999]],'Mac':[[0,25],[25,40],[40,60],[60,100],[100,999]],'Apple Watch':[[0,7],[7,10],[10,15],[15,999]],'AirPods':[[0,3],[3,5],[5,10],[10,999]],'all':[[0,5],[5,10],[10,20],[20,30],[30,50],[50,999]]};
+const CMAP={'Mac':'Máy tính xách tay','Laptop':'Máy tính xách tay','Apple Watch':'Đồng hồ thông minh','AirPods':'Phụ kiện'};
+const PK={'Máy tính xách tay':'Mac','Đồng hồ thông minh':'Apple Watch','Phụ kiện':'AirPods'};
+const CATS=['Điện thoại','Máy tính bảng','Máy tính xách tay','Đồng hồ thông minh','Phụ kiện'];
+const BORD=['Apple','Samsung','OPPO','Xiaomi','HONOR','Huawei','vivo','realme','Google','Nokia','Motorola','TECNO','Infinix','nubia','ZTE','OnePlus','Nothing','Lenovo','Asus','Dell','HP','Acer','MSI','Gigabyte','LG','Sony','JBL','Marshall','Garmin','Amazfit'];
+const bo=b=>{const i=BORD.indexOf(b);return i<0?99:i};
+R.forEach((r,i)=>{r.cat=CMAP[r.cat]||r.cat;r.i=i});
+R.sort((a,b)=>CATS.indexOf(a.cat)-CATS.indexOf(b.cat)||bo(a.br)-bo(b.br)||(bo(a.br)===99&&bo(b.br)===99?a.br.localeCompare(b.br):0)||a.i-b.i);
+const RANGES={'Điện thoại':[[0,2],[2,4],[4,7],[7,13],[13,20],[20,999]],'Máy tính bảng':[[0,10],[10,15],[15,20],[20,30],[30,999]],'Laptop':[[0,15],[15,20],[20,25],[25,30],[30,40],[40,999]],'Mac':[[0,25],[25,40],[40,60],[60,100],[100,999]],'Apple Watch':[[0,7],[7,10],[10,15],[15,999]],'AirPods':[[0,3],[3,5],[5,10],[10,999]],'Máy tính xách tay':[[0,15],[15,20],[20,25],[25,30],[30,40],[40,60],[60,999]],'Đồng hồ thông minh':[[0,3],[3,7],[7,10],[10,15],[15,999]],'Phụ kiện':[[0,1],[1,3],[3,5],[5,10],[10,999]],'all':[[0,5],[5,10],[10,20],[20,30],[30,50],[50,999]]};
 const rl=r=>r[0]===0?'Dưới '+r[1]+' triệu':r[1]===999?'Trên '+r[0]+' triệu':'Từ '+r[0]+' - '+r[1]+' triệu';
 // ---- Khuyến mãi theo nhóm hàng: [nhóm, cps, fpt, tgdd, vts, sd, ô nổi bật]
 const NB=['—'],NO=['Không bán nhóm này'];
@@ -376,6 +382,7 @@ const capOf=v=>(String(v).replace(/ · RAM.*/,'').match(/\d+(?:GB|TB)/g)||[]).po
 const lowOf=r=>{const n=r.p.filter(x=>x&&x!=='na').map(x=>x.p);return n.length?Math.min(...n):0};
 const st={cat:'Điện thoại',brand:'all',sel:null,price:null,on:new Set(S.map(s=>s.k)),cap:'all',sort:'name',q:'',hov:null};
 try{const v=JSON.parse(localStorage.getItem('ssg5'));if(v){Object.assign(st,{cat:v.cat,brand:v.brand,sort:v.sort,price:v.price,on:new Set(v.on),sel:v.sel?new Set(v.sel):null})}}catch(e){}
+if(st.cat!=='all'&&!CATS.includes(st.cat))st.cat=CMAP[st.cat]||'Điện thoại';
 const save=()=>{try{localStorage.setItem('ssg5',JSON.stringify({cat:st.cat,brand:st.brand,on:[...st.on],sort:st.sort,price:st.price,sel:st.sel?[...st.sel]:null}))}catch(e){}};
 const inCat=(r,c=st.cat,b=st.brand)=>(c==='all'||r.cat===c)&&(b==='all'||r.br===b);
 const inPrice=r=>{if(!st.price)return true;const l=lowOf(r)/1000;return l>=st.price[0]&&l<st.price[1]};
@@ -385,7 +392,7 @@ const models=(c=st.cat,b=st.brand)=>{const m=new Map();R.filter(r=>inCat(r,c,b))
 function mega(){
   const hc=st.hov||st.cat;
   $('mcats').innerHTML=[['all','Tất cả nhóm'],...CATS.map(c=>[c,c])].map(([v,l])=>`<button class="mcat" data-c="${v}" aria-current="${v===hc}">${l}<small>${R.filter(r=>v==='all'||r.cat===v).length} ›</small></button>`).join('');
-  const bs=[...new Set(R.filter(r=>hc==='all'||r.cat===hc).map(r=>r.br))].sort((a,b)=>a==='Apple'?-1:b==='Apple'?1:a.localeCompare(b));
+  const bs=[...new Set(R.filter(r=>hc==='all'||r.cat===hc).map(r=>r.br))].sort((a,b)=>bo(a)-bo(b)||a.localeCompare(b));
   $('hBrand').textContent='Hãng '+(hc==='all'?'':hc.toLowerCase());
   $('tiles').innerHTML=bs.map(b=>`<button class="tile" data-b="${esc(b)}" aria-pressed="${hc===st.cat&&st.brand===b}">${esc(b)}<small>${models(hc,b).length} model</small></button>`).join('');
   $('prices').innerHTML=(RANGES[hc]||RANGES.all).map((r,i)=>`<button class="mchip" data-p="${i}" aria-pressed="${hc===st.cat&&st.price&&st.price[0]===r[0]&&st.price[1]===r[1]}">${rl(r)}</button>`).join('');
@@ -421,7 +428,7 @@ function table(){
   if(st.sort==='diff')rows.sort((a,b)=>b.diff-a.diff);
   const label=(st.cat==='all'?'Tất cả nhóm':st.cat)+(st.brand==='all'?'':' · '+st.brand)+(st.price?' · '+rl(st.price).toLowerCase():'');
   $('title').textContent='Bảng giá '+label;
-  $('sub').textContent=rows.length+' dòng'+(st.cat==='Laptop'||st.cat==='all'?` · Laptop chỉ gồm máy có giá ở từ 2 chuỗi; còn ${Object.values(LAPTOP_SINGLE).reduce((a,b)=>a+b,0)} mẫu chỉ một chuỗi bán chưa đưa vào`:'');
+  $('sub').textContent=rows.length+' dòng'+(st.cat==='Máy tính xách tay'||st.cat==='all'?` · Laptop Windows chỉ gồm máy có giá ở từ 2 chuỗi; còn ${Object.values(LAPTOP_SINGLE).reduce((a,b)=>a+b,0)} mẫu chỉ một chuỗi bán chưa đưa vào`:'');
   if(!rows.length){$('out').innerHTML=st.sel&&!st.sel.size?'<div class="empty">Chưa chọn model nào. Mở Danh mục và tích model để so sánh.</div>':'<div class="empty">Không có dòng nào khớp bộ lọc. Mở Danh mục để chọn lại.</div>'}
   else{let prev='';
     $('out').innerHTML=`<div class="tw"><table><thead><tr><th>Model</th><th>Phiên bản</th>${ss.map(s=>`<th><span class="dot" style="background:${s.c}"></span> ${s.n}</th>`).join('')}<th>Màu khác</th><th>Chênh lệch</th></tr></thead><tbody>`+
@@ -460,17 +467,17 @@ function promoData(c){const D=window.PROMO;if(!D||!D.s||!REPN[c])return null;con
     h:[bp&&`${bp[0]} giảm khi thanh toán nhiều nhất (đến ${bp[1]})`,bt&&`${bt[0]} trợ giá thu cũ cao nhất (đến ${bt[1]})`].filter(Boolean).join('; ')||P0.h,
     p:`Lấy tự động từ trang ${REPN[c]} của từng chuỗi, cập nhật ${times.join(', ')||D.t}.`+(miss.length?` ${miss.join(', ')}: chưa lấy tự động được, đang hiện nội dung ghi nhận 14–16/12.`:'')}}
 function flash(){const D=window.PROMO,el=$('flash');if(!D||!D.s){el.hidden=true;return}const now=Date.now();
-  const FK={'Điện thoại':/iphone|galaxy(?! tab| watch| buds)|điện thoại|oppo|xiaomi|redmi|honor|\bvivo\b|realme|poco/i,'Máy tính bảng':/ipad|galaxy tab|máy tính bảng|pad\b/i,'Mac':/macbook|imac|mac mini|mac studio/i,'Apple Watch':/watch/i,'AirPods':/airpods|earpods/i,'Laptop':/laptop|vivobook|zenbook|ideapad|thinkpad|thinkbook|omnibook|aspire|nitro|swift|inspiron|xps|legion|loq|victus|yoga/i};
+  const FK={'Điện thoại':/iphone|galaxy(?! tab| watch| buds)|điện thoại|oppo|xiaomi|redmi|honor|\bvivo\b|realme|poco/i,'Máy tính bảng':/ipad|galaxy tab|máy tính bảng|(^|\s)(redmi |xiaomi |oppo |honor |mate)?pad\b/i,'Mac':/macbook|imac|mac mini|mac studio/i,'Apple Watch':/watch/i,'AirPods':/airpods|earpods/i,'Laptop':/laptop|vivobook|zenbook|ideapad|thinkpad|thinkbook|omnibook|aspire|nitro|swift|inspiron|xps|legion|loq|victus|yoga/i};
   let A=[];S.forEach((s,i)=>((D.s[s.k]||{}).f||[]).forEach(f=>{if(!(f.e&&f.e<now)&&st.on.has(s.k))A.push({...f,i})}));
-  const re=st.cat!=='all'&&FK[st.cat],A2=re?A.filter(f=>re.test(f.n)):A;if(A2.length)A=A2;
+  const FKN={'Máy tính xách tay':/macbook|imac|mac mini|laptop|vivobook|zenbook|ideapad|thinkpad|thinkbook|omnibook|aspire|nitro|swift|inspiron|xps|legion|loq|victus|yoga/i,'Đồng hồ thông minh':/watch|đồng hồ|\bband\b/i,'Phụ kiện':/airpods|earpods|tai nghe|buds/i},re=st.cat!=='all'&&(FKN[st.cat]||FK[st.cat]),A2=re?A.filter(f=>re.test(f.n)):A;if(A2.length)A=A2;
   A.sort((a,b)=>(b.o>b.p?1-b.p/b.o:0)-(a.o>a.p?1-a.p/a.o:0));if(!A.length){el.hidden=true;return}el.hidden=false;
   const left=e=>{const m=Math.round((e-now)/6e4);return m<60?`còn ${m} phút`:m<1440?`còn ${Math.round(m/60)} giờ`:`đến ${new Date(e).toLocaleDateString('vi-VN',{day:'2-digit',month:'2-digit'})}`};
   const ts=[...new Set(S.map(s=>(D.s[s.k]||{}).f&&(D.s[s.k]||{}).f.length?(D.s[s.k]||{}).t:'').filter(Boolean))].join(', ');
   el.innerHTML=`<div class="fh"><b>⚡ Flash sale đang diễn ra</b><span>${A.length} sản phẩm${re&&A2.length?' · '+esc(st.cat):''} · ShopDunk, Minh Tuấn Mobile · cập nhật ${esc(ts||D.t||'')}</span></div><div class="fl">`+
    A.slice(0,30).map(f=>`<a class="fi" href="${S[f.i].u(encodeURIComponent(f.n.replace(/\s*\(.*?\)|\s*\|.*$/g,'')))}" target="_blank" rel="noopener"><span class="fs"><span class="dot" style="background:${S[f.i].c}"></span>${S[f.i].n}</span><span class="fn">${esc(f.n.replace(/\s*\|.*$/,''))}</span><b>${fm(f.p)}</b>${f.o>f.p?`<s>${fm(f.o)}<i>−${Math.round((1-f.p/f.o)*100)}%</i></s>`:''}<small>${esc([f.x,f.e?left(f.e):''].filter(Boolean).join(' · '))}</small></a>`).join('')+'</div>'}
 function promo(){
-  const c=st.cat==='all'?'Điện thoại':st.cat;const P=promoData(c)||PRC[c];flash();
-  $('pk').textContent='Khuyến mãi · '+c+(st.brand!=='all'?' · '+st.brand:'')+(st.cat==='all'?' (chọn một nhóm để xem đúng chương trình)':'');
+  const c0=st.cat==='all'?'Điện thoại':st.cat;const c=c0==='Máy tính xách tay'&&st.brand!=='all'&&st.brand!=='Apple'?'Laptop':(PK[c0]||c0);const P=promoData(c)||PRC[c];flash();
+  $('pk').textContent='Khuyến mãi · '+c0+(st.brand!=='all'?' · '+st.brand:'')+(st.cat==='all'?' (chọn một nhóm để xem đúng chương trình)':'');
   $('ph').textContent=P.h;$('pp').textContent=P.p+' Mức "đến" là mức tối đa, thường kèm điều kiện giá trị đơn hoặc loại thẻ. '+(P.auto?'':' Phần khuyến mãi ghi nhận ngày 14–16/12/2026, không tự cập nhật theo giá.');
   [1,2].forEach(i=>{const b=P.b[i-1];$('b'+i+'t').textContent=b[0];$('b'+i+'s').textContent=b[1];bars('b'+i,b[2])});
   const idx=S.map((s,i)=>i).filter(i=>st.on.has(S[i].k));
