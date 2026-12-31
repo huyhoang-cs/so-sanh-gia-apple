@@ -1,5 +1,5 @@
-window.DATA_TIME="10:08 31/12/2026";
-window.DATA_STAT={"cps":"10:08 31/12/2026","fpt":"11:04 28/12/2026","tgdd":"11:04 28/12/2026","vts":"10:08 31/12/2026","sd":"11:04 28/12/2026","mt":"10:08 31/12/2026"};
+window.DATA_TIME="11:13 31/12/2026";
+window.DATA_STAT={"cps":"10:08 31/12/2026","fpt":"11:04 28/12/2026","tgdd":"11:04 28/12/2026","vts":"10:08 31/12/2026","sd":"11:04 28/12/2026","mt":"11:13 31/12/2026"};
 window.DATA_TXT=`Điện thoại|Apple|iPhone 18 Pro|256GB|37590/39690|36990/38990|37590/38990|37490/38990|37390/38990|36990/38990
 Điện thoại|Apple|iPhone 18 Pro|512GB|43990/46290|43490/45490|43990/45490|43990/45490|43890/45490|43990/45490
 Điện thoại|Apple|iPhone 18 Pro|1TB|55290/59590~Đen~Đỏ Burgundy+200,Băng Thanh+200,Bạc+200|55490/58490|55490/58490|56990/58490|53990/58490|55490/58490
@@ -20,16 +20,11 @@ window.DATA_TXT=`Điện thoại|Apple|iPhone 18 Pro|256GB|37590/39690|36990/389
 Điện thoại|Apple|iPhone 17e|256GB|21490/22390|20990/21990|21990|20990/21990|20990|21290/21990
 Điện thoại|Apple|iPhone 17e|512GB|23680/28990|24990/28490||26990/27990|23990/26990|22990/28490
 Điện thoại|Apple|iPhone 16|128GB|24990/25490|24990/25690|24990|23990/24990|22990/24490|24490/24990
-Điện thoại|Apple|iPhone 16|256GB||||25990||
-Điện thoại|Apple|iPhone 16|512GB||||31990|31890/31990|
 Điện thoại|Apple|iPhone 16 Plus|128GB|24990/30490|26990||24990/25990|22990/25990|
 Điện thoại|Apple|iPhone 16 Plus|256GB|27490/33590|||27590/28990|25990/28990|
-Điện thoại|Apple|iPhone 16 Plus|512GB||||34990|29490/34990|
 Điện thoại|Apple|iPhone 16e|128GB|14290|18990/20590|15990/16990|13490/16990||
 Điện thoại|Apple|iPhone 15|128GB|20990/23390|20990/22590|21990|19990/21990|19990/24990|21490/22990
 Điện thoại|Apple|iPhone 15|256GB|24990/26490|24890/25890|24990|24990|23790/27990|24490/25990
-Điện thoại|Apple|iPhone 14|128GB|15990/18290|||16990||
-Điện thoại|Apple|iPhone 13|128GB|14990/16290|||15990||
 Điện thoại|Apple|iPhone Air|256GB|23990/35590|22990/34990~Đen Không Gian~Xanh Da Trời+1000,Trắng Mây+1000,Vàng Nhạt+1000||23490/31990|22990/31999|23690/34990
 Điện thoại|Apple|iPhone Air|512GB|||28990/41490|38490|33090/38499|28990/41490
 Điện thoại|Apple|iPhone Air|1TB||||45990|45490|33490/54490
@@ -41,26 +36,18 @@ window.DATA_TXT=`Điện thoại|Apple|iPhone 18 Pro|256GB|37590/39690|36990/389
 Điện thoại|Samsung|Galaxy A56|128GB · RAM 8GB|8990/9810|||9990|na|
 Điện thoại|Samsung|Galaxy A37|128GB · RAM 8GB|10010/11790|9990/11790|10230/11790|9990/11790|na|9990/11790
 Điện thoại|Samsung|Galaxy A27|128GB · RAM 6GB|8400/9090|8490/9090|8580/9090|8290/9090|na|8490/9090
-Điện thoại|Samsung|Galaxy A26|128GB · RAM 8GB||7100/7390||6790/7390|na|
 Điện thoại|Samsung|Galaxy S26|256GB · RAM 12GB|22290/29990|22490/29990|22890/29990|21490/29990|na|
 Điện thoại|Samsung|Galaxy S26|512GB · RAM 12GB|24120/35990|23990/35990|24840/35990|26490/35990|na|25990/31990
 Điện thoại|Samsung|Galaxy S26 FE|128GB · RAM 8GB|16490/18990|15290/18990|16870/18990|16490/18990|na|16490/18990
 Điện thoại|Samsung|Galaxy S26 Ultra|256GB · RAM 12GB|32020/40990|32490/40990|32810/40990|31490/40990|na|31490/36990
 Điện thoại|Samsung|Galaxy S26 Ultra|512GB · RAM 12GB|36020/46990|35990/42990|36930/46990|35490/46990|na|37490/42990
-Điện thoại|Samsung|Galaxy S26 Ultra|1TB · RAM 16GB||||42990/58990|na|
 Điện thoại|Samsung|Galaxy S26+|256GB · RAM 12GB|23590/33990|23990/33990|24270/33990|24490/33990|na|23990/29990
 Điện thoại|Samsung|Galaxy S26+|512GB · RAM 12GB|25380/39990|25990/39990|26180/39990|27990/39990|na|27990/35990
-Điện thoại|Samsung|Galaxy S25|256GB · RAM 12GB|||19180/22580|22990|na|
-Điện thoại|Samsung|Galaxy S25|512GB · RAM 12GB||||26490|na|
 Điện thoại|Samsung|Galaxy S25 Edge|256GB · RAM 12GB|19990/29450|20450/29450||17990/29490|na|
 Điện thoại|Samsung|Galaxy S25 FE|128GB · RAM 8GB|13590/16690|12490/16690|13230/16690|16690|na|
-Điện thoại|Samsung|Galaxy S25 FE|512GB · RAM 8GB||||25690|na|
+Điện thoại|Samsung|Galaxy S25 Ultra|512GB|||||na|
 Điện thoại|Samsung|Galaxy S25 Ultra|256GB · RAM 12GB|25990/33380|24990/33380|26160/33380|25990/33380|na|
-Điện thoại|Samsung|Galaxy S25 Ultra|512GB · RAM 12GB|27490/39490|27990/36810|28280/39490|39490|na|
-Điện thoại|Samsung|Galaxy S25 Ultra|1TB · RAM 12GB||||44490|na|
-Điện thoại|Samsung|Galaxy S25+|256GB · RAM 12GB|20990/26500|||26990|na|
-Điện thoại|Samsung|Galaxy S25+|512GB · RAM 12GB||||30490|na|
-Điện thoại|Samsung|Galaxy S24+|256GB · RAM 12GB|15490/18650|||26990|na|
+Điện thoại|Samsung|Galaxy S25+|256GB|||||na|
 Điện thoại|Samsung|Galaxy A18|128GB · RAM 6GB|7190|7190|7190|6790/7190|na|6790/7190
 Điện thoại|Samsung|Galaxy A17|128GB · RAM 8GB||6990/7190|||na|5690/6190
 Điện thoại|Samsung|Galaxy A17 5G|128GB · RAM 8GB|7220/8790|7300/8790|7380/8790|7190/8790|na|7990/8790
@@ -74,9 +61,24 @@ window.DATA_TXT=`Điện thoại|Apple|iPhone 18 Pro|256GB|37590/39690|36990/389
 Điện thoại|Samsung|Galaxy Z Fold8 Ultra|1TB · RAM 16GB|56990/70990||58410/70990|59990/70990|na|
 Điện thoại|Samsung|Galaxy A07|128GB · RAM 4GB|3650/4590|4190||3890/4190|na|
 Điện thoại|Samsung|Galaxy A07 5G|128GB · RAM 4GB|5010/5890|5010/5890|5010/5890|5090/5890|na|4890/5090
+Điện thoại|Samsung|Galaxy Z Fold7|256GB · RAM 12GB|34990/46990||35930/46990|33990/46990|na|
+Điện thoại|Apple|iPhone 16|256GB||||25990||
+Điện thoại|Apple|iPhone 16|512GB||||31990|31890/31990|
+Điện thoại|Apple|iPhone 16 Plus|512GB||||34990|29490/34990|
+Điện thoại|Apple|iPhone 14|128GB|15990/18290|||16990||
+Điện thoại|Apple|iPhone 13|128GB|14990/16290|||15990||
+Điện thoại|Samsung|Galaxy A26|128GB · RAM 8GB||7100/7390||6790/7390|na|
+Điện thoại|Samsung|Galaxy S26 Ultra|1TB · RAM 16GB||||42990/58990|na|
+Điện thoại|Samsung|Galaxy S25|256GB · RAM 12GB|||19180/22580|22990|na|
+Điện thoại|Samsung|Galaxy S25|512GB · RAM 12GB||||26490|na|
+Điện thoại|Samsung|Galaxy S25 FE|512GB · RAM 8GB||||25690|na|
+Điện thoại|Samsung|Galaxy S25 Ultra|512GB · RAM 12GB|27490/39490|27990/36810|28280/39490|39490|na|
+Điện thoại|Samsung|Galaxy S25 Ultra|1TB · RAM 12GB||||44490|na|
+Điện thoại|Samsung|Galaxy S25+|256GB · RAM 12GB|20990/26500|||26990|na|
+Điện thoại|Samsung|Galaxy S25+|512GB · RAM 12GB||||30490|na|
+Điện thoại|Samsung|Galaxy S24+|256GB · RAM 12GB|15490/18650|||26990|na|
 Điện thoại|Samsung|Galaxy Z Flip7|256GB · RAM 12GB||25490/28990|28990|18490/28990|na|
 Điện thoại|Samsung|Galaxy Z Flip7|512GB · RAM 12GB||29990/32990|34990|21490/34990|na|
-Điện thoại|Samsung|Galaxy Z Fold7|256GB · RAM 12GB|34990/46990||35930/46990|33990/46990|na|
 Điện thoại|Samsung|Galaxy Z Fold7|512GB · RAM 12GB||||37990/52990|na|
 Điện thoại|Samsung|Galaxy Z Fold6|256GB · RAM 12GB|23990/43990|||43990|na|
 Điện thoại|Apple|iPhone 15|512GB|||||29290/33990|
@@ -130,23 +132,19 @@ Máy tính bảng|Apple|iPad mini 7 (A17 Pro)|Wi-Fi 512GB||24390/24890||24890|24
 Máy tính bảng|Apple|iPad Pro M5 11 inch|5G 256GB|39490/42290|39490/41190||38990/41190|41490|39190/41190
 Máy tính bảng|Apple|iPad Pro M5 11 inch|5G 512GB|44120/47390|||44990/46490|46490|45490/46790
 Máy tính bảng|Apple|iPad Pro M5 11 inch|5G 1TB||||54990/57990|56990|55990/57990
-Máy tính bảng|Apple|iPad Pro M5 11 inch|5G Nano 1TB||||57990/60790||
 Máy tính bảng|Apple|iPad Pro M5 11 inch|5G 2TB|||||69990|68990/71990
 Máy tính bảng|Apple|iPad Pro M5 11 inch|Wi-Fi 256GB|33990/36190|33890/35590|33990/35590|33490/35590|33490/34190|33590/35590
 Máy tính bảng|Apple|iPad Pro M5 11 inch|Wi-Fi 512GB|39490/41990|||39490/41190|40490|39490/41190
 Máy tính bảng|Apple|iPad Pro M5 11 inch|Wi-Fi 1TB|49990/53390|||48990/52390|52390|50990/52390
 Máy tính bảng|Apple|iPad Pro M5 11 inch|Wi-Fi 2TB|62990/67590|62990/66390|||66390|64590/66390
-Máy tính bảng|Apple|iPad Pro M5 11 inch|Wi-Fi Nano 1TB||53590/55190||51990/55390||
 Máy tính bảng|Apple|iPad Pro M5 13 inch|5G 256GB|46350/52090||49090/51190|47990/50490|50490|49490/51190
 Máy tính bảng|Apple|iPad Pro M5 13 inch|5G 512GB|53660/57790|||54490/56790|55490|54490/56790
 Máy tính bảng|Apple|iPad Pro M5 13 inch|5G 1TB|66990/69190|||64990/66990|66990|66990/67990
-Máy tính bảng|Apple|iPad Pro M5 13 inch|5G Nano 1TB||||66990/69590||
 Máy tính bảng|Apple|iPad Pro M5 13 inch|5G 2TB|74490/83490|79390/81990|||80990|79390/81990
 Máy tính bảng|Apple|iPad Pro M5 13 inch|Wi-Fi 256GB|43290/46390|43290/45590||42990/45590|44590|42990/45590
 Máy tính bảng|Apple|iPad Pro M5 13 inch|Wi-Fi 512GB|49590/52090|49590/51190||47990/51190|50490|49490/51190
 Máy tính bảng|Apple|iPad Pro M5 13 inch|Wi-Fi 1TB||||57990/61490|61990|61490/62390
 Máy tính bảng|Apple|iPad Pro M5 13 inch|Wi-Fi 2TB|||||75990|75490/76390
-Máy tính bảng|Apple|iPad Pro M5 13 inch|Wi-Fi Nano 1TB||||59990/64490||
 Máy tính bảng|Apple|iPad Air M4 11 inch|5G 128GB|24690/25690|24690/25190|24890/25190|23990/25190|23490/24190|22190/25190
 Máy tính bảng|Apple|iPad Air M4 11 inch|5G 256GB||27490/27990||25890/27990||25790/27990
 Máy tính bảng|Apple|iPad Air M4 11 inch|5G 512GB||||33590||32290/33590
@@ -174,19 +172,23 @@ Máy tính bảng|Samsung|Galaxy Tab S11|5G 128GB|24990/28490|24490/26190|25290/
 Máy tính bảng|Samsung|Galaxy Tab S11|5G 256GB|27690/31990|27490/28690|27690/31990||na|
 Máy tính bảng|Samsung|Galaxy Tab S11|Wi-Fi 128GB|20990/22490|20490/22490|21490/24990|17990/22490|na|
 Máy tính bảng|Samsung|Galaxy Tab S11|Wi-Fi 256GB|23990/28490|23490/24990|24560/28490||na|
-Máy tính bảng|Samsung|Galaxy Tab S11 Ultra|5G 256GB||34490/36490||36490|na|
 Máy tính bảng|Samsung|Galaxy Tab S10 FE|5G 128GB|14590/16190|13790/16190|13890/16190|13690/16190|na|
 Máy tính bảng|Samsung|Galaxy Tab S10 FE|5G 256GB|17190/19190|16990/19190|17190/19190||na|
 Máy tính bảng|Samsung|Galaxy Tab S10 FE|Wi-Fi 128GB|11110/13690|10990/13690|11390/13690|13690|na|12490/13690
 Máy tính bảng|Samsung|Galaxy Tab S10 FE|Wi-Fi 256GB|13990/16690|15690/16690|14330/16690||na|
-Máy tính bảng|Samsung|Galaxy Tab S10 FE+|Wi-Fi 128GB|||15290/17490|17490|na|
 Máy tính bảng|Samsung|Galaxy Tab S10 FE+|Wi-Fi 256GB|15690/20490|16990/20490|16100/20490||na|
 Máy tính bảng|Samsung|Galaxy Tab S10 Lite|Wi-Fi 128GB|8990/9990|8790/9990|9190/9990||na|8990/9990
-Máy tính bảng|Samsung|Galaxy Tab S10 Ultra|5G 256GB||||33990|na|
 Máy tính bảng|Samsung|Galaxy Tab S10 Ultra|5G 1TB||37720/39720||39990|na|39990
-Máy tính bảng|Samsung|Galaxy Tab S10 Ultra|Wi-Fi 256GB||||29990|na|
 Máy tính bảng|Samsung|Galaxy Tab S10+|5G 256GB|22590/28470|28990/30990||18490/30990|na|
 Máy tính bảng|Samsung|Galaxy Tab S10+|Wi-Fi 256GB|19690/25520|25390/27390||18990/27390|na|
+Máy tính bảng|Apple|iPad Pro M5 11 inch|5G Nano 1TB||||57990/60790||
+Máy tính bảng|Apple|iPad Pro M5 11 inch|Wi-Fi Nano 1TB||53590/55190||51990/55390||
+Máy tính bảng|Apple|iPad Pro M5 13 inch|5G Nano 1TB||||66990/69590||
+Máy tính bảng|Apple|iPad Pro M5 13 inch|Wi-Fi Nano 1TB||||59990/64490||
+Máy tính bảng|Samsung|Galaxy Tab S11 Ultra|5G 256GB||34490/36490||36490|na|
+Máy tính bảng|Samsung|Galaxy Tab S10 FE+|Wi-Fi 128GB|||15290/17490|17490|na|
+Máy tính bảng|Samsung|Galaxy Tab S10 Ultra|5G 256GB||||33990|na|
+Máy tính bảng|Samsung|Galaxy Tab S10 Ultra|Wi-Fi 256GB||||29990|na|
 Máy tính bảng|Apple|iPad Pro M5 13 inch|Wi-Fi Nano 2TB||77190/79190||||
 Máy tính bảng|Samsung|Galaxy Tab A11|5G 128GB|||6790/7290||na|
 Máy tính bảng|Samsung|Galaxy Tab A11|Wi-Fi 128GB|||5690/6190||na|
@@ -350,7 +352,6 @@ Mac|Apple|Mac mini M4 Pro|48GB/512GB|||61190/61490|||
 Mac|Apple|Mac mini M4 Pro|48GB/1TB|||67390/69690|||
 Apple Watch|Apple|Apple Watch Series 12|42mm GPS Nhôm|11290/11690|11290/11490|11290/11490|9990/11490|9590/11490|10590/11490
 Apple Watch|Apple|Apple Watch Series 12|42mm GPS Nhôm · dây kim loại|12490/13190|||11490/12990|11490/12990|
-Apple Watch|Apple|Apple Watch Series 12|42mm GPS+Cellular Gốm||26290/26790||25490/26790||
 Apple Watch|Apple|Apple Watch Series 12|42mm GPS+Cellular Nhôm|13890/14790|14290/14490|13890/14490|12990/14490|13990/14490|12390/14490
 Apple Watch|Apple|Apple Watch Series 12|42mm GPS+Cellular Nhôm · dây kim loại|15490/16290|||13990/15990||
 Apple Watch|Apple|Apple Watch Series 12|42mm GPS+Cellular Titan|20190/21390|||17990/20990||19390/20990
@@ -364,13 +365,12 @@ Apple Watch|Apple|Apple Watch Series 12|46mm GPS+Cellular Titan||||19990/22490||
 Apple Watch|Apple|Apple Watch Series 12|46mm GPS+Cellular Titan · dây kim loại|21990/24390|23490/23990||21990/23990|23990|22390/23990
 Apple Watch|Apple|Apple Watch Series 11|42mm GPS Nhôm|8990/11690|9990/11490|7990/11490|7990/11490|10690/11499|9990/11490
 Apple Watch|Apple|Apple Watch Series 11|42mm GPS+Cellular Nhôm||12990/14490||8990/14490|13990/14499|12990/14490
-Apple Watch|Apple|Apple Watch Series 11|42mm GPS+Cellular Titan|15990/21390||16490/20990||19990/20999|
+Apple Watch|Apple|Apple Watch Series 11|42mm GPS+Cellular Titan|15990/21390||16490/20990||19990/20999|20990
 Apple Watch|Apple|Apple Watch Series 11|42mm GPS+Cellular Titan · dây kim loại||20490/22490||13490/22490|21490/22499|22490
 Apple Watch|Apple|Apple Watch Series 11|46mm GPS Nhôm|9790/12590|10850/12350|8990/12350|7990/12390|11490/12349|10990/12340
 Apple Watch|Apple|Apple Watch Series 11|46mm GPS+Cellular Nhôm||13850/15350|11990/15350|9990/15390|14890/15490|13990/15340
 Apple Watch|Apple|Apple Watch Series 11|46mm GPS+Cellular Titan|16990/22890||18190/22490|13490/22490|21090/22499|22490
-Apple Watch|Apple|Apple Watch Series 11|46mm GPS+Cellular Titan · dây kim loại|16990/24390|21990/23990|19590/23990|14990/23990|22590/23990|
-Apple Watch|Apple|Apple Watch Series 10|46mm GPS Nhôm|12590/14690|||6990/10690||
+Apple Watch|Apple|Apple Watch Series 11|46mm GPS+Cellular Titan · dây kim loại|16990/24390|21990/23990|19590/23990|14990/23990|22590/23990|23990
 Apple Watch|Apple|Apple Watch Ultra 4|49mm GPS+Cellular Titan|23290/24390|23490/23990|23390/23990|22990/23990|22990/23990|23990
 Apple Watch|Apple|Apple Watch Ultra 4|49mm GPS+Cellular Titan · dây kim loại|26390/27490|26490/26990|26390/26990|25990/26990|25990/26990|26990
 Apple Watch|Apple|Apple Watch SE 3|40mm GPS Nhôm|6590/7190|6790/6990|6590/6990|5990/6990|5690/6999|6490/6990
@@ -379,6 +379,8 @@ Apple Watch|Apple|Apple Watch SE 3|44mm GPS Nhôm|7390/7990|7690/7850|7390|6990/
 Apple Watch|Apple|Apple Watch SE 3|44mm GPS+Cellular Nhôm|8790/9590|9190/9350||8490/9490|8490/9349|8790/9340
 Apple Watch|Apple|Apple Watch Ultra 3|49mm GPS+Cellular Titan|19290/24390|20490/23990|19690/23990|14990/23990|20490/23999|18990/23990
 Apple Watch|Apple|Apple Watch Ultra 3|49mm GPS+Cellular Titan · dây kim loại|20990/27490|23490/26990|21990/26990|16990/26990|25590/26999|25590/26990
+Apple Watch|Apple|Apple Watch Series 12|42mm GPS+Cellular Gốm||26290/26790||25490/26790||
+Apple Watch|Apple|Apple Watch Series 10|46mm GPS Nhôm|12590/14690|||6990/10690||
 Apple Watch|Apple|Apple Watch Ultra 2|49mm GPS+Cellular Titan|15990/23390|||22990||
 Apple Watch|Apple|Apple Watch Ultra 2|49mm GPS+Cellular Titan · dây kim loại|16490/26490|||25990||
 AirPods|Apple|AirPods 5||3590/3890|3370/3799|3790|3490/3790|3490/3790|3590/3790
@@ -387,10 +389,10 @@ AirPods|Apple|AirPods 4||2990/3890|2770/3790|3290/3790|2990/3790|2690/4990|3090/
 AirPods|Apple|AirPods 4 khử ồn||3790/5090|3770/4990|4290/4990|2990/4790|3490/4990|3390/4790
 AirPods|Apple|AirPods Pro 3||6490/6990|5470/6790|6490/6790|5890/6790|5490/7090|5990/6790
 AirPods|Apple|AirPods Max 2||14490/15290|14490/14990~Ánh Sao, Đêm Xanh Thẳm, Xanh dương, Cam, Tím~Bạc+500|14490/14990|13990/14990|13990/14890|13650/14990
-AirPods|Apple|AirPods Pro 2 (USB-C)|||6075||6490||
 AirPods|Apple|AirPods Max (USB-C)||10990/15290|10900/14990|11990/14990|7990/14990||
 AirPods|Apple|EarPods Lightning||520/790|538||499/690|490/790|490/790
 AirPods|Apple|EarPods USB-C||520/540|538|540|499/690|550|500/550
+AirPods|Apple|AirPods Pro 2 (USB-C)|||6075||6490||
 AirPods|Apple|AirPods 3|||4694||||
 Laptop|Acer|Acer Aspire Go 14 AI AG14-I71M-977M Ultra 9 185H (NX.W26SV.001)||24890/34990||27990/34990||na|
 Laptop|Acer|Acer Aspire Go 15 AG15-52P-52WT Ultra 5 115U (NX.JWKSV.001)|||21990/24990|21990/31990||na|
