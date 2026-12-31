@@ -50,12 +50,12 @@ const vnTime = () => {
 };
 
 // ---- dữ liệu cũ
-let old = { time: '', stat: {}, rows: [], single: {} };
+let old = { time: '', stat: {}, rows: [], single: {}, promo: null };
 if (fs.existsSync(OUT)) {
   const c = { window: {} }; vm.createContext(c);
   try {
     vm.runInContext(fs.readFileSync(OUT, 'utf8'), c);
-    old = { time: c.window.DATA_TIME || '', stat: c.window.DATA_STAT || {}, single: c.window.LAPTOP_SINGLE || {},
+    old = { time: c.window.DATA_TIME || '', stat: c.window.DATA_STAT || {}, single: c.window.LAPTOP_SINGLE || {}, promo: c.window.PROMO || null,
       rows: (c.window.DATA_TXT || '').split('\n').filter(l => l.split('|').length === 10).map(l => l.split('|')) };
   } catch (e) { console.log('Không đọc được data2.js cũ:', e.message); }
 }
@@ -63,7 +63,7 @@ const filled = (rows, i) => rows.filter(r => r[4 + i] && r[4 + i] !== 'na').leng
 
 // ---- cào từng chuỗi (lần lượt, vì Origin/Referer đổi theo chuỗi)
 const now = vnTime();
-const raw = {}, ok = {};
+const raw = {}, ok = {}, km = {};
 for (const k of ST) {
   curOrigin = ORIGIN[k];
   const t0 = Date.now();
@@ -74,6 +74,7 @@ for (const k of ST) {
     raw[k] = [...m.values()].map(t => ({ n: t.n, c: t.c, o: t.o, k: t.k || '' }));
     ok[k] = raw[k].length > 0;
     console.log(`${k}: ${raw[k].length} mục, ${Math.round((Date.now() - t0) / 1000)}s`);
+    try { const t1 = Date.now(); km[k] = await sb.makePromo(text, json)[k](list); console.log(`${k}: khuyến mãi ${Object.keys(km[k].c || {}).length} nhóm, flash ${(km[k].f || []).length}, ${Math.round((Date.now() - t1) / 1000)}s`); } catch (e) { console.log(`${k}: khuyến mãi LỖI ${String(e && e.message || e).slice(0, 150)}`); }
   } catch (e) {
     raw[k] = []; ok[k] = false;
     console.log(`${k}: LỖI ${String(e && e.message || e).slice(0, 200)} (${Math.round((Date.now() - t0) / 1000)}s)`);
@@ -113,9 +114,16 @@ if (rows.length < 300) { console.log('Quá ít dòng (' + rows.length + '), khô
 if (old.rows.length && rows.length < old.rows.length * 0.7) { console.log(`Số dòng giảm mạnh (${rows.length} so với ${old.rows.length}), không ghi.`); process.exit(0); }
 
 const txt = rows.map(r => r.join('|')).join('\n').replace(/[`\\]/g, '');
+// khuyến mãi: chuỗi lấy được thì thay, không thì giữ bản cũ
+const ps = { ...((old.promo && old.promo.s) || {}) };
+const fixed = sb.fixPromo({ t: now, s: Object.fromEntries(Object.entries(km).map(([k, v]) => [k, { c: (v && v.c) || {}, f: (v && v.f) || [] }])) }).s;
+for (const k of ST) { const v = fixed[k], o = ps[k] || {}; if (!v) continue; const hasC = Object.keys(v.c || {}).length, hasF = (v.f || []).length; if (!hasC && !hasF) continue; ps[k] = { c: hasC ? v.c : (o.c || {}), f: hasF ? v.f : (k === 'sd' || k === 'mt' ? [] : (o.f || [])), t: now }; }
+const promo = Object.keys(ps).length ? { t: now, s: ps } : null;
+const strip = p => JSON.stringify(Object.fromEntries(Object.entries((p && p.s) || {}).map(([k, v]) => [k, { c: v.c, f: v.f }])));
+const promoChanged = strip(promo) !== strip(old.promo);
 const oldTxt = old.rows.map(r => r.join('|')).join('\n');
-if (txt === oldTxt) { console.log('Bảng giá không đổi, không ghi.'); process.exit(0); }
+if (txt === oldTxt && !promoChanged) { console.log('Bảng giá và khuyến mãi không đổi, không ghi.'); process.exit(0); }
 Object.keys(stat).forEach(k => { if (!stat[k]) delete stat[k]; });
-const js = `window.DATA_TIME=${JSON.stringify(now)};\nwindow.DATA_STAT=${JSON.stringify(stat)};\nwindow.DATA_TXT=\`${txt}\`;\nwindow.LAPTOP_SINGLE=${JSON.stringify(single)};\n`;
+const js = `window.DATA_TIME=${JSON.stringify(txt === oldTxt ? old.time : now)};\nwindow.DATA_STAT=${JSON.stringify(stat)};\nwindow.DATA_TXT=\`${txt}\`;\nwindow.LAPTOP_SINGLE=${JSON.stringify(single)};\n` + (promo ? `window.PROMO=${JSON.stringify(promo)};\n` : '');
 fs.writeFileSync(OUT, js);
 console.log(`Đã ghi ${rows.length} dòng lúc ${now}; ` + ST.map((k, i) => `${k}:${filled(rows, i)}`).join(' '));
