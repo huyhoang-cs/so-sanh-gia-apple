@@ -1,14 +1,14 @@
-cps: 2805 mục, 169s
-cps: khuyến mãi 0 nhóm, flash 0, 5s
+cps: 2806 mục, 138s
+cps: khuyến mãi 0 nhóm, flash 0, 4s
 fpt: LỖI 403 https://papi.fptshop.com.vn/gw/v1/public/fulltext-search-service/category (4s)
 tgdd: LỖI fetch failed (34s)
 vts: 1678 mục, 32s
 vts: khuyến mãi 4 nhóm, flash 0, 0s
 sd: LỖI 403 https://shopdunk.com/iphone?page=1 (3s)
-mt: 903 mục, 257s
-mt: khuyến mãi 0 nhóm, flash 87, 7s
+mt: 883 mục, 236s
+mt: khuyến mãi 0 nhóm, flash 87, 6s
 fpt: giữ cột cũ (mới 0 ô, cũ 583 ô)
 tgdd: giữ cột cũ (mới 0 ô, cũ 513 ô)
 sd: giữ cột cũ (mới 0 ô, cũ 163 ô)
 Có chuỗi chưa cập nhật: giữ nguyên phần Laptop cũ.
-Đã ghi 902 dòng lúc 18:01 01/01/2027; cps:505 fpt:583 tgdd:513 vts:323 sd:163 mt:287
+Đã ghi 902 dòng lúc 18:56 01/01/2027; cps:505 fpt:583 tgdd:513 vts:323 sd:163 mt:287
