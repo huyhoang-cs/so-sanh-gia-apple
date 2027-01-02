@@ -1,11 +1,11 @@
-cps: 2805 mục, 147s
-cps: khuyến mãi 0 nhóm, flash 0, 9s
+cps: 2809 mục, 181s
+cps: khuyến mãi 0 nhóm, flash 0, 6s
 fpt: LỖI 403 https://papi.fptshop.com.vn/gw/v1/public/fulltext-search-service/category (4s)
 tgdd: LỖI fetch failed (34s)
-vts: 1678 mục, 36s
+vts: 1678 mục, 35s
 vts: khuyến mãi 4 nhóm, flash 0, 0s
 sd: LỖI 403 https://shopdunk.com/iphone?page=1 (3s)
-mt: 881 mục, 220s
+mt: 882 mục, 218s
 mt: khuyến mãi 0 nhóm, flash 88, 5s
 fpt: giữ cột cũ (mới 0 ô, cũ 583 ô)
 tgdd: giữ cột cũ (mới 0 ô, cũ 513 ô)
